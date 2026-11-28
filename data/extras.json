@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-11-28T20:16:51.522408Z",
+  "updatedAt": "2026-11-28T23:48:54.893439Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:15",
@@ -960,32 +960,18 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/a8mvss1759234338.jpg"
     },
     {
-      "id": "thesportsdb:2601945",
+      "id": "thesportsdb:2601947",
       "sport": "Basketball",
       "competition": "NBA",
-      "home": "Utah Jazz",
-      "away": "Denver Nuggets",
-      "utcDate": "2026-11-28T02:30:00Z",
-      "status": "FINISHED",
-      "score": "107 – 120",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/z8u7s91759234736.jpg"
-    },
-    {
-      "id": "thesportsdb:2601946",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Washington Wizards",
-      "away": "Orlando Magic",
-      "utcDate": "2026-11-28T22:00:00Z",
+      "home": "Charlotte Hornets",
+      "away": "Brooklyn Nets",
+      "utcDate": "2026-11-28T23:00:00Z",
       "status": "SCHEDULED",
       "score": null,
       "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/33vjd01759233808.jpg"
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0unfyd1759232991.jpg"
     },
     {
       "id": "thesportsdb:2601948",

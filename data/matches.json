@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-11-28T18:18:59.722735Z",
+  "updatedAt": "2026-11-28T20:16:47.923522Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
@@ -352,8 +352,8 @@
       "homeLogo": "https://i.imgur.com/v0tkpNx.png",
       "awayLogo": "https://i.imgur.com/X8NFkOb.png",
       "utcDate": "2026-11-28T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "2 – 2"
     },
     {
       "id": "openligadb:83722",
@@ -784,6 +784,18 @@
       "homeLogo": "https://i.imgur.com/KSIk0Eu.png",
       "awayLogo": "https://i.imgur.com/X8NFkOb.png",
       "utcDate": "2026-12-12T17:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83745",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "Dynamo Dresden",
+      "away": "Energie Cottbus",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logo_SG_Dynamo_Dresden_neu.svg/960px-Logo_SG_Dynamo_Dresden_neu.svg.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg",
+      "utcDate": "2026-12-12T19:30:00Z",
       "status": "SCHEDULED",
       "score": null
     }

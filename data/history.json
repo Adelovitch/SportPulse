@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-11-28T18:21:31.367001Z",
+  "updatedAt": "2026-11-28T20:19:49.233343Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -9324,6 +9324,19 @@
       "awayLogo": "https://crests.football-data.org/77.png"
     },
     {
+      "id": "football-data:558825",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "SBV Excelsior",
+      "away": "Telstar 1963",
+      "utcDate": "2026-11-28T15:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/670.png",
+      "awayLogo": "https://crests.football-data.org/1912.png"
+    },
+    {
       "id": "football-data:567357",
       "sport": "Football",
       "competition": "Primeira Liga",
@@ -9361,6 +9374,70 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/532.png",
       "awayLogo": "https://crests.football-data.org/546.png"
+    },
+    {
+      "id": "football-data:558514",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Torino FC",
+      "away": "SS Lazio",
+      "utcDate": "2026-11-28T17:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/586.png",
+      "awayLogo": "https://crests.football-data.org/110.png"
+    },
+    {
+      "id": "football-data:560653",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Aston Villa FC",
+      "utcDate": "2026-11-28T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/349.png",
+      "awayLogo": "https://crests.football-data.org/58.png"
+    },
+    {
+      "id": "openligadb:83247",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "homeLogo": "https://i.imgur.com/v0tkpNx.png",
+      "awayLogo": "https://i.imgur.com/X8NFkOb.png",
+      "utcDate": "2026-11-28T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2"
+    },
+    {
+      "id": "football-data:558826",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "PSV",
+      "away": "Go Ahead Eagles",
+      "utcDate": "2026-11-28T17:45:00Z",
+      "status": "FINISHED",
+      "score": "4 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/674.png",
+      "awayLogo": "https://crests.football-data.org/718.png"
+    },
+    {
+      "id": "football-data:567364",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Académico de Viseu FC",
+      "away": "FC Alverca",
+      "utcDate": "2026-11-28T18:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5527.png",
+      "awayLogo": "https://crests.football-data.org/7822.png"
     }
   ]
 }

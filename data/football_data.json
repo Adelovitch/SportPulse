@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-11-29T20:41:06.405976Z",
+  "updatedAt": "2026-11-29T22:48:26.537565Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -1777,8 +1777,8 @@
       "home": "Moreirense FC",
       "away": "CD Santa Clara",
       "utcDate": "2026-11-28T15:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 2",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/583.png",
       "awayLogo": "https://crests.football-data.org/5530.png"
@@ -1790,8 +1790,8 @@
       "home": "FC Arouca",
       "away": "Rio Ave FC",
       "utcDate": "2026-11-28T15:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 0",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/712.png",
       "awayLogo": "https://crests.football-data.org/496.png"
@@ -1868,8 +1868,8 @@
       "home": "Académico de Viseu FC",
       "away": "FC Alverca",
       "utcDate": "2026-11-28T18:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 2",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5527.png",
       "awayLogo": "https://crests.football-data.org/7822.png"
@@ -1972,8 +1972,8 @@
       "home": "Vitória SC",
       "away": "CF Estrela da Amadora",
       "utcDate": "2026-11-28T20:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5543.png",
       "awayLogo": "https://crests.football-data.org/9136.png"
@@ -2258,8 +2258,8 @@
       "home": "NEC",
       "away": "FC Twente '65",
       "utcDate": "2026-11-29T19:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1915.png",
       "awayLogo": "https://crests.football-data.org/666.png"
@@ -2271,8 +2271,8 @@
       "home": "Coritiba FBC",
       "away": "CR Flamengo",
       "utcDate": "2026-11-29T19:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 2",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/4241.png",
       "awayLogo": "https://crests.football-data.org/1783.png"
@@ -2284,8 +2284,8 @@
       "home": "EC Vitória",
       "away": "Santos FC",
       "utcDate": "2026-11-29T19:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 3",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1782.png",
       "awayLogo": "https://crests.football-data.org/6685.png"
@@ -2297,8 +2297,8 @@
       "home": "Olympique Lyonnais",
       "away": "AS Monaco FC",
       "utcDate": "2026-11-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 3",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/523.png",
       "awayLogo": "https://crests.football-data.org/548.png"
@@ -2310,8 +2310,8 @@
       "home": "Como 1907",
       "away": "Juventus FC",
       "utcDate": "2026-11-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3 – 0",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/7397.png",
       "awayLogo": "https://crests.football-data.org/109.png"
@@ -2323,8 +2323,8 @@
       "home": "Real Sociedad de Fútbol",
       "away": "Sevilla FC",
       "utcDate": "2026-11-29T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 4",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/92.png",
       "awayLogo": "https://crests.football-data.org/559.png"
@@ -2336,8 +2336,8 @@
       "home": "FC Porto",
       "away": "Sporting Clube de Portugal",
       "utcDate": "2026-11-29T20:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 0",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/503.png",
       "awayLogo": "https://crests.football-data.org/498.png"
@@ -5700,21 +5700,8 @@
         "goalDifference": 8
       },
       {
-        "team": "Olympique Lyonnais",
-        "rank": 5,
-        "played": 12,
-        "logo": "https://crests.football-data.org/523.png",
-        "won": 6,
-        "drawn": 3,
-        "lost": 3,
-        "gf": 17,
-        "ga": 10,
-        "points": 21,
-        "goalDifference": 7
-      },
-      {
         "team": "Lille OSC",
-        "rank": 6,
+        "rank": 5,
         "played": 12,
         "logo": "https://crests.football-data.org/521.png",
         "won": 6,
@@ -5727,7 +5714,7 @@
       },
       {
         "team": "OGC Nice",
-        "rank": 7,
+        "rank": 6,
         "played": 12,
         "logo": "https://crests.football-data.org/522.png",
         "won": 6,
@@ -5739,17 +5726,30 @@
         "goalDifference": 5
       },
       {
+        "team": "Olympique Lyonnais",
+        "rank": 7,
+        "played": 12,
+        "logo": "https://crests.football-data.org/523.png",
+        "won": 6,
+        "drawn": 2,
+        "lost": 4,
+        "gf": 17,
+        "ga": 12,
+        "points": 20,
+        "goalDifference": 5
+      },
+      {
         "team": "AS Monaco FC",
         "rank": 8,
         "played": 12,
         "logo": "https://crests.football-data.org/548.png",
-        "won": 4,
-        "drawn": 6,
+        "won": 5,
+        "drawn": 5,
         "lost": 2,
-        "gf": 15,
+        "gf": 17,
         "ga": 13,
-        "points": 18,
-        "goalDifference": 2
+        "points": 20,
+        "goalDifference": 4
       },
       {
         "team": "Racing Club de Lens",
@@ -6198,30 +6198,30 @@
         "goalDifference": 4
       },
       {
-        "team": "Real Sociedad de Fútbol",
-        "rank": 5,
-        "played": 14,
-        "logo": "https://crests.football-data.org/92.png",
-        "won": 7,
-        "drawn": 1,
-        "lost": 6,
-        "gf": 23,
-        "ga": 24,
-        "points": 22,
-        "goalDifference": -1
-      },
-      {
         "team": "Sevilla FC",
-        "rank": 6,
+        "rank": 5,
         "played": 14,
         "logo": "https://crests.football-data.org/559.png",
         "won": 6,
         "drawn": 4,
         "lost": 4,
-        "gf": 19,
-        "ga": 20,
+        "gf": 22,
+        "ga": 22,
         "points": 22,
-        "goalDifference": -1
+        "goalDifference": 0
+      },
+      {
+        "team": "Real Sociedad de Fútbol",
+        "rank": 6,
+        "played": 14,
+        "logo": "https://crests.football-data.org/92.png",
+        "won": 7,
+        "drawn": 1,
+        "lost": 6,
+        "gf": 25,
+        "ga": 27,
+        "points": 22,
+        "goalDifference": -2
       },
       {
         "team": "Real Racing Club de Santander",
@@ -6454,10 +6454,10 @@
         "won": 9,
         "drawn": 2,
         "lost": 2,
-        "gf": 21,
+        "gf": 23,
         "ga": 10,
         "points": 29,
-        "goalDifference": 11
+        "goalDifference": 13
       },
       {
         "team": "AC Milan",
@@ -6494,9 +6494,9 @@
         "drawn": 3,
         "lost": 4,
         "gf": 19,
-        "ga": 13,
+        "ga": 15,
         "points": 21,
-        "goalDifference": 6
+        "goalDifference": 4
       },
       {
         "team": "SSC Napoli",
@@ -7380,13 +7380,13 @@
         "rank": 1,
         "played": 12,
         "logo": "https://crests.football-data.org/503.png",
-        "won": 11,
-        "drawn": 1,
+        "won": 12,
+        "drawn": 0,
         "lost": 0,
-        "gf": 27,
+        "gf": 29,
         "ga": 5,
-        "points": 34,
-        "goalDifference": 22
+        "points": 36,
+        "goalDifference": 24
       },
       {
         "team": "Sport Lisboa e Benfica",
@@ -7407,12 +7407,12 @@
         "played": 12,
         "logo": "https://crests.football-data.org/498.png",
         "won": 7,
-        "drawn": 4,
-        "lost": 1,
+        "drawn": 3,
+        "lost": 2,
         "gf": 24,
-        "ga": 11,
-        "points": 25,
-        "goalDifference": 13
+        "ga": 13,
+        "points": 24,
+        "goalDifference": 11
       },
       {
         "team": "CD Santa Clara",
@@ -7666,15 +7666,15 @@
       {
         "team": "CA Paranaense",
         "rank": 5,
-        "played": 36,
+        "played": 37,
         "logo": "https://crests.football-data.org/1768.png",
         "won": 16,
         "drawn": 9,
-        "lost": 11,
+        "lost": 12,
         "gf": 56,
-        "ga": 47,
+        "ga": 49,
         "points": 57,
-        "goalDifference": 9
+        "goalDifference": 7
       },
       {
         "team": "EC Bahia",
@@ -7690,43 +7690,43 @@
         "goalDifference": 5
       },
       {
-        "team": "Santos FC",
+        "team": "CA Mineiro",
         "rank": 7,
+        "played": 37,
+        "logo": "https://crests.football-data.org/1766.png",
+        "won": 14,
+        "drawn": 11,
+        "lost": 12,
+        "gf": 45,
+        "ga": 41,
+        "points": 53,
+        "goalDifference": 4
+      },
+      {
+        "team": "Santos FC",
+        "rank": 8,
         "played": 37,
         "logo": "https://crests.football-data.org/6685.png",
         "won": 14,
         "drawn": 11,
         "lost": 12,
-        "gf": 53,
-        "ga": 52,
+        "gf": 54,
+        "ga": 53,
         "points": 53,
         "goalDifference": 1
       },
       {
-        "team": "CA Mineiro",
-        "rank": 8,
-        "played": 36,
-        "logo": "https://crests.football-data.org/1766.png",
-        "won": 14,
-        "drawn": 10,
-        "lost": 12,
-        "gf": 45,
-        "ga": 41,
-        "points": 52,
-        "goalDifference": 4
-      },
-      {
         "team": "RB Bragantino",
         "rank": 9,
-        "played": 36,
+        "played": 37,
         "logo": "https://crests.football-data.org/4286.png",
         "won": 14,
         "drawn": 8,
-        "lost": 14,
+        "lost": 15,
         "gf": 46,
-        "ga": 41,
+        "ga": 42,
         "points": 50,
-        "goalDifference": 5
+        "goalDifference": 4
       },
       {
         "team": "São Paulo FC",
@@ -7744,14 +7744,14 @@
       {
         "team": "CR Vasco da Gama",
         "rank": 11,
-        "played": 36,
+        "played": 37,
         "logo": "https://crests.football-data.org/1780.png",
         "won": 13,
-        "drawn": 8,
+        "drawn": 9,
         "lost": 15,
         "gf": 47,
         "ga": 52,
-        "points": 47,
+        "points": 48,
         "goalDifference": -5
       },
       {
@@ -7775,14 +7775,40 @@
         "won": 12,
         "drawn": 8,
         "lost": 17,
-        "gf": 43,
-        "ga": 56,
+        "gf": 44,
+        "ga": 57,
         "points": 44,
         "goalDifference": -13
       },
       {
-        "team": "Botafogo FR",
+        "team": "SC Corinthians Paulista",
         "rank": 14,
+        "played": 37,
+        "logo": "https://crests.football-data.org/1779.png",
+        "won": 11,
+        "drawn": 11,
+        "lost": 15,
+        "gf": 44,
+        "ga": 44,
+        "points": 44,
+        "goalDifference": 0
+      },
+      {
+        "team": "Mirassol FC",
+        "rank": 15,
+        "played": 37,
+        "logo": "https://crests.football-data.org/4364.png",
+        "won": 11,
+        "drawn": 11,
+        "lost": 15,
+        "gf": 41,
+        "ga": 49,
+        "points": 44,
+        "goalDifference": -8
+      },
+      {
+        "team": "Botafogo FR",
+        "rank": 16,
         "played": 37,
         "logo": "https://crests.football-data.org/1770.png",
         "won": 11,
@@ -7794,56 +7820,30 @@
         "goalDifference": -12
       },
       {
-        "team": "SC Corinthians Paulista",
-        "rank": 15,
-        "played": 36,
-        "logo": "https://crests.football-data.org/1779.png",
+        "team": "SC Internacional",
+        "rank": 17,
+        "played": 37,
+        "logo": "https://crests.football-data.org/6684.png",
         "won": 10,
         "drawn": 11,
-        "lost": 15,
-        "gf": 41,
-        "ga": 43,
-        "points": 41,
-        "goalDifference": -2
-      },
-      {
-        "team": "Grêmio FBPA",
-        "rank": 16,
-        "played": 36,
-        "logo": "https://crests.football-data.org/1767.png",
-        "won": 10,
-        "drawn": 11,
-        "lost": 15,
-        "gf": 40,
-        "ga": 47,
+        "lost": 16,
+        "gf": 42,
+        "ga": 49,
         "points": 41,
         "goalDifference": -7
       },
       {
-        "team": "Mirassol FC",
-        "rank": 17,
-        "played": 36,
-        "logo": "https://crests.football-data.org/4364.png",
-        "won": 10,
-        "drawn": 11,
-        "lost": 15,
-        "gf": 39,
-        "ga": 49,
-        "points": 41,
-        "goalDifference": -10
-      },
-      {
-        "team": "SC Internacional",
+        "team": "Grêmio FBPA",
         "rank": 18,
-        "played": 36,
-        "logo": "https://crests.football-data.org/6684.png",
-        "won": 9,
+        "played": 37,
+        "logo": "https://crests.football-data.org/1767.png",
+        "won": 10,
         "drawn": 11,
         "lost": 16,
         "gf": 41,
-        "ga": 49,
-        "points": 38,
-        "goalDifference": -8
+        "ga": 50,
+        "points": 41,
+        "goalDifference": -9
       },
       {
         "team": "Clube do Remo",

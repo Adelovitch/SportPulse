@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 775,
+  "totalMatches": 782,
   "seasons": {
     "2026-2027": {
-      "count": 775,
+      "count": 782,
       "competitions": {
         "2. Bundesliga": {
           "count": 63,
@@ -270,11 +270,12 @@
           ]
         },
         "Eredivisie": {
-          "count": 62,
+          "count": 63,
           "matchIds": [
             "football-data:558819",
             "football-data:558820",
             "football-data:558821",
+            "football-data:558822",
             "football-data:558823",
             "football-data:558824",
             "football-data:558825",
@@ -337,7 +338,7 @@
           ]
         },
         "La Liga": {
-          "count": 68,
+          "count": 69,
           "matchIds": [
             "football-data:564685",
             "football-data:564699",
@@ -404,17 +405,19 @@
             "football-data:564760",
             "football-data:564761",
             "football-data:564762",
+            "football-data:564764",
             "football-data:564765",
             "football-data:564766",
             "football-data:564767"
           ]
         },
         "Ligue 1": {
-          "count": 62,
+          "count": 63,
           "matchIds": [
             "football-data:559612",
             "football-data:559613",
             "football-data:559614",
+            "football-data:559615",
             "football-data:559616",
             "football-data:559617",
             "football-data:559618",
@@ -629,7 +632,7 @@
           ]
         },
         "Primeira Liga": {
-          "count": 42,
+          "count": 43,
           "matchIds": [
             "football-data:567271",
             "football-data:567320",
@@ -669,6 +672,7 @@
             "football-data:567355",
             "football-data:567356",
             "football-data:567357",
+            "football-data:567358",
             "football-data:567361",
             "football-data:567362",
             "football-data:567363",
@@ -676,9 +680,10 @@
           ]
         },
         "Serie A": {
-          "count": 77,
+          "count": 78,
           "matchIds": [
             "football-data:558509",
+            "football-data:558511",
             "football-data:558512",
             "football-data:558513",
             "football-data:558514",
@@ -758,7 +763,7 @@
           ]
         },
         "Série A brésilienne": {
-          "count": 75,
+          "count": 77,
           "matchIds": [
             "football-data:554942",
             "football-data:555030",
@@ -833,8 +838,10 @@
             "football-data:555099",
             "football-data:555101",
             "football-data:555102",
+            "football-data:555104",
             "football-data:555105",
-            "football-data:555108"
+            "football-data:555108",
+            "football-data:555109"
           ]
         }
       }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-11-29T07:42:58.544010Z",
+  "updatedAt": "2026-11-29T16:27:28.028060Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -9619,6 +9619,146 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1770.png",
       "awayLogo": "https://crests.football-data.org/1777.png"
+    },
+    {
+      "id": "football-data:558827",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht",
+      "utcDate": "2026-11-29T11:15:00Z",
+      "status": "FINISHED",
+      "score": "3 – 4",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/680.png",
+      "awayLogo": "https://crests.football-data.org/676.png"
+    },
+    {
+      "id": "football-data:558517",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Udinese Calcio",
+      "away": "ACF Fiorentina",
+      "utcDate": "2026-11-29T11:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/115.png",
+      "awayLogo": "https://crests.football-data.org/99.png"
+    },
+    {
+      "id": "football-data:561976",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Swansea City AFC",
+      "away": "Cardiff City FC",
+      "utcDate": "2026-11-29T12:00:00Z",
+      "status": "FINISHED",
+      "score": "3 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/72.png",
+      "awayLogo": "https://crests.football-data.org/715.png"
+    },
+    {
+      "id": "openligadb:83715",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "1. FC Magdeburg",
+      "away": "Energie Cottbus",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg",
+      "utcDate": "2026-11-29T12:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1"
+    },
+    {
+      "id": "openligadb:83717",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "Eintracht Braunschweig",
+      "away": "VfL Wolfsburg",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/de/4/45/Logo_Eintracht_Braunschweig.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png",
+      "utcDate": "2026-11-29T12:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1"
+    },
+    {
+      "id": "openligadb:83719",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "SpVgg Greuther Fürth",
+      "away": "DSC Arminia Bielefeld",
+      "homeLogo": "https://i.imgur.com/pwuVbKr.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
+      "utcDate": "2026-11-29T12:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0"
+    },
+    {
+      "id": "football-data:564761",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Valencia CF",
+      "away": "CA Osasuna",
+      "utcDate": "2026-11-29T13:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/95.png",
+      "awayLogo": "https://crests.football-data.org/79.png"
+    },
+    {
+      "id": "football-data:558821",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "SC Heerenveen",
+      "utcDate": "2026-11-29T13:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1920.png",
+      "awayLogo": "https://crests.football-data.org/673.png"
+    },
+    {
+      "id": "football-data:558824",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "Feyenoord Rotterdam",
+      "away": "AFC Ajax",
+      "utcDate": "2026-11-29T13:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/675.png",
+      "awayLogo": "https://crests.football-data.org/678.png"
+    },
+    {
+      "id": "football-data:558509",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli",
+      "utcDate": "2026-11-29T14:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/471.png",
+      "awayLogo": "https://crests.football-data.org/113.png"
+    },
+    {
+      "id": "football-data:559619",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "AJ Auxerre",
+      "away": "Olympique de Marseille",
+      "utcDate": "2026-11-29T14:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/519.png",
+      "awayLogo": "https://crests.football-data.org/516.png"
     }
   ]
 }

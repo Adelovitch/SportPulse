@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "totalEvents": 148,
+  "totalEvents": 149,
   "sports": {
     "Basketball": {
       "count": 139,
@@ -158,13 +158,13 @@
       }
     },
     "Formule 1": {
-      "count": 9,
+      "count": 10,
       "seasons": {
         "2026": {
-          "count": 9,
+          "count": 10,
           "competitions": {
             "Championnat du monde F1": {
-              "count": 9,
+              "count": 10,
               "eventIds": [
                 "jolpica:f1:2026:13",
                 "jolpica:f1:2026:14",
@@ -174,7 +174,8 @@
                 "jolpica:f1:2026:18",
                 "jolpica:f1:2026:19",
                 "jolpica:f1:2026:20",
-                "jolpica:f1:2026:21"
+                "jolpica:f1:2026:21",
+                "jolpica:f1:2026:22"
               ]
             }
           }

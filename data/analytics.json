@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-11-28T20:16:49.871495Z",
+  "updatedAt": "2026-11-29T07:40:23.728797Z",
   "leagues": {
     "Bundesliga": {
       "competition": "Bundesliga",
@@ -1188,6 +1188,55 @@
           "avgGoalsFor": 1.77
         },
         {
+          "team": "Hannover 96",
+          "played": 13,
+          "won": 5,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 15,
+          "ga": 19,
+          "points": 18,
+          "goalDifference": -4,
+          "form": [
+            {
+              "date": "2026-10-25T12:30:00Z",
+              "opponent": "Eintracht Braunschweig",
+              "goalsFor": 0,
+              "goalsAgainst": 2,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-11-01T12:30:00Z",
+              "opponent": "Dynamo Dresden",
+              "goalsFor": 2,
+              "goalsAgainst": 1,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-08T12:30:00Z",
+              "opponent": "1. FC Heidenheim 1846",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "outcome": "N"
+            },
+            {
+              "date": "2026-11-21T12:00:00Z",
+              "opponent": "SpVgg Greuther Fürth",
+              "goalsFor": 2,
+              "goalsAgainst": 1,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-28T19:30:00Z",
+              "opponent": "VfL Osnabrück",
+              "goalsFor": 1,
+              "goalsAgainst": 0,
+              "outcome": "V"
+            }
+          ],
+          "avgGoalsFor": 1.15
+        },
+        {
           "team": "DSC Arminia Bielefeld",
           "played": 12,
           "won": 5,
@@ -1384,55 +1433,6 @@
           "avgGoalsFor": 1.46
         },
         {
-          "team": "Hannover 96",
-          "played": 12,
-          "won": 4,
-          "drawn": 3,
-          "lost": 5,
-          "gf": 14,
-          "ga": 19,
-          "points": 15,
-          "goalDifference": -5,
-          "form": [
-            {
-              "date": "2026-10-17T18:30:00Z",
-              "opponent": "FC St. Pauli",
-              "goalsFor": 1,
-              "goalsAgainst": 1,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-10-25T12:30:00Z",
-              "opponent": "Eintracht Braunschweig",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-01T12:30:00Z",
-              "opponent": "Dynamo Dresden",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-11-08T12:30:00Z",
-              "opponent": "1. FC Heidenheim 1846",
-              "goalsFor": 2,
-              "goalsAgainst": 2,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-11-21T12:00:00Z",
-              "opponent": "SpVgg Greuther Fürth",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            }
-          ],
-          "avgGoalsFor": 1.17
-        },
-        {
           "team": "Eintracht Braunschweig",
           "played": 12,
           "won": 4,
@@ -1483,22 +1483,15 @@
         },
         {
           "team": "VfL Osnabrück",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "drawn": 3,
-          "lost": 6,
+          "lost": 7,
           "gf": 14,
-          "ga": 18,
+          "ga": 19,
           "points": 12,
-          "goalDifference": -4,
+          "goalDifference": -5,
           "form": [
-            {
-              "date": "2026-10-18T11:30:00Z",
-              "opponent": "DSC Arminia Bielefeld",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
             {
               "date": "2026-10-25T12:30:00Z",
               "opponent": "SpVgg Greuther Fürth",
@@ -1526,9 +1519,16 @@
               "goalsFor": 0,
               "goalsAgainst": 0,
               "outcome": "N"
+            },
+            {
+              "date": "2026-11-28T19:30:00Z",
+              "opponent": "Hannover 96",
+              "goalsFor": 0,
+              "goalsAgainst": 1,
+              "outcome": "D"
             }
           ],
-          "avgGoalsFor": 1.17
+          "avgGoalsFor": 1.08
         },
         {
           "team": "SpVgg Greuther Fürth",

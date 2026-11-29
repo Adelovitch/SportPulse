@@ -1,7 +1,7 @@
 {
   "source": "Jolpica-F1",
   "season": 2026,
-  "updatedAt": "2026-11-28T20:19:21.210389Z",
+  "updatedAt": "2026-11-29T07:42:57.657861Z",
   "drivers": [
     {
       "position": "1",
@@ -179,8 +179,84 @@
       "team": "Haas F1 Team"
     }
   ],
-  "constructors": [],
-  "warnings": [
-    "constructors: TimeoutError"
-  ]
+  "constructors": [
+    {
+      "position": "1",
+      "name": "Mercedes",
+      "points": "666",
+      "wins": "12",
+      "team": null
+    },
+    {
+      "position": "2",
+      "name": "Ferrari",
+      "points": "517",
+      "wins": "2",
+      "team": null
+    },
+    {
+      "position": "3",
+      "name": "Red Bull",
+      "points": "440",
+      "wins": "4",
+      "team": null
+    },
+    {
+      "position": "4",
+      "name": "McLaren",
+      "points": "431",
+      "wins": "3",
+      "team": null
+    },
+    {
+      "position": "5",
+      "name": "RB F1 Team",
+      "points": "114",
+      "wins": "0",
+      "team": null
+    },
+    {
+      "position": "6",
+      "name": "Alpine F1 Team",
+      "points": "87",
+      "wins": "0",
+      "team": null
+    },
+    {
+      "position": "7",
+      "name": "Haas F1 Team",
+      "points": "31",
+      "wins": "0",
+      "team": null
+    },
+    {
+      "position": "8",
+      "name": "Audi",
+      "points": "28",
+      "wins": "0",
+      "team": null
+    },
+    {
+      "position": "9",
+      "name": "Williams",
+      "points": "16",
+      "wins": "0",
+      "team": null
+    },
+    {
+      "position": "10",
+      "name": "Aston Martin",
+      "points": "7",
+      "wins": "0",
+      "team": null
+    },
+    {
+      "position": "11",
+      "name": "Cadillac F1 Team",
+      "points": "0",
+      "wins": "0",
+      "team": null
+    }
+  ],
+  "warnings": []
 }

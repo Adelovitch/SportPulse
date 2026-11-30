@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-11-29T20:43:31.227120Z",
+  "updatedAt": "2026-11-30T04:10:05.747396Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -3638,6 +3638,20 @@
         }
       ],
       "winner": "Andrea Kimi Antonelli"
+    },
+    {
+      "id": "thesportsdb:2601959",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Golden State Warriors",
+      "away": "Los Angeles Clippers",
+      "utcDate": "2026-11-30T01:30:00Z",
+      "status": "FINISHED",
+      "score": "105 – 103",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/jyacn61759234422.jpg"
     }
   ]
 }

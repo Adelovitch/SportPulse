@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-11-29T22:48:23.416296Z",
+  "updatedAt": "2026-11-30T04:07:32.163172Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:15",
@@ -972,42 +972,14 @@
       "winner": "Andrea Kimi Antonelli"
     },
     {
-      "id": "thesportsdb:2601953",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Utah Jazz",
-      "away": "Phoenix Suns",
-      "utcDate": "2026-11-29T22:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/f86y531759233062.jpg"
-    },
-    {
-      "id": "thesportsdb:2601954",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Toronto Raptors",
-      "away": "Denver Nuggets",
-      "utcDate": "2026-11-29T23:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/4n6kq61759233736.jpg"
-    },
-    {
       "id": "thesportsdb:2601959",
       "sport": "Basketball",
       "competition": "NBA",
       "home": "Golden State Warriors",
       "away": "Los Angeles Clippers",
       "utcDate": "2026-11-30T01:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "105 – 103",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
@@ -1068,6 +1040,48 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/by5tyt1759234585.jpg"
+    },
+    {
+      "id": "thesportsdb:2601968",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "Indiana Pacers",
+      "utcDate": "2026-12-02T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/yxq9gg1759234768.jpg"
+    },
+    {
+      "id": "thesportsdb:2601969",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Philadelphia 76ers",
+      "away": "Memphis Grizzlies",
+      "utcDate": "2026-12-02T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/z7i7181759234497.jpg"
+    },
+    {
+      "id": "thesportsdb:2601970",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Miami Heat",
+      "away": "Atlanta Hawks",
+      "utcDate": "2026-12-02T00:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ls87ow1759234155.jpg"
     },
     {
       "id": "jolpica:f1:2026:23",

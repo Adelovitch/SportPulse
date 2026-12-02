@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-01T02:34:34.381829Z",
+  "updatedAt": "2026-12-02T03:02:25.753973Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -10159,6 +10159,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1903.png",
       "awayLogo": "https://crests.football-data.org/5531.png"
+    },
+    {
+      "id": "football-data:560668",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Ipswich Town FC",
+      "utcDate": "2026-12-01T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1076.png",
+      "awayLogo": "https://crests.football-data.org/349.png"
     }
   ]
 }

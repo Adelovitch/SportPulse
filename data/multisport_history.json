@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-02T03:02:25.689231Z",
+  "updatedAt": "2026-12-02T03:42:43.185929Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -3736,6 +3736,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/z7i7181759234497.jpg"
+    },
+    {
+      "id": "thesportsdb:2601970",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Miami Heat",
+      "away": "Atlanta Hawks",
+      "utcDate": "2026-12-02T00:30:00Z",
+      "status": "FINISHED",
+      "score": "105 – 100",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ls87ow1759234155.jpg"
     }
   ]
 }

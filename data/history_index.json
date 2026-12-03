@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 792,
+  "totalMatches": 812,
   "seasons": {
     "2026-2027": {
-      "count": 792,
+      "count": 812,
       "competitions": {
         "2. Bundesliga": {
           "count": 63,
@@ -338,7 +338,7 @@
           ]
         },
         "La Liga": {
-          "count": 70,
+          "count": 72,
           "matchIds": [
             "football-data:564685",
             "football-data:564699",
@@ -409,7 +409,9 @@
             "football-data:564764",
             "football-data:564765",
             "football-data:564766",
-            "football-data:564767"
+            "football-data:564767",
+            "football-data:564855",
+            "football-data:564857"
           ]
         },
         "Ligue 1": {
@@ -558,7 +560,7 @@
           ]
         },
         "Premier League": {
-          "count": 71,
+          "count": 79,
           "matchIds": [
             "football-data:560592",
             "football-data:560593",
@@ -630,7 +632,15 @@
             "football-data:560659",
             "football-data:560660",
             "football-data:560661",
-            "football-data:560668"
+            "football-data:560663",
+            "football-data:560664",
+            "football-data:560665",
+            "football-data:560666",
+            "football-data:560667",
+            "football-data:560668",
+            "football-data:560669",
+            "football-data:560670",
+            "football-data:560671"
           ]
         },
         "Primeira Liga": {
@@ -769,7 +779,7 @@
           ]
         },
         "Série A brésilienne": {
-          "count": 81,
+          "count": 91,
           "matchIds": [
             "football-data:554942",
             "football-data:555030",
@@ -851,7 +861,17 @@
             "football-data:555106",
             "football-data:555107",
             "football-data:555108",
-            "football-data:555109"
+            "football-data:555109",
+            "football-data:555110",
+            "football-data:555111",
+            "football-data:555112",
+            "football-data:555113",
+            "football-data:555114",
+            "football-data:555115",
+            "football-data:555116",
+            "football-data:555117",
+            "football-data:555118",
+            "football-data:555119"
           ]
         }
       }

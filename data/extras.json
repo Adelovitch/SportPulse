@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-03T03:10:55.668835Z",
+  "updatedAt": "2026-12-03T07:47:00.603621Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:15",
@@ -1014,28 +1014,14 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ebruh81759234440.jpg"
     },
     {
-      "id": "thesportsdb:2601983",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Phoenix Suns",
-      "away": "Sacramento Kings",
-      "utcDate": "2026-12-03T02:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0oju5i1759233760.jpg"
-    },
-    {
       "id": "thesportsdb:2601984",
       "sport": "Basketball",
       "competition": "NBA",
       "home": "Los Angeles Clippers",
       "away": "Minnesota Timberwolves",
       "utcDate": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "122 – 124",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",

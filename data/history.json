@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-04T21:01:08.269365Z",
+  "updatedAt": "2026-12-04T21:59:21.535175Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -10469,6 +10469,57 @@
       "utcDate": "2026-12-04T17:30:00Z",
       "status": "FINISHED",
       "score": "2 – 1"
+    },
+    {
+      "id": "football-data:558812",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "Telstar 1963",
+      "away": "FC Groningen",
+      "utcDate": "2026-12-04T19:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1912.png",
+      "awayLogo": "https://crests.football-data.org/677.png"
+    },
+    {
+      "id": "openligadb:83255",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
+      "utcDate": "2026-12-04T19:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0"
+    },
+    {
+      "id": "football-data:558502",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "AS Roma",
+      "utcDate": "2026-12-04T19:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/103.png",
+      "awayLogo": "https://crests.football-data.org/100.png"
+    },
+    {
+      "id": "football-data:559609",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
+      "utcDate": "2026-12-04T19:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/511.png",
+      "awayLogo": "https://crests.football-data.org/524.png"
     }
   ]
 }

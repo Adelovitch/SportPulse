@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 813,
+  "totalMatches": 815,
   "seasons": {
     "2026-2027": {
-      "count": 813,
+      "count": 815,
       "competitions": {
         "2. Bundesliga": {
-          "count": 63,
+          "count": 65,
           "matchIds": [
             "openligadb:83608",
             "openligadb:83609",
@@ -72,7 +72,9 @@
             "openligadb:83715",
             "openligadb:83717",
             "openligadb:83719",
-            "openligadb:83722"
+            "openligadb:83722",
+            "openligadb:83741",
+            "openligadb:83742"
           ]
         },
         "Bundesliga": {

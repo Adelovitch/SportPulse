@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-03T07:47:04.130385Z",
+  "updatedAt": "2026-12-04T04:38:15.928684Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,45 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:555088",
-      "sport": "Football",
-      "competition": "Série A brésilienne",
-      "home": "CR Vasco da Gama",
-      "away": "SC Internacional",
-      "utcDate": "2026-11-19T22:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/1780.png",
-      "awayLogo": "https://crests.football-data.org/6684.png"
-    },
-    {
-      "id": "football-data:555089",
-      "sport": "Football",
-      "competition": "Série A brésilienne",
-      "home": "EC Vitória",
-      "away": "RB Bragantino",
-      "utcDate": "2026-11-19T22:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/1782.png",
-      "awayLogo": "https://crests.football-data.org/4286.png"
-    },
-    {
-      "id": "football-data:555087",
-      "sport": "Football",
-      "competition": "Série A brésilienne",
-      "home": "São Paulo FC",
-      "away": "Fluminense FC",
-      "utcDate": "2026-11-20T00:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/1776.png",
-      "awayLogo": "https://crests.football-data.org/1765.png"
-    },
     {
       "id": "football-data:559622",
       "sport": "Football",
@@ -2661,8 +2622,8 @@
       "home": "Tottenham Hotspur FC",
       "away": "Fulham FC",
       "utcDate": "2026-12-03T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/73.png",
       "awayLogo": "https://crests.football-data.org/63.png"
@@ -5962,8 +5923,21 @@
         "goalDifference": 6
       },
       {
-        "team": "Chelsea FC",
+        "team": "Tottenham Hotspur FC",
         "rank": 8,
+        "played": 13,
+        "logo": "https://crests.football-data.org/73.png",
+        "won": 5,
+        "drawn": 4,
+        "lost": 4,
+        "gf": 15,
+        "ga": 12,
+        "points": 19,
+        "goalDifference": 3
+      },
+      {
+        "team": "Chelsea FC",
+        "rank": 9,
         "played": 13,
         "logo": "https://crests.football-data.org/61.png",
         "won": 6,
@@ -5976,7 +5950,7 @@
       },
       {
         "team": "Newcastle United FC",
-        "rank": 9,
+        "rank": 10,
         "played": 13,
         "logo": "https://crests.football-data.org/67.png",
         "won": 5,
@@ -5989,7 +5963,7 @@
       },
       {
         "team": "Hull City AFC",
-        "rank": 10,
+        "rank": 11,
         "played": 13,
         "logo": "https://crests.football-data.org/322.png",
         "won": 4,
@@ -5997,19 +5971,6 @@
         "lost": 3,
         "gf": 17,
         "ga": 14,
-        "points": 18,
-        "goalDifference": 3
-      },
-      {
-        "team": "Tottenham Hotspur FC",
-        "rank": 11,
-        "played": 12,
-        "logo": "https://crests.football-data.org/73.png",
-        "won": 5,
-        "drawn": 3,
-        "lost": 4,
-        "gf": 14,
-        "ga": 11,
         "points": 18,
         "goalDifference": 3
       },
@@ -6066,8 +6027,21 @@
         "goalDifference": -5
       },
       {
-        "team": "Ipswich Town FC",
+        "team": "Fulham FC",
         "rank": 16,
+        "played": 13,
+        "logo": "https://crests.football-data.org/63.png",
+        "won": 2,
+        "drawn": 6,
+        "lost": 5,
+        "gf": 13,
+        "ga": 16,
+        "points": 12,
+        "goalDifference": -3
+      },
+      {
+        "team": "Ipswich Town FC",
+        "rank": 17,
         "played": 13,
         "logo": "https://crests.football-data.org/349.png",
         "won": 3,
@@ -6077,19 +6051,6 @@
         "ga": 26,
         "points": 12,
         "goalDifference": -9
-      },
-      {
-        "team": "Fulham FC",
-        "rank": 17,
-        "played": 12,
-        "logo": "https://crests.football-data.org/63.png",
-        "won": 2,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 12,
-        "ga": 15,
-        "points": 11,
-        "goalDifference": -3
       },
       {
         "team": "Sunderland AFC",
@@ -7781,10 +7742,10 @@
         "goalDifference": -16
       },
       {
-        "team": "Grêmio FBPA",
+        "team": "Mirassol FC",
         "rank": 15,
         "played": 38,
-        "logo": "https://crests.football-data.org/1767.png",
+        "logo": "https://crests.football-data.org/4364.png",
         "won": 11,
         "drawn": 11,
         "lost": 16,
@@ -7794,10 +7755,10 @@
         "goalDifference": -8
       },
       {
-        "team": "Mirassol FC",
-        "rank": 15,
+        "team": "Grêmio FBPA",
+        "rank": 16,
         "played": 38,
-        "logo": "https://crests.football-data.org/4364.png",
+        "logo": "https://crests.football-data.org/1767.png",
         "won": 11,
         "drawn": 11,
         "lost": 16,

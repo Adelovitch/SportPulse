@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-03T03:13:30.850951Z",
+  "updatedAt": "2026-12-04T04:40:42.419306Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -10432,6 +10432,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1780.png",
       "awayLogo": "https://crests.football-data.org/1782.png"
+    },
+    {
+      "id": "football-data:560662",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "Fulham FC",
+      "utcDate": "2026-12-03T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/73.png",
+      "awayLogo": "https://crests.football-data.org/63.png"
     }
   ]
 }

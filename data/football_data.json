@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-05T20:40:39.707766Z",
+  "updatedAt": "2026-12-05T20:56:07.207683Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -2440,8 +2440,8 @@
       "home": "CD Nacional",
       "away": "Sport Lisboa e Benfica",
       "utcDate": "2026-12-05T15:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 4",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5529.png",
       "awayLogo": "https://crests.football-data.org/1903.png"
@@ -2518,8 +2518,8 @@
       "home": "CD Santa Clara",
       "away": "FC Porto",
       "utcDate": "2026-12-05T18:00:00Z",
-      "status": "FINISHED",
-      "score": "2 – 2",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5530.png",
       "awayLogo": "https://crests.football-data.org/503.png"
@@ -5576,13 +5576,13 @@
         "rank": 2,
         "played": 14,
         "logo": "https://crests.football-data.org/65.png",
-        "won": 8,
-        "drawn": 3,
+        "won": 9,
+        "drawn": 2,
         "lost": 3,
-        "gf": 26,
+        "gf": 27,
         "ga": 16,
-        "points": 27,
-        "goalDifference": 10
+        "points": 29,
+        "goalDifference": 11
       },
       {
         "team": "Liverpool FC",
@@ -5624,21 +5624,8 @@
         "goalDifference": 7
       },
       {
-        "team": "Brentford FC",
-        "rank": 6,
-        "played": 14,
-        "logo": "https://crests.football-data.org/402.png",
-        "won": 5,
-        "drawn": 7,
-        "lost": 2,
-        "gf": 25,
-        "ga": 12,
-        "points": 22,
-        "goalDifference": 13
-      },
-      {
         "team": "Chelsea FC",
-        "rank": 7,
+        "rank": 6,
         "played": 14,
         "logo": "https://crests.football-data.org/61.png",
         "won": 7,
@@ -5651,7 +5638,7 @@
       },
       {
         "team": "AFC Bournemouth",
-        "rank": 8,
+        "rank": 7,
         "played": 14,
         "logo": "https://crests.football-data.org/bournemouth.png",
         "won": 6,
@@ -5661,6 +5648,19 @@
         "ga": 17,
         "points": 22,
         "goalDifference": 3
+      },
+      {
+        "team": "Brentford FC",
+        "rank": 8,
+        "played": 14,
+        "logo": "https://crests.football-data.org/402.png",
+        "won": 5,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 25,
+        "ga": 13,
+        "points": 21,
+        "goalDifference": 12
       },
       {
         "team": "Hull City AFC",
@@ -5825,13 +5825,13 @@
         "rank": 1,
         "played": 16,
         "logo": "https://crests.football-data.org/81.png",
-        "won": 14,
-        "drawn": 1,
+        "won": 15,
+        "drawn": 0,
         "lost": 1,
-        "gf": 58,
+        "gf": 59,
         "ga": 17,
-        "points": 43,
-        "goalDifference": 41
+        "points": 45,
+        "goalDifference": 42
       },
       {
         "team": "Real Madrid CF",
@@ -6008,12 +6008,12 @@
         "played": 15,
         "logo": "https://crests.football-data.org/558.png",
         "won": 2,
-        "drawn": 8,
-        "lost": 5,
+        "drawn": 7,
+        "lost": 6,
         "gf": 12,
-        "ga": 14,
-        "points": 14,
-        "goalDifference": -2
+        "ga": 15,
+        "points": 13,
+        "goalDifference": -3
       },
       {
         "team": "Valencia CF",
@@ -7103,21 +7103,8 @@
         "goalDifference": 10
       },
       {
-        "team": "FC Arouca",
-        "rank": 5,
-        "played": 13,
-        "logo": "https://crests.football-data.org/712.png",
-        "won": 6,
-        "drawn": 4,
-        "lost": 3,
-        "gf": 13,
-        "ga": 8,
-        "points": 22,
-        "goalDifference": 5
-      },
-      {
         "team": "Gil Vicente FC",
-        "rank": 6,
+        "rank": 5,
         "played": 12,
         "logo": "https://crests.football-data.org/5533.png",
         "won": 6,
@@ -7129,8 +7116,34 @@
         "goalDifference": 5
       },
       {
-        "team": "Académico de Viseu FC",
+        "team": "FC Arouca",
+        "rank": 6,
+        "played": 13,
+        "logo": "https://crests.football-data.org/712.png",
+        "won": 6,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 13,
+        "ga": 9,
+        "points": 21,
+        "goalDifference": 4
+      },
+      {
+        "team": "Sporting Clube de Braga",
         "rank": 7,
+        "played": 13,
+        "logo": "https://crests.football-data.org/5613.png",
+        "won": 6,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 15,
+        "ga": 12,
+        "points": 21,
+        "goalDifference": 3
+      },
+      {
+        "team": "Académico de Viseu FC",
+        "rank": 8,
         "played": 12,
         "logo": "https://crests.football-data.org/5527.png",
         "won": 6,
@@ -7140,19 +7153,6 @@
         "ga": 15,
         "points": 20,
         "goalDifference": 1
-      },
-      {
-        "team": "Sporting Clube de Braga",
-        "rank": 8,
-        "played": 13,
-        "logo": "https://crests.football-data.org/5613.png",
-        "won": 5,
-        "drawn": 4,
-        "lost": 4,
-        "gf": 14,
-        "ga": 12,
-        "points": 19,
-        "goalDifference": 2
       },
       {
         "team": "FC Alverca",

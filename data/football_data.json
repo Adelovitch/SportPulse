@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-04T21:56:52.991494Z",
+  "updatedAt": "2026-12-05T07:59:58.407076Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -2648,8 +2648,8 @@
       "home": "Deportivo Alavés",
       "away": "RCD Espanyol de Barcelona",
       "utcDate": "2026-12-04T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 2",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/263.png",
       "awayLogo": "https://crests.football-data.org/80.png"
@@ -2661,8 +2661,8 @@
       "home": "Sheffield United FC",
       "away": "West Ham United FC",
       "utcDate": "2026-12-04T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/356.png",
       "awayLogo": "https://crests.football-data.org/563.png"
@@ -2674,8 +2674,8 @@
       "home": "Sporting Clube de Portugal",
       "away": "CS Marítimo",
       "utcDate": "2026-12-04T20:15:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3 – 2",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/498.png",
       "awayLogo": "https://crests.football-data.org/5575.png"
@@ -5729,7 +5729,7 @@
         "team": "Le Mans FC",
         "rank": 13,
         "played": 12,
-        "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+        "logo": "https://crests.football-data.org/535.png",
         "won": 3,
         "drawn": 5,
         "lost": 4,
@@ -6146,8 +6146,21 @@
         "goalDifference": -6
       },
       {
-        "team": "Real Racing Club de Santander",
+        "team": "Deportivo Alavés",
         "rank": 7,
+        "played": 15,
+        "logo": "https://crests.football-data.org/263.png",
+        "won": 5,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 22,
+        "ga": 21,
+        "points": 20,
+        "goalDifference": 1
+      },
+      {
+        "team": "Real Racing Club de Santander",
+        "rank": 8,
         "played": 14,
         "logo": "https://crests.football-data.org/5335.png",
         "won": 6,
@@ -6160,7 +6173,7 @@
       },
       {
         "team": "Athletic Club",
-        "rank": 8,
+        "rank": 9,
         "played": 13,
         "logo": "https://crests.football-data.org/77.png",
         "won": 5,
@@ -6172,34 +6185,8 @@
         "goalDifference": 4
       },
       {
-        "team": "RCD Espanyol de Barcelona",
-        "rank": 9,
-        "played": 15,
-        "logo": "https://crests.football-data.org/80.png",
-        "won": 5,
-        "drawn": 4,
-        "lost": 6,
-        "gf": 16,
-        "ga": 15,
-        "points": 19,
-        "goalDifference": 1
-      },
-      {
-        "team": "Deportivo Alavés",
-        "rank": 10,
-        "played": 15,
-        "logo": "https://crests.football-data.org/263.png",
-        "won": 5,
-        "drawn": 4,
-        "lost": 6,
-        "gf": 21,
-        "ga": 21,
-        "points": 19,
-        "goalDifference": 0
-      },
-      {
         "team": "Villarreal CF",
-        "rank": 11,
+        "rank": 10,
         "played": 14,
         "logo": "https://crests.football-data.org/94.png",
         "won": 5,
@@ -6209,6 +6196,19 @@
         "ga": 19,
         "points": 18,
         "goalDifference": 2
+      },
+      {
+        "team": "RCD Espanyol de Barcelona",
+        "rank": 11,
+        "played": 15,
+        "logo": "https://crests.football-data.org/80.png",
+        "won": 4,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 16,
+        "ga": 16,
+        "points": 17,
+        "goalDifference": 0
       },
       {
         "team": "CA Osasuna",

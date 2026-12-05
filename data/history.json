@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-04T21:59:21.535175Z",
+  "updatedAt": "2026-12-05T08:02:26.778142Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -10520,6 +10520,45 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/511.png",
       "awayLogo": "https://crests.football-data.org/524.png"
+    },
+    {
+      "id": "football-data:561979",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Sheffield United FC",
+      "away": "West Ham United FC",
+      "utcDate": "2026-12-04T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/356.png",
+      "awayLogo": "https://crests.football-data.org/563.png"
+    },
+    {
+      "id": "football-data:564770",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Deportivo Alavés",
+      "away": "RCD Espanyol de Barcelona",
+      "utcDate": "2026-12-04T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/263.png",
+      "awayLogo": "https://crests.football-data.org/80.png"
+    },
+    {
+      "id": "football-data:567365",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Sporting Clube de Portugal",
+      "away": "CS Marítimo",
+      "utcDate": "2026-12-04T20:15:00Z",
+      "status": "FINISHED",
+      "score": "3 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/498.png",
+      "awayLogo": "https://crests.football-data.org/5575.png"
     }
   ]
 }

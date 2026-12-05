@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-05T07:59:58.407076Z",
+  "updatedAt": "2026-12-05T12:38:56.509174Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,58 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:560643",
-      "sport": "Football",
-      "competition": "Premier League",
-      "home": "Manchester City FC",
-      "away": "Fulham FC",
-      "utcDate": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/65.png",
-      "awayLogo": "https://crests.football-data.org/63.png"
-    },
-    {
-      "id": "football-data:561944",
-      "sport": "Football",
-      "competition": "Championship",
-      "home": "Southampton FC",
-      "away": "Derby County FC",
-      "utcDate": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/340.png",
-      "awayLogo": "https://crests.football-data.org/342.png"
-    },
-    {
-      "id": "football-data:561948",
-      "sport": "Football",
-      "competition": "Championship",
-      "home": "Norwich City FC",
-      "away": "Cardiff City FC",
-      "utcDate": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/68.png",
-      "awayLogo": "https://crests.football-data.org/715.png"
-    },
-    {
-      "id": "football-data:561950",
-      "sport": "Football",
-      "competition": "Championship",
-      "home": "Millwall FC",
-      "away": "Queens Park Rangers FC",
-      "utcDate": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/384.png",
-      "awayLogo": "https://crests.football-data.org/69.png"
-    },
     {
       "id": "football-data:564755",
       "sport": "Football",
@@ -5565,6 +5513,45 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/498.png",
       "awayLogo": "https://crests.football-data.org/582.png"
+    },
+    {
+      "id": "football-data:560702",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/58.png",
+      "awayLogo": "https://crests.football-data.org/341.png"
+    },
+    {
+      "id": "football-data:562025",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Bolton Wanderers FC",
+      "away": "Burnley FC",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/60.png",
+      "awayLogo": "https://crests.football-data.org/328.png"
+    },
+    {
+      "id": "football-data:562026",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/356.png",
+      "awayLogo": "https://crests.football-data.org/343.png"
     }
   ],
   "tables": {
@@ -5834,14 +5821,14 @@
       {
         "team": "Liverpool FC",
         "rank": 3,
-        "played": 13,
+        "played": 14,
         "logo": "https://crests.football-data.org/64.png",
         "won": 7,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 2,
         "gf": 21,
         "ga": 12,
-        "points": 25,
+        "points": 26,
         "goalDifference": 9
       },
       {
@@ -5897,8 +5884,21 @@
         "goalDifference": 6
       },
       {
-        "team": "Tottenham Hotspur FC",
+        "team": "Chelsea FC",
         "rank": 8,
+        "played": 14,
+        "logo": "https://crests.football-data.org/61.png",
+        "won": 6,
+        "drawn": 2,
+        "lost": 6,
+        "gf": 24,
+        "ga": 24,
+        "points": 20,
+        "goalDifference": 0
+      },
+      {
+        "team": "Tottenham Hotspur FC",
+        "rank": 9,
         "played": 13,
         "logo": "https://crests.football-data.org/73.png",
         "won": 5,
@@ -5908,19 +5908,6 @@
         "ga": 12,
         "points": 19,
         "goalDifference": 3
-      },
-      {
-        "team": "Chelsea FC",
-        "rank": 9,
-        "played": 13,
-        "logo": "https://crests.football-data.org/61.png",
-        "won": 6,
-        "drawn": 1,
-        "lost": 6,
-        "gf": 24,
-        "ga": 24,
-        "points": 19,
-        "goalDifference": 0
       },
       {
         "team": "Newcastle United FC",

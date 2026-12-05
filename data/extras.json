@@ -4,20 +4,8 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-05T07:59:55.221238Z",
+  "updatedAt": "2026-12-05T12:38:52.242462Z",
   "matches": [
-    {
-      "id": "jolpica:f1:2026:15",
-      "sport": "Formule 1",
-      "competition": "Championnat du monde F1",
-      "home": "Azerbaijan Grand Prix",
-      "away": "Baku City Circuit",
-      "utcDate": "2026-09-26T11:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
-      "eventType": "race",
-      "provider": "Jolpica-F1"
-    },
     {
       "id": "jolpica:f1:2026:16",
       "sport": "Formule 1",

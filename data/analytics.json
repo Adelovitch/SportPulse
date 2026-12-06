@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-05T20:40:35.263451Z",
+  "updatedAt": "2026-12-06T07:47:09.010548Z",
   "leagues": {
     "Bundesliga": {
       "competition": "Bundesliga",
@@ -895,22 +895,15 @@
       "teams": [
         {
           "team": "Hertha BSC",
-          "played": 13,
+          "played": 14,
           "won": 12,
-          "drawn": 1,
+          "drawn": 2,
           "lost": 0,
-          "gf": 33,
-          "ga": 9,
-          "points": 37,
+          "gf": 36,
+          "ga": 12,
+          "points": 38,
           "goalDifference": 24,
           "form": [
-            {
-              "date": "2026-10-24T11:00:00Z",
-              "opponent": "DSC Arminia Bielefeld",
-              "goalsFor": 1,
-              "goalsAgainst": 0,
-              "outcome": "V"
-            },
             {
               "date": "2026-10-31T12:00:00Z",
               "opponent": "1. FC Kaiserslautern",
@@ -938,9 +931,16 @@
               "goalsFor": 4,
               "goalsAgainst": 0,
               "outcome": "V"
+            },
+            {
+              "date": "2026-12-05T19:30:00Z",
+              "opponent": "Hannover 96",
+              "goalsFor": 3,
+              "goalsAgainst": 3,
+              "outcome": "N"
             }
           ],
-          "avgGoalsFor": 2.54
+          "avgGoalsFor": 2.57
         },
         {
           "team": "1. FC Magdeburg",
@@ -1287,22 +1287,15 @@
         },
         {
           "team": "Hannover 96",
-          "played": 13,
+          "played": 14,
           "won": 5,
-          "drawn": 3,
+          "drawn": 4,
           "lost": 5,
-          "gf": 15,
-          "ga": 19,
-          "points": 18,
+          "gf": 18,
+          "ga": 22,
+          "points": 19,
           "goalDifference": -4,
           "form": [
-            {
-              "date": "2026-10-25T12:30:00Z",
-              "opponent": "Eintracht Braunschweig",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
             {
               "date": "2026-11-01T12:30:00Z",
               "opponent": "Dynamo Dresden",
@@ -1330,9 +1323,16 @@
               "goalsFor": 1,
               "goalsAgainst": 0,
               "outcome": "V"
+            },
+            {
+              "date": "2026-12-05T19:30:00Z",
+              "opponent": "Hertha BSC",
+              "goalsFor": 3,
+              "goalsAgainst": 3,
+              "outcome": "N"
             }
           ],
-          "avgGoalsFor": 1.15
+          "avgGoalsFor": 1.29
         },
         {
           "team": "Dynamo Dresden",

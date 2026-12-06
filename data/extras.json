@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-05T20:56:02.399026Z",
+  "updatedAt": "2026-12-06T07:47:12.372786Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:16",
@@ -876,48 +876,6 @@
       "winner": "Andrea Kimi Antonelli"
     },
     {
-      "id": "thesportsdb:2601976",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Detroit Pistons",
-      "away": "Memphis Grizzlies",
-      "utcDate": "2026-12-03T00:00:00Z",
-      "status": "FINISHED",
-      "score": "97 – 89",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/5xylqk1759234535.jpg"
-    },
-    {
-      "id": "thesportsdb:2601977",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Philadelphia 76ers",
-      "away": "Denver Nuggets",
-      "utcDate": "2026-12-03T00:00:00Z",
-      "status": "FINISHED",
-      "score": "119 – 103",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/qruxvm1759233802.jpg"
-    },
-    {
-      "id": "thesportsdb:2601978",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Boston Celtics",
-      "away": "Charlotte Hornets",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "FINISHED",
-      "score": "105 – 99",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ebruh81759234440.jpg"
-    },
-    {
       "id": "thesportsdb:2601986",
       "sport": "Basketball",
       "competition": "NBA",
@@ -1054,6 +1012,48 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/anqcrx1759233371.jpg"
+    },
+    {
+      "id": "thesportsdb:2633725",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
+      "utcDate": "2026-12-08T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/31k2dh1759234697.jpg"
+    },
+    {
+      "id": "thesportsdb:2633726",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
+      "utcDate": "2026-12-08T00:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0ng3gi1759233517.jpg"
+    },
+    {
+      "id": "thesportsdb:2633727",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Chicago Bulls",
+      "away": "Brooklyn Nets",
+      "utcDate": "2026-12-08T01:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/gxbixn1759233957.jpg"
     }
   ],
   "warnings": []

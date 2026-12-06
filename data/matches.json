@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-05T20:55:59.606751Z",
+  "updatedAt": "2026-12-06T07:47:05.874554Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
@@ -436,8 +436,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannover_96_Logo.svg",
       "awayLogo": "https://i.imgur.com/apFwbYZ.png",
       "utcDate": "2026-12-05T19:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "3 – 3"
     },
     {
       "id": "openligadb:83726",

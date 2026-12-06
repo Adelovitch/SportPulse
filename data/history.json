@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-06T07:49:50.036641Z",
+  "updatedAt": "2026-12-06T18:55:46.095920Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -10597,6 +10597,19 @@
       "score": "0 – 1"
     },
     {
+      "id": "football-data:560676",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Chelsea FC",
+      "away": "Liverpool FC",
+      "utcDate": "2026-12-05T12:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/61.png",
+      "awayLogo": "https://crests.football-data.org/64.png"
+    },
+    {
       "id": "football-data:561977",
       "sport": "Football",
       "competition": "Championship",
@@ -10735,6 +10748,45 @@
       "score": "1 – 2"
     },
     {
+      "id": "football-data:560674",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Ipswich Town FC",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/341.png",
+      "awayLogo": "https://crests.football-data.org/349.png"
+    },
+    {
+      "id": "football-data:560678",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Hull City AFC",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/bournemouth.png",
+      "awayLogo": "https://crests.football-data.org/322.png"
+    },
+    {
+      "id": "football-data:560679",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Aston Villa FC",
+      "away": "Crystal Palace FC",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "score": "3 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/58.png",
+      "awayLogo": "https://crests.football-data.org/354.png"
+    },
+    {
       "id": "football-data:561978",
       "sport": "Football",
       "competition": "Championship",
@@ -10865,6 +10917,19 @@
       "awayLogo": "https://crests.football-data.org/519.png"
     },
     {
+      "id": "football-data:560673",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "utcDate": "2026-12-05T16:35:00Z",
+      "status": "FINISHED",
+      "score": "3 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/66.png",
+      "awayLogo": "https://crests.football-data.org/1076.png"
+    },
+    {
       "id": "football-data:558501",
       "sport": "Football",
       "competition": "Serie A",
@@ -10876,6 +10941,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/470.png",
       "awayLogo": "https://crests.football-data.org/108.png"
+    },
+    {
+      "id": "football-data:560680",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Brighton & Hove Albion FC",
+      "utcDate": "2026-12-05T17:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/351.png",
+      "awayLogo": "https://crests.football-data.org/397.png"
     },
     {
       "id": "football-data:564776",
@@ -11032,6 +11110,19 @@
       "awayLogo": "https://crests.football-data.org/684.png"
     },
     {
+      "id": "football-data:560677",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Brentford FC",
+      "away": "Manchester City FC",
+      "utcDate": "2026-12-05T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/402.png",
+      "awayLogo": "https://crests.football-data.org/65.png"
+    },
+    {
       "id": "football-data:564773",
       "sport": "Football",
       "competition": "La Liga",
@@ -11056,6 +11147,248 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5613.png",
       "awayLogo": "https://crests.football-data.org/712.png"
+    },
+    {
+      "id": "football-data:558815",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "SC Heerenveen",
+      "away": "SC Cambuur-Leeuwarden",
+      "utcDate": "2026-12-06T11:15:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/673.png",
+      "awayLogo": "https://crests.football-data.org/1909.png"
+    },
+    {
+      "id": "football-data:558499",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Genoa CFC",
+      "away": "Torino FC",
+      "utcDate": "2026-12-06T11:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/107.png",
+      "awayLogo": "https://crests.football-data.org/586.png"
+    },
+    {
+      "id": "football-data:561987",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Burnley FC",
+      "away": "Preston North End FC",
+      "utcDate": "2026-12-06T12:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/328.png",
+      "awayLogo": "https://crests.football-data.org/1081.png"
+    },
+    {
+      "id": "openligadb:83726",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "VfL Wolfsburg",
+      "away": "1. FC Magdeburg",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg",
+      "utcDate": "2026-12-06T12:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 3"
+    },
+    {
+      "id": "openligadb:83729",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "FC St. Pauli",
+      "away": "1. FC Heidenheim 1846",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fc_st_pauli_logo.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1._FC_Heidenheim_1846.svg",
+      "utcDate": "2026-12-06T12:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1"
+    },
+    {
+      "id": "openligadb:83732",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "SV Darmstadt 98",
+      "away": "Eintracht Braunschweig",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/de/4/45/Logo_Eintracht_Braunschweig.svg",
+      "utcDate": "2026-12-06T12:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0"
+    },
+    {
+      "id": "football-data:564768",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "CA Osasuna",
+      "away": "Elche CF",
+      "utcDate": "2026-12-06T13:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/79.png",
+      "awayLogo": "https://crests.football-data.org/285.png"
+    },
+    {
+      "id": "football-data:558811",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "AFC Ajax",
+      "away": "FC Utrecht",
+      "utcDate": "2026-12-06T13:30:00Z",
+      "status": "FINISHED",
+      "score": "4 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/678.png",
+      "awayLogo": "https://crests.football-data.org/676.png"
+    },
+    {
+      "id": "football-data:558818",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "Go Ahead Eagles",
+      "away": "FC Twente '65",
+      "utcDate": "2026-12-06T13:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/718.png",
+      "awayLogo": "https://crests.football-data.org/666.png"
+    },
+    {
+      "id": "football-data:558504",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "SS Lazio",
+      "away": "Atalanta BC",
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/110.png",
+      "awayLogo": "https://crests.football-data.org/102.png"
+    },
+    {
+      "id": "football-data:559603",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "ES Troyes AC",
+      "away": "Olympique Lyonnais",
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/531.png",
+      "awayLogo": "https://crests.football-data.org/523.png"
+    },
+    {
+      "id": "football-data:560675",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Sunderland AFC",
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/67.png",
+      "awayLogo": "https://crests.football-data.org/71.png"
+    },
+    {
+      "id": "football-data:560681",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Everton FC",
+      "away": "Fulham FC",
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/62.png",
+      "awayLogo": "https://crests.football-data.org/63.png"
+    },
+    {
+      "id": "openligadb:83262",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
+      "utcDate": "2026-12-06T14:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1"
+    },
+    {
+      "id": "football-data:564775",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Athletic Club",
+      "away": "Real Madrid CF",
+      "utcDate": "2026-12-06T15:15:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/77.png",
+      "awayLogo": "https://crests.football-data.org/86.png"
+    },
+    {
+      "id": "football-data:559608",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "Stade Rennais FC 1901",
+      "away": "Stade Brestois 29",
+      "utcDate": "2026-12-06T16:15:00Z",
+      "status": "FINISHED",
+      "score": "4 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/529.png",
+      "awayLogo": "https://crests.football-data.org/512.png"
+    },
+    {
+      "id": "football-data:560672",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "Arsenal FC",
+      "utcDate": "2026-12-06T16:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/73.png",
+      "awayLogo": "https://crests.football-data.org/57.png"
+    },
+    {
+      "id": "openligadb:83263",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "awayLogo": "https://i.imgur.com/v0tkpNx.png",
+      "utcDate": "2026-12-06T16:30:00Z",
+      "status": "FINISHED",
+      "score": "5 – 2"
+    },
+    {
+      "id": "football-data:558500",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Juventus FC",
+      "away": "Udinese Calcio",
+      "utcDate": "2026-12-06T17:00:00Z",
+      "status": "FINISHED",
+      "score": "4 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/109.png",
+      "awayLogo": "https://crests.football-data.org/115.png"
     }
   ]
 }

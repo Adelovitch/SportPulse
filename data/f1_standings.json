@@ -1,61 +1,61 @@
 {
   "source": "Jolpica-F1",
   "season": 2026,
-  "updatedAt": "2026-12-06T07:49:48.918057Z",
+  "updatedAt": "2026-12-06T20:44:51.190314Z",
   "drivers": [
     {
       "position": "1",
       "name": "Andrea Kimi Antonelli",
-      "points": "427",
+      "points": "442",
       "wins": "10",
       "team": "Mercedes"
     },
     {
       "position": "2",
       "name": "Max Verstappen",
-      "points": "316",
-      "wins": "4",
+      "points": "341",
+      "wins": "5",
       "team": "Red Bull"
     },
     {
       "position": "3",
       "name": "George Russell",
-      "points": "282",
+      "points": "292",
       "wins": "3",
       "team": "Mercedes"
     },
     {
       "position": "4",
-      "name": "Lewis Hamilton",
-      "points": "275",
-      "wins": "1",
-      "team": "Ferrari"
-    },
-    {
-      "position": "5",
       "name": "Lando Norris",
-      "points": "274",
+      "points": "286",
       "wins": "3",
       "team": "McLaren"
     },
     {
+      "position": "5",
+      "name": "Lewis Hamilton",
+      "points": "283",
+      "wins": "1",
+      "team": "Ferrari"
+    },
+    {
       "position": "6",
       "name": "Charles Leclerc",
-      "points": "256",
+      "points": "262",
       "wins": "1",
       "team": "Ferrari"
     },
     {
       "position": "7",
       "name": "Oscar Piastri",
-      "points": "182",
+      "points": "200",
       "wins": "0",
       "team": "McLaren"
     },
     {
       "position": "8",
       "name": "Isack Hadjar",
-      "points": "126",
+      "points": "130",
       "wins": "0",
       "team": "Red Bull"
     },
@@ -69,7 +69,7 @@
     {
       "position": "10",
       "name": "Pierre Gasly",
-      "points": "52",
+      "points": "54",
       "wins": "0",
       "team": "Alpine F1 Team"
     },
@@ -90,7 +90,7 @@
     {
       "position": "13",
       "name": "Oliver Bearman",
-      "points": "23",
+      "points": "24",
       "wins": "0",
       "team": "Haas F1 Team"
     },
@@ -183,29 +183,29 @@
     {
       "position": "1",
       "name": "Mercedes",
-      "points": "709",
+      "points": "734",
       "wins": "13",
       "team": null
     },
     {
       "position": "2",
       "name": "Ferrari",
-      "points": "531",
+      "points": "545",
       "wins": "2",
       "team": null
     },
     {
       "position": "3",
-      "name": "Red Bull",
-      "points": "456",
-      "wins": "4",
+      "name": "McLaren",
+      "points": "486",
+      "wins": "3",
       "team": null
     },
     {
       "position": "4",
-      "name": "McLaren",
-      "points": "456",
-      "wins": "3",
+      "name": "Red Bull",
+      "points": "485",
+      "wins": "5",
       "team": null
     },
     {
@@ -218,14 +218,14 @@
     {
       "position": "6",
       "name": "Alpine F1 Team",
-      "points": "87",
+      "points": "89",
       "wins": "0",
       "team": null
     },
     {
       "position": "7",
       "name": "Haas F1 Team",
-      "points": "31",
+      "points": "32",
       "wins": "0",
       "team": null
     },

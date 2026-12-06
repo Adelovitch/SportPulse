@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-06T18:55:46.095920Z",
+  "updatedAt": "2026-12-06T20:44:52.093288Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -11340,6 +11340,32 @@
       "awayLogo": "https://crests.football-data.org/86.png"
     },
     {
+      "id": "football-data:567366",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "CF Estrela da Amadora",
+      "away": "Gil Vicente FC",
+      "utcDate": "2026-12-06T15:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/9136.png",
+      "awayLogo": "https://crests.football-data.org/5533.png"
+    },
+    {
+      "id": "football-data:567371",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Rio Ave FC",
+      "away": "Casa Pia AC",
+      "utcDate": "2026-12-06T15:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/496.png",
+      "awayLogo": "https://crests.football-data.org/6618.png"
+    },
+    {
       "id": "football-data:559608",
       "sport": "Football",
       "competition": "Ligue 1",
@@ -11389,6 +11415,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/109.png",
       "awayLogo": "https://crests.football-data.org/115.png"
+    },
+    {
+      "id": "football-data:564774",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Getafe CF",
+      "away": "Valencia CF",
+      "utcDate": "2026-12-06T17:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/82.png",
+      "awayLogo": "https://crests.football-data.org/95.png"
+    },
+    {
+      "id": "football-data:567370",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "GD Estoril Praia",
+      "away": "Vitória SC",
+      "utcDate": "2026-12-06T18:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/582.png",
+      "awayLogo": "https://crests.football-data.org/5543.png"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-07T01:10:33.777134Z",
+  "updatedAt": "2026-12-07T08:34:28.111122Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -11456,6 +11456,19 @@
       "awayLogo": "https://crests.football-data.org/112.png"
     },
     {
+      "id": "football-data:559607",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "Olympique de Marseille",
+      "away": "OGC Nice",
+      "utcDate": "2026-12-06T19:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/516.png",
+      "awayLogo": "https://crests.football-data.org/522.png"
+    },
+    {
       "id": "football-data:564771",
       "sport": "Football",
       "competition": "La Liga",
@@ -11467,6 +11480,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/78.png",
       "awayLogo": "https://crests.football-data.org/90.png"
+    },
+    {
+      "id": "football-data:567373",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Famalicão",
+      "away": "Académico de Viseu FC",
+      "utcDate": "2026-12-06T20:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5531.png",
+      "awayLogo": "https://crests.football-data.org/5527.png"
     }
   ]
 }

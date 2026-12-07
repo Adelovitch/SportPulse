@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "totalEvents": 167,
+  "totalEvents": 171,
   "sports": {
     "Basketball": {
-      "count": 156,
+      "count": 160,
       "seasons": {
         "2026-2027": {
-          "count": 156,
+          "count": 160,
           "competitions": {
             "NBA": {
-              "count": 156,
+              "count": 160,
               "eventIds": [
                 "thesportsdb:2601667",
                 "thesportsdb:2601668",
@@ -167,7 +167,11 @@
                 "thesportsdb:2601987",
                 "thesportsdb:2601989",
                 "thesportsdb:2633718",
-                "thesportsdb:2633719"
+                "thesportsdb:2633719",
+                "thesportsdb:2633720",
+                "thesportsdb:2633722",
+                "thesportsdb:2633723",
+                "thesportsdb:2633724"
               ]
             }
           }

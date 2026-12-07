@@ -1,7 +1,7 @@
 {
   "source": "Jolpica-F1",
   "season": 2026,
-  "updatedAt": "2026-12-06T20:44:51.190314Z",
+  "updatedAt": "2026-12-07T08:34:27.922198Z",
   "drivers": [
     {
       "position": "1",
@@ -20,14 +20,14 @@
     {
       "position": "3",
       "name": "George Russell",
-      "points": "292",
+      "points": "294",
       "wins": "3",
       "team": "Mercedes"
     },
     {
       "position": "4",
       "name": "Lando Norris",
-      "points": "286",
+      "points": "284",
       "wins": "3",
       "team": "McLaren"
     },
@@ -183,7 +183,7 @@
     {
       "position": "1",
       "name": "Mercedes",
-      "points": "734",
+      "points": "736",
       "wins": "13",
       "team": null
     },
@@ -196,16 +196,16 @@
     },
     {
       "position": "3",
-      "name": "McLaren",
-      "points": "486",
-      "wins": "3",
+      "name": "Red Bull",
+      "points": "485",
+      "wins": "5",
       "team": null
     },
     {
       "position": "4",
-      "name": "Red Bull",
-      "points": "485",
-      "wins": "5",
+      "name": "McLaren",
+      "points": "484",
+      "wins": "3",
       "team": null
     },
     {

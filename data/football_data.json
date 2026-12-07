@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-07T08:31:56.741526Z",
+  "updatedAt": "2026-12-07T23:46:51.433351Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,71 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:558519",
-      "sport": "Football",
-      "competition": "Serie A",
-      "home": "AC Monza",
-      "away": "ACF Fiorentina",
-      "utcDate": "2026-11-23T19:45:00Z",
-      "status": "FINISHED",
-      "score": "3 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/5911.png",
-      "awayLogo": "https://crests.football-data.org/99.png"
-    },
-    {
-      "id": "football-data:560649",
-      "sport": "Football",
-      "competition": "Premier League",
-      "home": "Brentford FC",
-      "away": "Everton FC",
-      "utcDate": "2026-11-23T20:00:00Z",
-      "status": "FINISHED",
-      "score": "4 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/402.png",
-      "awayLogo": "https://crests.football-data.org/62.png"
-    },
-    {
-      "id": "football-data:564757",
-      "sport": "Football",
-      "competition": "La Liga",
-      "home": "Levante UD",
-      "away": "Elche CF",
-      "utcDate": "2026-11-23T20:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/88.png",
-      "awayLogo": "https://crests.football-data.org/285.png"
-    },
-    {
-      "id": "football-data:555097",
-      "sport": "Football",
-      "competition": "Série A brésilienne",
-      "home": "SC Internacional",
-      "away": "EC Vitória",
-      "utcDate": "2026-11-23T22:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 5",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/6684.png",
-      "awayLogo": "https://crests.football-data.org/1782.png"
-    },
-    {
-      "id": "football-data:555093",
-      "sport": "Football",
-      "competition": "Série A brésilienne",
-      "home": "Botafogo FR",
-      "away": "São Paulo FC",
-      "utcDate": "2026-11-23T23:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/1770.png",
-      "awayLogo": "https://crests.football-data.org/1776.png"
-    },
     {
       "id": "football-data:555099",
       "sport": "Football",
@@ -2661,8 +2596,8 @@
       "home": "Venezia FC",
       "away": "US Sassuolo Calcio",
       "utcDate": "2026-12-07T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/454.png",
       "awayLogo": "https://crests.football-data.org/471.png"
@@ -2674,8 +2609,8 @@
       "home": "ACF Fiorentina",
       "away": "Cagliari Calcio",
       "utcDate": "2026-12-07T19:45:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/99.png",
       "awayLogo": "https://crests.football-data.org/104.png"
@@ -2687,8 +2622,8 @@
       "home": "Sevilla FC",
       "away": "Málaga CF",
       "utcDate": "2026-12-07T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "6 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/559.png",
       "awayLogo": "https://crests.football-data.org/84.png"
@@ -2700,8 +2635,8 @@
       "home": "FC Alverca",
       "away": "Moreirense FC",
       "utcDate": "2026-12-07T20:15:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "4 – 2",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/7822.png",
       "awayLogo": "https://crests.football-data.org/583.png"
@@ -5071,6 +5006,45 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/354.png",
       "awayLogo": "https://crests.football-data.org/57.png"
+    },
+    {
+      "id": "football-data:567399",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "utcDate": "2026-12-28T18:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5575.png",
+      "awayLogo": "https://crests.football-data.org/5613.png"
+    },
+    {
+      "id": "football-data:567398",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "utcDate": "2026-12-28T18:45:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5533.png",
+      "awayLogo": "https://crests.football-data.org/712.png"
+    },
+    {
+      "id": "football-data:567394",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "utcDate": "2026-12-28T20:45:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/503.png",
+      "awayLogo": "https://crests.football-data.org/5529.png"
     }
   ],
   "tables": {
@@ -5628,15 +5602,15 @@
       {
         "team": "Sevilla FC",
         "rank": 5,
-        "played": 14,
+        "played": 15,
         "logo": "https://crests.football-data.org/559.png",
-        "won": 6,
+        "won": 7,
         "drawn": 4,
         "lost": 4,
-        "gf": 22,
-        "ga": 22,
-        "points": 22,
-        "goalDifference": 0
+        "gf": 28,
+        "ga": 23,
+        "points": 25,
+        "goalDifference": 5
       },
       {
         "team": "Real Sociedad de Fútbol",
@@ -5823,15 +5797,15 @@
       {
         "team": "Málaga CF",
         "rank": 20,
-        "played": 14,
+        "played": 15,
         "logo": "https://crests.football-data.org/84.png",
         "won": 0,
         "drawn": 5,
-        "lost": 9,
-        "gf": 12,
-        "ga": 28,
+        "lost": 10,
+        "gf": 13,
+        "ga": 34,
         "points": 5,
-        "goalDifference": -16
+        "goalDifference": -21
       }
     ],
     "Serie A": [
@@ -5981,15 +5955,15 @@
       {
         "team": "Cagliari Calcio",
         "rank": 12,
-        "played": 13,
+        "played": 14,
         "logo": "https://crests.football-data.org/104.png",
         "won": 5,
         "drawn": 1,
-        "lost": 7,
-        "gf": 10,
-        "ga": 18,
+        "lost": 8,
+        "gf": 11,
+        "ga": 21,
         "points": 16,
-        "goalDifference": -8
+        "goalDifference": -10
       },
       {
         "team": "Torino FC",
@@ -6033,32 +6007,45 @@
       {
         "team": "ACF Fiorentina",
         "rank": 16,
-        "played": 13,
+        "played": 14,
         "logo": "https://crests.football-data.org/99.png",
-        "won": 2,
+        "won": 3,
         "drawn": 3,
         "lost": 8,
-        "gf": 17,
-        "ga": 29,
-        "points": 9,
-        "goalDifference": -12
+        "gf": 20,
+        "ga": 30,
+        "points": 12,
+        "goalDifference": -10
+      },
+      {
+        "team": "Venezia FC",
+        "rank": 17,
+        "played": 14,
+        "logo": "https://crests.football-data.org/454.png",
+        "won": 3,
+        "drawn": 1,
+        "lost": 10,
+        "gf": 10,
+        "ga": 26,
+        "points": 10,
+        "goalDifference": -16
       },
       {
         "team": "US Sassuolo Calcio",
-        "rank": 17,
-        "played": 13,
+        "rank": 18,
+        "played": 14,
         "logo": "https://crests.football-data.org/471.png",
         "won": 2,
         "drawn": 3,
-        "lost": 8,
-        "gf": 16,
-        "ga": 31,
+        "lost": 9,
+        "gf": 17,
+        "ga": 33,
         "points": 9,
-        "goalDifference": -15
+        "goalDifference": -16
       },
       {
         "team": "Udinese Calcio",
-        "rank": 18,
+        "rank": 19,
         "played": 14,
         "logo": "https://crests.football-data.org/115.png",
         "won": 2,
@@ -6071,7 +6058,7 @@
       },
       {
         "team": "Parma Calcio 1913",
-        "rank": 19,
+        "rank": 20,
         "played": 14,
         "logo": "https://crests.football-data.org/112.png",
         "won": 2,
@@ -6081,19 +6068,6 @@
         "ga": 26,
         "points": 8,
         "goalDifference": -16
-      },
-      {
-        "team": "Venezia FC",
-        "rank": 20,
-        "played": 13,
-        "logo": "https://crests.football-data.org/454.png",
-        "won": 2,
-        "drawn": 1,
-        "lost": 10,
-        "gf": 8,
-        "ga": 25,
-        "points": 7,
-        "goalDifference": -17
       }
     ],
     "Ligue des champions": [
@@ -6908,8 +6882,21 @@
         "goalDifference": -1
       },
       {
-        "team": "FC Famalicão",
+        "team": "FC Alverca",
         "rank": 9,
+        "played": 13,
+        "logo": "https://crests.football-data.org/7822.png",
+        "won": 5,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 20,
+        "ga": 18,
+        "points": 18,
+        "goalDifference": 2
+      },
+      {
+        "team": "FC Famalicão",
+        "rank": 10,
         "played": 13,
         "logo": "https://crests.football-data.org/5531.png",
         "won": 4,
@@ -6919,19 +6906,6 @@
         "ga": 19,
         "points": 16,
         "goalDifference": -1
-      },
-      {
-        "team": "FC Alverca",
-        "rank": 10,
-        "played": 12,
-        "logo": "https://crests.football-data.org/7822.png",
-        "won": 4,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 16,
-        "ga": 16,
-        "points": 15,
-        "goalDifference": 0
       },
       {
         "team": "CF Estrela da Amadora",
@@ -6949,15 +6923,15 @@
       {
         "team": "Moreirense FC",
         "rank": 12,
-        "played": 12,
+        "played": 13,
         "logo": "https://crests.football-data.org/583.png",
         "won": 4,
         "drawn": 2,
-        "lost": 6,
-        "gf": 13,
-        "ga": 20,
+        "lost": 7,
+        "gf": 15,
+        "ga": 24,
         "points": 14,
-        "goalDifference": -7
+        "goalDifference": -9
       },
       {
         "team": "CD Nacional",

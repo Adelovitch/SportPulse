@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-07T08:34:28.111122Z",
+  "updatedAt": "2026-12-07T23:49:20.414030Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -11493,6 +11493,58 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5531.png",
       "awayLogo": "https://crests.football-data.org/5527.png"
+    },
+    {
+      "id": "football-data:558506",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Venezia FC",
+      "away": "US Sassuolo Calcio",
+      "utcDate": "2026-12-07T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/454.png",
+      "awayLogo": "https://crests.football-data.org/471.png"
+    },
+    {
+      "id": "football-data:558503",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "ACF Fiorentina",
+      "away": "Cagliari Calcio",
+      "utcDate": "2026-12-07T19:45:00Z",
+      "status": "FINISHED",
+      "score": "3 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/99.png",
+      "awayLogo": "https://crests.football-data.org/104.png"
+    },
+    {
+      "id": "football-data:564769",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Sevilla FC",
+      "away": "Málaga CF",
+      "utcDate": "2026-12-07T20:00:00Z",
+      "status": "FINISHED",
+      "score": "6 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/559.png",
+      "awayLogo": "https://crests.football-data.org/84.png"
+    },
+    {
+      "id": "football-data:567367",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Alverca",
+      "away": "Moreirense FC",
+      "utcDate": "2026-12-07T20:15:00Z",
+      "status": "FINISHED",
+      "score": "4 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/7822.png",
+      "awayLogo": "https://crests.football-data.org/583.png"
     }
   ]
 }

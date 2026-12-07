@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-06T18:55:46.002941Z",
+  "updatedAt": "2026-12-07T01:10:33.680370Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -3884,16 +3884,16 @@
         },
         {
           "position": "4",
-          "driver": "Lando Norris",
-          "driverId": "norris",
-          "team": "McLaren",
+          "driver": "George Russell",
+          "driverId": "russell",
+          "team": "Mercedes",
           "points": "12"
         },
         {
           "position": "5",
-          "driver": "George Russell",
-          "driverId": "russell",
-          "team": "Mercedes",
+          "driver": "Lando Norris",
+          "driverId": "norris",
+          "team": "McLaren",
           "points": "10"
         },
         {
@@ -4017,6 +4017,34 @@
         }
       ],
       "winner": "Max Verstappen"
+    },
+    {
+      "id": "thesportsdb:2633718",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Houston Rockets",
+      "away": "Phoenix Suns",
+      "utcDate": "2026-12-06T20:30:00Z",
+      "status": "FINISHED",
+      "score": "121 – 110",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ztzi8v1759233800.jpg"
+    },
+    {
+      "id": "thesportsdb:2633719",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "utcDate": "2026-12-06T22:00:00Z",
+      "status": "FINISHED",
+      "score": "136 – 109",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/h628461759234604.jpg"
     }
   ]
 }

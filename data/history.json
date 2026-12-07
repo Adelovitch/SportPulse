@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-06T20:44:52.093288Z",
+  "updatedAt": "2026-12-07T01:10:33.777134Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -11441,6 +11441,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/582.png",
       "awayLogo": "https://crests.football-data.org/5543.png"
+    },
+    {
+      "id": "football-data:558505",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "AC Milan",
+      "away": "Parma Calcio 1913",
+      "utcDate": "2026-12-06T19:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/98.png",
+      "awayLogo": "https://crests.football-data.org/112.png"
+    },
+    {
+      "id": "football-data:564771",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Club Atlético de Madrid",
+      "away": "Real Betis Balompié",
+      "utcDate": "2026-12-06T20:00:00Z",
+      "status": "FINISHED",
+      "score": "5 – 6",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/78.png",
+      "awayLogo": "https://crests.football-data.org/90.png"
     }
   ]
 }

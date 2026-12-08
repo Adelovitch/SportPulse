@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 899,
+  "totalMatches": 916,
   "seasons": {
     "2026-2027": {
-      "count": 899,
+      "count": 916,
       "competitions": {
         "2. Bundesliga": {
           "count": 72,
@@ -162,7 +162,7 @@
           ]
         },
         "Championship": {
-          "count": 133,
+          "count": 141,
           "matchIds": [
             "football-data:561826",
             "football-data:561857",
@@ -296,7 +296,15 @@
             "football-data:561985",
             "football-data:561986",
             "football-data:561987",
-            "football-data:561988"
+            "football-data:561988",
+            "football-data:561989",
+            "football-data:561990",
+            "football-data:561991",
+            "football-data:561992",
+            "football-data:561993",
+            "football-data:561994",
+            "football-data:561995",
+            "football-data:561996"
           ]
         },
         "Eredivisie": {
@@ -540,7 +548,7 @@
           ]
         },
         "Ligue des champions": {
-          "count": 72,
+          "count": 81,
           "matchIds": [
             "football-data:575341",
             "football-data:575342",
@@ -613,7 +621,16 @@
             "football-data:575409",
             "football-data:575410",
             "football-data:575411",
-            "football-data:575412"
+            "football-data:575412",
+            "football-data:575413",
+            "football-data:575414",
+            "football-data:575415",
+            "football-data:575416",
+            "football-data:575417",
+            "football-data:575418",
+            "football-data:575419",
+            "football-data:575420",
+            "football-data:575421"
           ]
         },
         "Premier League": {

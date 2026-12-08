@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-08T02:16:22.422147Z",
+  "updatedAt": "2026-12-08T18:45:13.662074Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,32 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:575395",
-      "sport": "Football",
-      "competition": "Ligue des champions",
-      "home": "Galatasaray SK",
-      "away": "Aston Villa FC",
-      "utcDate": "2026-11-24T17:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/610.png",
-      "awayLogo": "https://crests.football-data.org/58.png"
-    },
-    {
-      "id": "football-data:575396",
-      "sport": "Football",
-      "competition": "Ligue des champions",
-      "home": "FK Bodø/Glimt",
-      "away": "LASK Linz",
-      "utcDate": "2026-11-24T17:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/5721.png",
-      "awayLogo": "https://crests.football-data.org/2016.png"
-    },
     {
       "id": "football-data:561953",
       "sport": "Football",
@@ -5032,6 +5006,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/503.png",
       "awayLogo": "https://crests.football-data.org/5529.png"
+    },
+    {
+      "id": "football-data:562044",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "utcDate": "2026-12-29T18:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/404.png",
+      "awayLogo": "https://crests.football-data.org/59.png"
+    },
+    {
+      "id": "football-data:567393",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Casa Pia AC",
+      "away": "FC Famalicão",
+      "utcDate": "2026-12-29T18:45:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/6618.png",
+      "awayLogo": "https://crests.football-data.org/5531.png"
     }
   ],
   "tables": {
@@ -6241,8 +6241,21 @@
         "goalDifference": 0
       },
       {
-        "team": "FC Bayern München",
+        "team": "Villarreal CF",
         "rank": 15,
+        "played": 6,
+        "logo": "https://crests.football-data.org/94.png",
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "gf": 11,
+        "ga": 15,
+        "points": 9,
+        "goalDifference": -4
+      },
+      {
+        "team": "FC Bayern München",
+        "rank": 16,
         "played": 5,
         "logo": "https://crests.football-data.org/5.png",
         "won": 2,
@@ -6255,7 +6268,7 @@
       },
       {
         "team": "Fenerbahçe SK",
-        "rank": 16,
+        "rank": 17,
         "played": 5,
         "logo": "https://crests.football-data.org/613.png",
         "won": 2,
@@ -6268,7 +6281,7 @@
       },
       {
         "team": "VfB Stuttgart",
-        "rank": 17,
+        "rank": 18,
         "played": 5,
         "logo": "https://crests.football-data.org/10.png",
         "won": 2,
@@ -6281,7 +6294,7 @@
       },
       {
         "team": "Club Atlético de Madrid",
-        "rank": 18,
+        "rank": 19,
         "played": 5,
         "logo": "https://crests.football-data.org/78.png",
         "won": 2,
@@ -6294,7 +6307,7 @@
       },
       {
         "team": "Manchester United FC",
-        "rank": 19,
+        "rank": 20,
         "played": 5,
         "logo": "https://crests.football-data.org/66.png",
         "won": 2,
@@ -6306,8 +6319,21 @@
         "goalDifference": 0
       },
       {
+        "team": "Viking FK",
+        "rank": 21,
+        "played": 6,
+        "logo": "https://crests.football-data.org/5720.png",
+        "won": 2,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 11,
+        "ga": 13,
+        "points": 7,
+        "goalDifference": -2
+      },
+      {
         "team": "FK Bodø/Glimt",
-        "rank": 20,
+        "rank": 22,
         "played": 5,
         "logo": "https://crests.football-data.org/5721.png",
         "won": 2,
@@ -6320,7 +6346,7 @@
       },
       {
         "team": "LASK Linz",
-        "rank": 21,
+        "rank": 23,
         "played": 5,
         "logo": "https://crests.football-data.org/2016.png",
         "won": 2,
@@ -6333,7 +6359,7 @@
       },
       {
         "team": "FC Porto",
-        "rank": 22,
+        "rank": 24,
         "played": 5,
         "logo": "https://crests.football-data.org/503.png",
         "won": 2,
@@ -6346,7 +6372,7 @@
       },
       {
         "team": "RB Leipzig",
-        "rank": 23,
+        "rank": 25,
         "played": 5,
         "logo": "https://crests.football-data.org/721.png",
         "won": 2,
@@ -6358,21 +6384,8 @@
         "goalDifference": -4
       },
       {
-        "team": "Villarreal CF",
-        "rank": 24,
-        "played": 5,
-        "logo": "https://crests.football-data.org/94.png",
-        "won": 2,
-        "drawn": 0,
-        "lost": 3,
-        "gf": 9,
-        "ga": 14,
-        "points": 6,
-        "goalDifference": -5
-      },
-      {
         "team": "AS Roma",
-        "rank": 25,
+        "rank": 26,
         "played": 5,
         "logo": "https://crests.football-data.org/100.png",
         "won": 1,
@@ -6385,7 +6398,7 @@
       },
       {
         "team": "FK Shakhtar Donetsk",
-        "rank": 26,
+        "rank": 27,
         "played": 5,
         "logo": "https://crests.football-data.org/1887.png",
         "won": 1,
@@ -6395,19 +6408,6 @@
         "ga": 5,
         "points": 4,
         "goalDifference": -1
-      },
-      {
-        "team": "Viking FK",
-        "rank": 27,
-        "played": 5,
-        "logo": "https://crests.football-data.org/5720.png",
-        "won": 1,
-        "drawn": 1,
-        "lost": 3,
-        "gf": 9,
-        "ga": 12,
-        "points": 4,
-        "goalDifference": -3
       },
       {
         "team": "SSC Napoli",
@@ -6464,28 +6464,28 @@
       {
         "team": "Feyenoord Rotterdam",
         "rank": 32,
-        "played": 5,
+        "played": 6,
         "logo": "https://crests.football-data.org/675.png",
         "won": 1,
         "drawn": 0,
-        "lost": 4,
-        "gf": 4,
-        "ga": 12,
-        "points": 3,
-        "goalDifference": -8
-      },
-      {
-        "team": "Sabah FK",
-        "rank": 33,
-        "played": 5,
-        "logo": "https://crests.football-data.org/10233.png",
-        "won": 1,
-        "drawn": 0,
-        "lost": 4,
+        "lost": 5,
         "gf": 5,
         "ga": 14,
         "points": 3,
         "goalDifference": -9
+      },
+      {
+        "team": "Sabah FK",
+        "rank": 33,
+        "played": 6,
+        "logo": "https://crests.football-data.org/10233.png",
+        "won": 1,
+        "drawn": 0,
+        "lost": 5,
+        "gf": 6,
+        "ga": 16,
+        "points": 3,
+        "goalDifference": -10
       },
       {
         "team": "Racing Club de Lens",

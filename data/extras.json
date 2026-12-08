@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-07T23:46:47.153568Z",
+  "updatedAt": "2026-12-08T02:16:17.364102Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:16",
@@ -1000,6 +1000,20 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0ng3gi1759233517.jpg"
     },
     {
+      "id": "thesportsdb:2633728",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "New Orleans Pelicans",
+      "away": "Golden State Warriors",
+      "utcDate": "2026-12-08T01:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/fxe3wn1759234349.jpg"
+    },
+    {
       "id": "thesportsdb:2633727",
       "sport": "Basketball",
       "competition": "NBA",
@@ -1012,6 +1026,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/gxbixn1759233957.jpg"
+    },
+    {
+      "id": "thesportsdb:2633729",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "New York Knicks",
+      "utcDate": "2026-12-11T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/h2u2g91759234669.jpg"
     }
   ],
   "warnings": []

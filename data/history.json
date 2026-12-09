@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-08T22:21:06.286530Z",
+  "updatedAt": "2026-12-09T22:21:06.802161Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -11766,6 +11766,71 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1899.png",
       "awayLogo": "https://crests.football-data.org/610.png"
+    },
+    {
+      "id": "football-data:564698",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Athletic Club",
+      "utcDate": "2026-12-09T19:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 5",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/87.png",
+      "awayLogo": "https://crests.football-data.org/77.png"
+    },
+    {
+      "id": "football-data:561998",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Preston North End FC",
+      "away": "Portsmouth FC",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1081.png",
+      "awayLogo": "https://crests.football-data.org/325.png"
+    },
+    {
+      "id": "football-data:561999",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Lincoln City FC",
+      "away": "Stoke City FC",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1126.png",
+      "awayLogo": "https://crests.football-data.org/70.png"
+    },
+    {
+      "id": "football-data:562000",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Derby County FC",
+      "away": "Bristol City FC",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "FINISHED",
+      "score": "3 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/342.png",
+      "awayLogo": "https://crests.football-data.org/387.png"
+    },
+    {
+      "id": "football-data:561997",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Southampton FC",
+      "away": "Burnley FC",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/340.png",
+      "awayLogo": "https://crests.football-data.org/328.png"
     }
   ]
 }

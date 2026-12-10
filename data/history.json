@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-09T22:21:06.802161Z",
+  "updatedAt": "2026-12-10T03:21:33.791270Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -11768,6 +11768,32 @@
       "awayLogo": "https://crests.football-data.org/610.png"
     },
     {
+      "id": "football-data:575422",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "Real Betis Balompié",
+      "away": "Como 1907",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/90.png",
+      "awayLogo": "https://crests.football-data.org/7397.png"
+    },
+    {
+      "id": "football-data:575423",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "ŠK Slovan Bratislava",
+      "away": "FK Shakhtar Donetsk",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/7509.png",
+      "awayLogo": "https://crests.football-data.org/1887.png"
+    },
+    {
       "id": "football-data:564698",
       "sport": "Football",
       "competition": "La Liga",
@@ -11831,6 +11857,97 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/340.png",
       "awayLogo": "https://crests.football-data.org/328.png"
+    },
+    {
+      "id": "football-data:575280",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "Arsenal FC",
+      "away": "Real Madrid CF",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 4",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/57.png",
+      "awayLogo": "https://crests.football-data.org/86.png"
+    },
+    {
+      "id": "football-data:575286",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "Borussia Dortmund",
+      "away": "FC Internazionale Milano",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/4.png",
+      "awayLogo": "https://crests.football-data.org/108.png"
+    },
+    {
+      "id": "football-data:575290",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "PSV",
+      "away": "Club Atlético de Madrid",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/674.png",
+      "awayLogo": "https://crests.football-data.org/78.png"
+    },
+    {
+      "id": "football-data:575295",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "Liverpool FC",
+      "away": "FC Porto",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/64.png",
+      "awayLogo": "https://crests.football-data.org/503.png"
+    },
+    {
+      "id": "football-data:575315",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "Racing Club de Lens",
+      "away": "FK Bodø/Glimt",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "4 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/546.png",
+      "awayLogo": "https://crests.football-data.org/5721.png"
+    },
+    {
+      "id": "football-data:575317",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "LASK Linz",
+      "away": "Fenerbahçe SK",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/2016.png",
+      "awayLogo": "https://crests.football-data.org/613.png"
+    },
+    {
+      "id": "football-data:575322",
+      "sport": "Football",
+      "competition": "Ligue des champions",
+      "home": "VfB Stuttgart",
+      "away": "Lille OSC",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/10.png",
+      "awayLogo": "https://crests.football-data.org/521.png"
     }
   ]
 }

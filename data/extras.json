@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-09T22:18:28.448813Z",
+  "updatedAt": "2026-12-10T03:18:58.062168Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:16",
@@ -888,48 +888,6 @@
       "winner": "Max Verstappen"
     },
     {
-      "id": "thesportsdb:2633722",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Clippers",
-      "utcDate": "2026-12-07T00:00:00Z",
-      "status": "FINISHED",
-      "score": "105 – 104",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/lafjur1759234219.jpg"
-    },
-    {
-      "id": "thesportsdb:2633723",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Oklahoma City Thunder",
-      "away": "Los Angeles Lakers",
-      "utcDate": "2026-12-07T00:00:00Z",
-      "status": "FINISHED",
-      "score": "113 – 117",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/6zhugy1759234741.jpg"
-    },
-    {
-      "id": "thesportsdb:2633724",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Denver Nuggets",
-      "away": "Sacramento Kings",
-      "utcDate": "2026-12-07T02:00:00Z",
-      "status": "FINISHED",
-      "score": "115 – 102",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/anqcrx1759233371.jpg"
-    },
-    {
       "id": "thesportsdb:2633725",
       "sport": "Basketball",
       "competition": "NBA",
@@ -1026,6 +984,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/tsjrgl1759234291.jpg"
+    },
+    {
+      "id": "thesportsdb:2601990",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "Milwaukee Bucks",
+      "utcDate": "2026-12-12T22:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/okjaae1759233670.jpg"
     }
   ],
   "warnings": []

@@ -1,48 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-11T15:22:06.448444Z",
+  "updatedAt": "2026-12-11T20:43:09.983542Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83707",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "1. FC Heidenheim 1846",
-      "away": "1. FC Nürnberg",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1._FC_Heidenheim_1846.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/1._FC_Nürnberg_logo.svg",
-      "utcDate": "2026-11-27T17:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 1"
-    },
-    {
-      "id": "openligadb:83709",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "VfL Bochum",
-      "away": "SV Darmstadt 98",
-      "homeLogo": "https://i.imgur.com/5jy3Gfr.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
-      "utcDate": "2026-11-27T17:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 0"
-    },
-    {
-      "id": "openligadb:83253",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "SV Werder Bremen",
-      "away": "Borussia Mönchengladbach",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-      "awayLogo": "https://i.imgur.com/KSIk0Eu.png",
-      "utcDate": "2026-11-27T19:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 3"
-    },
     {
       "id": "openligadb:83708",
       "sport": "Football",
@@ -448,8 +412,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg",
       "utcDate": "2026-12-11T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "2 – 2"
     },
     {
       "id": "openligadb:83748",
@@ -460,8 +424,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/1._FC_Nürnberg_logo.svg",
       "utcDate": "2026-12-11T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "1 – 1"
     },
     {
       "id": "openligadb:83269",

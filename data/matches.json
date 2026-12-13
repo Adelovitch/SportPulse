@@ -1,72 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-13T04:39:12.543792Z",
+  "updatedAt": "2026-12-13T16:43:35.519732Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83715",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "1. FC Magdeburg",
-      "away": "Energie Cottbus",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg",
-      "utcDate": "2026-11-29T12:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1"
-    },
-    {
-      "id": "openligadb:83717",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "Eintracht Braunschweig",
-      "away": "VfL Wolfsburg",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/de/4/45/Logo_Eintracht_Braunschweig.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png",
-      "utcDate": "2026-11-29T12:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1"
-    },
-    {
-      "id": "openligadb:83719",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "SpVgg Greuther Fürth",
-      "away": "DSC Arminia Bielefeld",
-      "homeLogo": "https://i.imgur.com/pwuVbKr.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
-      "utcDate": "2026-11-29T12:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 0"
-    },
-    {
-      "id": "openligadb:83249",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "homeLogo": "https://i.imgur.com/r3mvi0h.png",
-      "awayLogo": "https://i.imgur.com/Rpwsjz1.png",
-      "utcDate": "2026-11-29T14:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 2"
-    },
-    {
-      "id": "openligadb:83248",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "TSG Hoffenheim",
-      "away": "FC Augsburg",
-      "homeLogo": "https://i.imgur.com/gF0PfEl.png",
-      "awayLogo": "https://i.imgur.com/sdE62e2.png",
-      "utcDate": "2026-11-29T16:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 4"
-    },
     {
       "id": "openligadb:83246",
       "sport": "Football",
@@ -448,8 +388,8 @@
       "homeLogo": "https://i.imgur.com/5jy3Gfr.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1._FC_Heidenheim_1846.svg",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "4 – 2"
     },
     {
       "id": "openligadb:83750",
@@ -460,8 +400,8 @@
       "homeLogo": "https://i.imgur.com/pwuVbKr.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "0 – 2"
     },
     {
       "id": "openligadb:83751",
@@ -472,8 +412,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/VfL_Osnabrueck_Logo_2021%E2%80%93.svg/960px-VfL_Osnabrueck_Logo_2021%E2%80%93.svg.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fc_st_pauli_logo.svg",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "0 – 0"
     },
     {
       "id": "openligadb:83267",
@@ -484,8 +424,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
       "awayLogo": "https://i.imgur.com/r3mvi0h.png",
       "utcDate": "2026-12-13T14:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "1 – 4"
     },
     {
       "id": "openligadb:83266",

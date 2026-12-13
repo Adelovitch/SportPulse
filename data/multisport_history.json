@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-13T04:41:52.952773Z",
+  "updatedAt": "2026-12-13T16:46:12.853514Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4269,6 +4269,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/t4wzqo1759233535.jpg"
+    },
+    {
+      "id": "thesportsdb:2601997",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Atlanta Hawks",
+      "utcDate": "2026-12-13T03:00:00Z",
+      "status": "FINISHED",
+      "score": "114 – 121",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/no3yud1759233929.jpg"
     }
   ]
 }

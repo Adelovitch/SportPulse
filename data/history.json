@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-13T16:46:12.935132Z",
+  "updatedAt": "2026-12-13T21:57:30.890005Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -12588,6 +12588,19 @@
       "awayLogo": "https://crests.football-data.org/1912.png"
     },
     {
+      "id": "football-data:558498",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "SS Lazio",
+      "away": "AS Roma",
+      "utcDate": "2026-12-13T11:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/110.png",
+      "awayLogo": "https://crests.football-data.org/100.png"
+    },
+    {
       "id": "openligadb:83744",
       "sport": "Football",
       "competition": "2. Bundesliga",
@@ -12661,6 +12674,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/672.png",
       "awayLogo": "https://crests.football-data.org/680.png"
+    },
+    {
+      "id": "football-data:558495",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "FC Internazionale Milano",
+      "away": "Torino FC",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "status": "FINISHED",
+      "score": "3 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/108.png",
+      "awayLogo": "https://crests.football-data.org/586.png"
     },
     {
       "id": "football-data:559601",
@@ -12738,6 +12764,173 @@
       "utcDate": "2026-12-13T14:30:00Z",
       "status": "FINISHED",
       "score": "1 – 4"
+    },
+    {
+      "id": "football-data:564781",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "RC Deportivo La Coruña",
+      "away": "Athletic Club",
+      "utcDate": "2026-12-13T15:15:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/560.png",
+      "awayLogo": "https://crests.football-data.org/77.png"
+    },
+    {
+      "id": "football-data:567377",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Casa Pia AC",
+      "away": "CD Nacional",
+      "utcDate": "2026-12-13T15:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/6618.png",
+      "awayLogo": "https://crests.football-data.org/5529.png"
+    },
+    {
+      "id": "football-data:567379",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Moreirense FC",
+      "away": "FC Famalicão",
+      "utcDate": "2026-12-13T15:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/583.png",
+      "awayLogo": "https://crests.football-data.org/5531.png"
+    },
+    {
+      "id": "football-data:559600",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "Stade Rennais FC 1901",
+      "away": "AS Monaco FC",
+      "utcDate": "2026-12-13T16:15:00Z",
+      "status": "FINISHED",
+      "score": "4 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/529.png",
+      "awayLogo": "https://crests.football-data.org/548.png"
+    },
+    {
+      "id": "football-data:560687",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Aston Villa FC",
+      "utcDate": "2026-12-13T16:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 6",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1076.png",
+      "awayLogo": "https://crests.football-data.org/58.png"
+    },
+    {
+      "id": "openligadb:83266",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "TSG Hoffenheim",
+      "away": "FC Bayern München",
+      "homeLogo": "https://i.imgur.com/gF0PfEl.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "utcDate": "2026-12-13T16:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 1"
+    },
+    {
+      "id": "football-data:558493",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Parma Calcio 1913",
+      "away": "ACF Fiorentina",
+      "utcDate": "2026-12-13T17:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/112.png",
+      "awayLogo": "https://crests.football-data.org/99.png"
+    },
+    {
+      "id": "football-data:564786",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Getafe CF",
+      "utcDate": "2026-12-13T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/92.png",
+      "awayLogo": "https://crests.football-data.org/82.png"
+    },
+    {
+      "id": "football-data:567378",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Vitória SC",
+      "away": "FC Alverca",
+      "utcDate": "2026-12-13T18:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5543.png",
+      "awayLogo": "https://crests.football-data.org/7822.png"
+    },
+    {
+      "id": "openligadb:83271",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "SV Werder Bremen",
+      "away": "Bayer 04 Leverkusen",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
+      "utcDate": "2026-12-13T18:30:00Z",
+      "status": "FINISHED",
+      "score": "0 – 3"
+    },
+    {
+      "id": "football-data:560683",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Manchester United FC",
+      "utcDate": "2026-12-13T19:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/354.png",
+      "awayLogo": "https://crests.football-data.org/66.png"
+    },
+    {
+      "id": "football-data:558489",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "SSC Napoli",
+      "away": "AC Milan",
+      "utcDate": "2026-12-13T19:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/113.png",
+      "awayLogo": "https://crests.football-data.org/98.png"
+    },
+    {
+      "id": "football-data:559594",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "Olympique Lyonnais",
+      "away": "Olympique de Marseille",
+      "utcDate": "2026-12-13T19:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/523.png",
+      "awayLogo": "https://crests.football-data.org/516.png"
     }
   ]
 }

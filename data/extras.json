@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-13T16:43:38.215940Z",
+  "updatedAt": "2026-12-13T21:55:01.872383Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:17",
@@ -974,32 +974,32 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/t4wzqo1759233535.jpg"
     },
     {
-      "id": "thesportsdb:2601997",
+      "id": "thesportsdb:2601999",
       "sport": "Basketball",
       "competition": "NBA",
-      "home": "Portland Trail Blazers",
-      "away": "Atlanta Hawks",
-      "utcDate": "2026-12-13T03:00:00Z",
-      "status": "FINISHED",
-      "score": "114 – 121",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/no3yud1759233929.jpg"
-    },
-    {
-      "id": "thesportsdb:2601998",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Brooklyn Nets",
-      "away": "Boston Celtics",
-      "utcDate": "2026-12-13T20:00:00Z",
+      "home": "Oklahoma City Thunder",
+      "away": "Toronto Raptors",
+      "utcDate": "2026-12-13T20:30:00Z",
       "status": "SCHEDULED",
       "score": null,
       "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/6zy56l1759234018.jpg"
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0pu2b11759234046.jpg"
+    },
+    {
+      "id": "thesportsdb:2602000",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Detroit Pistons",
+      "utcDate": "2026-12-13T22:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/6j1ipi1759233386.jpg"
     },
     {
       "id": "thesportsdb:2602002",

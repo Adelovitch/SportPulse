@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-13T04:39:15.166115Z",
+  "updatedAt": "2026-12-13T21:54:59.981401Z",
   "leagues": {
     "Bundesliga": {
       "competition": "Bundesliga",
@@ -55,72 +55,16 @@
           "avgGoalsFor": 1.77
         },
         {
-          "team": "FC Bayern München",
-          "played": 12,
-          "won": 7,
-          "drawn": 5,
-          "lost": 0,
-          "gf": 31,
-          "ga": 10,
-          "points": 26,
-          "goalDifference": 21,
-          "form": [
-            {
-              "date": "2026-10-31T17:30:00Z",
-              "opponent": "Borussia Dortmund",
-              "goalsFor": 2,
-              "goalsAgainst": 2,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-11-07T14:30:00Z",
-              "opponent": "1. FSV Mainz 05",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-11-20T19:30:00Z",
-              "opponent": "1. FC Köln",
-              "goalsFor": 1,
-              "goalsAgainst": 1,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-11-28T14:30:00Z",
-              "opponent": "Hamburger SV",
-              "goalsFor": 0,
-              "goalsAgainst": 0,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-12-04T19:30:00Z",
-              "opponent": "SC Paderborn 07",
-              "goalsFor": 1,
-              "goalsAgainst": 0,
-              "outcome": "V"
-            }
-          ],
-          "avgGoalsFor": 2.58
-        },
-        {
           "team": "Bayer 04 Leverkusen",
-          "played": 12,
-          "won": 8,
+          "played": 13,
+          "won": 9,
           "drawn": 1,
           "lost": 3,
-          "gf": 29,
+          "gf": 32,
           "ga": 19,
-          "points": 25,
-          "goalDifference": 10,
+          "points": 28,
+          "goalDifference": 13,
           "form": [
-            {
-              "date": "2026-10-31T14:30:00Z",
-              "opponent": "VfB Stuttgart",
-              "goalsFor": 2,
-              "goalsAgainst": 4,
-              "outcome": "D"
-            },
             {
               "date": "2026-11-08T14:30:00Z",
               "opponent": "1. FC Köln",
@@ -148,28 +92,28 @@
               "goalsFor": 3,
               "goalsAgainst": 1,
               "outcome": "V"
+            },
+            {
+              "date": "2026-12-13T18:30:00Z",
+              "opponent": "SV Werder Bremen",
+              "goalsFor": 3,
+              "goalsAgainst": 0,
+              "outcome": "V"
             }
           ],
-          "avgGoalsFor": 2.42
+          "avgGoalsFor": 2.46
         },
         {
           "team": "SC Freiburg",
-          "played": 12,
-          "won": 7,
+          "played": 13,
+          "won": 8,
           "drawn": 3,
           "lost": 2,
-          "gf": 24,
-          "ga": 13,
-          "points": 24,
-          "goalDifference": 11,
+          "gf": 28,
+          "ga": 14,
+          "points": 27,
+          "goalDifference": 14,
           "form": [
-            {
-              "date": "2026-10-31T14:30:00Z",
-              "opponent": "FC Augsburg",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            },
             {
               "date": "2026-11-08T16:30:00Z",
               "opponent": "1. FC Union Berlin",
@@ -197,9 +141,65 @@
               "goalsFor": 1,
               "goalsAgainst": 1,
               "outcome": "N"
+            },
+            {
+              "date": "2026-12-13T14:30:00Z",
+              "opponent": "1. FSV Mainz 05",
+              "goalsFor": 4,
+              "goalsAgainst": 1,
+              "outcome": "V"
             }
           ],
-          "avgGoalsFor": 2.0
+          "avgGoalsFor": 2.15
+        },
+        {
+          "team": "FC Bayern München",
+          "played": 13,
+          "won": 7,
+          "drawn": 5,
+          "lost": 1,
+          "gf": 32,
+          "ga": 13,
+          "points": 26,
+          "goalDifference": 19,
+          "form": [
+            {
+              "date": "2026-11-07T14:30:00Z",
+              "opponent": "1. FSV Mainz 05",
+              "goalsFor": 2,
+              "goalsAgainst": 1,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-20T19:30:00Z",
+              "opponent": "1. FC Köln",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "outcome": "N"
+            },
+            {
+              "date": "2026-11-28T14:30:00Z",
+              "opponent": "Hamburger SV",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "outcome": "N"
+            },
+            {
+              "date": "2026-12-04T19:30:00Z",
+              "opponent": "SC Paderborn 07",
+              "goalsFor": 1,
+              "goalsAgainst": 0,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-12-13T16:30:00Z",
+              "opponent": "TSG Hoffenheim",
+              "goalsFor": 1,
+              "goalsAgainst": 3,
+              "outcome": "D"
+            }
+          ],
+          "avgGoalsFor": 2.46
         },
         {
           "team": "RB Leipzig",
@@ -301,22 +301,15 @@
         },
         {
           "team": "SV Werder Bremen",
-          "played": 12,
+          "played": 13,
           "won": 5,
           "drawn": 4,
-          "lost": 3,
+          "lost": 4,
           "gf": 25,
-          "ga": 20,
+          "ga": 23,
           "points": 19,
-          "goalDifference": 5,
+          "goalDifference": 2,
           "form": [
-            {
-              "date": "2026-10-31T14:30:00Z",
-              "opponent": "TSG Hoffenheim",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "outcome": "V"
-            },
             {
               "date": "2026-11-07T17:30:00Z",
               "opponent": "VfB Stuttgart",
@@ -344,9 +337,16 @@
               "goalsFor": 1,
               "goalsAgainst": 2,
               "outcome": "D"
+            },
+            {
+              "date": "2026-12-13T18:30:00Z",
+              "opponent": "Bayer 04 Leverkusen",
+              "goalsFor": 0,
+              "goalsAgainst": 3,
+              "outcome": "D"
             }
           ],
-          "avgGoalsFor": 2.08
+          "avgGoalsFor": 1.92
         },
         {
           "team": "SV 07 Elversberg",
@@ -546,22 +546,15 @@
         },
         {
           "team": "1. FSV Mainz 05",
-          "played": 12,
+          "played": 13,
           "won": 5,
           "drawn": 1,
-          "lost": 6,
-          "gf": 24,
-          "ga": 24,
+          "lost": 7,
+          "gf": 25,
+          "ga": 28,
           "points": 16,
-          "goalDifference": 0,
+          "goalDifference": -3,
           "form": [
-            {
-              "date": "2026-10-30T19:30:00Z",
-              "opponent": "SV 07 Elversberg",
-              "goalsFor": 1,
-              "goalsAgainst": 4,
-              "outcome": "D"
-            },
             {
               "date": "2026-11-07T14:30:00Z",
               "opponent": "FC Bayern München",
@@ -589,9 +582,65 @@
               "goalsFor": 3,
               "goalsAgainst": 1,
               "outcome": "V"
+            },
+            {
+              "date": "2026-12-13T14:30:00Z",
+              "opponent": "SC Freiburg",
+              "goalsFor": 1,
+              "goalsAgainst": 4,
+              "outcome": "D"
             }
           ],
-          "avgGoalsFor": 2.0
+          "avgGoalsFor": 1.92
+        },
+        {
+          "team": "TSG Hoffenheim",
+          "played": 13,
+          "won": 5,
+          "drawn": 1,
+          "lost": 7,
+          "gf": 20,
+          "ga": 24,
+          "points": 16,
+          "goalDifference": -4,
+          "form": [
+            {
+              "date": "2026-11-08T18:30:00Z",
+              "opponent": "FC Schalke 04",
+              "goalsFor": 2,
+              "goalsAgainst": 1,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-21T14:30:00Z",
+              "opponent": "Eintracht Frankfurt",
+              "goalsFor": 0,
+              "goalsAgainst": 1,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-11-29T16:30:00Z",
+              "opponent": "FC Augsburg",
+              "goalsFor": 0,
+              "goalsAgainst": 4,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-12-05T14:30:00Z",
+              "opponent": "SC Freiburg",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "outcome": "N"
+            },
+            {
+              "date": "2026-12-13T16:30:00Z",
+              "opponent": "FC Bayern München",
+              "goalsFor": 3,
+              "goalsAgainst": 1,
+              "outcome": "V"
+            }
+          ],
+          "avgGoalsFor": 1.54
         },
         {
           "team": "Hamburger SV",
@@ -690,55 +739,6 @@
             }
           ],
           "avgGoalsFor": 1.31
-        },
-        {
-          "team": "TSG Hoffenheim",
-          "played": 12,
-          "won": 4,
-          "drawn": 1,
-          "lost": 7,
-          "gf": 17,
-          "ga": 23,
-          "points": 13,
-          "goalDifference": -6,
-          "form": [
-            {
-              "date": "2026-10-31T14:30:00Z",
-              "opponent": "SV Werder Bremen",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-08T18:30:00Z",
-              "opponent": "FC Schalke 04",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-11-21T14:30:00Z",
-              "opponent": "Eintracht Frankfurt",
-              "goalsFor": 0,
-              "goalsAgainst": 1,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-29T16:30:00Z",
-              "opponent": "FC Augsburg",
-              "goalsFor": 0,
-              "goalsAgainst": 4,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-12-05T14:30:00Z",
-              "opponent": "SC Freiburg",
-              "goalsFor": 1,
-              "goalsAgainst": 1,
-              "outcome": "N"
-            }
-          ],
-          "avgGoalsFor": 1.42
         },
         {
           "team": "FC Schalke 04",
@@ -992,6 +992,55 @@
           "avgGoalsFor": 2.2
         },
         {
+          "team": "VfL Wolfsburg",
+          "played": 15,
+          "won": 7,
+          "drawn": 5,
+          "lost": 3,
+          "gf": 32,
+          "ga": 20,
+          "points": 26,
+          "goalDifference": 12,
+          "form": [
+            {
+              "date": "2026-11-07T19:30:00Z",
+              "opponent": "Hertha BSC",
+              "goalsFor": 1,
+              "goalsAgainst": 2,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-11-21T12:00:00Z",
+              "opponent": "Holstein Kiel",
+              "goalsFor": 3,
+              "goalsAgainst": 0,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-29T12:30:00Z",
+              "opponent": "Eintracht Braunschweig",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "outcome": "N"
+            },
+            {
+              "date": "2026-12-06T12:30:00Z",
+              "opponent": "1. FC Magdeburg",
+              "goalsFor": 0,
+              "goalsAgainst": 3,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-12-13T12:30:00Z",
+              "opponent": "SpVgg Greuther Fürth",
+              "goalsFor": 2,
+              "goalsAgainst": 0,
+              "outcome": "V"
+            }
+          ],
+          "avgGoalsFor": 2.13
+        },
+        {
           "team": "1. FC Kaiserslautern",
           "played": 15,
           "won": 7,
@@ -1090,53 +1139,53 @@
           "avgGoalsFor": 2.0
         },
         {
-          "team": "VfL Wolfsburg",
-          "played": 14,
-          "won": 6,
-          "drawn": 5,
-          "lost": 3,
-          "gf": 30,
-          "ga": 20,
+          "team": "VfL Bochum",
+          "played": 15,
+          "won": 7,
+          "drawn": 2,
+          "lost": 6,
+          "gf": 20,
+          "ga": 18,
           "points": 23,
-          "goalDifference": 10,
+          "goalDifference": 2,
           "form": [
             {
-              "date": "2026-10-31T12:00:00Z",
-              "opponent": "VfL Osnabrück",
+              "date": "2026-11-08T12:30:00Z",
+              "opponent": "Karlsruher SC",
+              "goalsFor": 3,
+              "goalsAgainst": 2,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-21T19:30:00Z",
+              "opponent": "FC St. Pauli",
+              "goalsFor": 0,
+              "goalsAgainst": 2,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-11-27T17:30:00Z",
+              "opponent": "SV Darmstadt 98",
               "goalsFor": 2,
               "goalsAgainst": 0,
               "outcome": "V"
             },
             {
-              "date": "2026-11-07T19:30:00Z",
-              "opponent": "Hertha BSC",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-21T12:00:00Z",
-              "opponent": "Holstein Kiel",
+              "date": "2026-12-05T12:00:00Z",
+              "opponent": "1. FC Nürnberg",
               "goalsFor": 3,
-              "goalsAgainst": 0,
+              "goalsAgainst": 1,
               "outcome": "V"
             },
             {
-              "date": "2026-11-29T12:30:00Z",
-              "opponent": "Eintracht Braunschweig",
-              "goalsFor": 1,
-              "goalsAgainst": 1,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-12-06T12:30:00Z",
-              "opponent": "1. FC Magdeburg",
-              "goalsFor": 0,
-              "goalsAgainst": 3,
-              "outcome": "D"
+              "date": "2026-12-13T12:30:00Z",
+              "opponent": "1. FC Heidenheim 1846",
+              "goalsFor": 4,
+              "goalsAgainst": 2,
+              "outcome": "V"
             }
           ],
-          "avgGoalsFor": 2.14
+          "avgGoalsFor": 1.33
         },
         {
           "team": "DSC Arminia Bielefeld",
@@ -1188,55 +1237,6 @@
           "avgGoalsFor": 1.4
         },
         {
-          "team": "VfL Bochum",
-          "played": 14,
-          "won": 6,
-          "drawn": 2,
-          "lost": 6,
-          "gf": 16,
-          "ga": 16,
-          "points": 20,
-          "goalDifference": 0,
-          "form": [
-            {
-              "date": "2026-10-30T17:30:00Z",
-              "opponent": "Energie Cottbus",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-11-08T12:30:00Z",
-              "opponent": "Karlsruher SC",
-              "goalsFor": 3,
-              "goalsAgainst": 2,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-11-21T19:30:00Z",
-              "opponent": "FC St. Pauli",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-27T17:30:00Z",
-              "opponent": "SV Darmstadt 98",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-12-05T12:00:00Z",
-              "opponent": "1. FC Nürnberg",
-              "goalsFor": 3,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            }
-          ],
-          "avgGoalsFor": 1.14
-        },
-        {
           "team": "Dynamo Dresden",
           "played": 15,
           "won": 5,
@@ -1286,23 +1286,65 @@
           "avgGoalsFor": 1.47
         },
         {
-          "team": "1. FC Heidenheim 1846",
-          "played": 14,
-          "won": 5,
-          "drawn": 4,
-          "lost": 5,
-          "gf": 24,
-          "ga": 26,
+          "team": "FC St. Pauli",
+          "played": 15,
+          "won": 4,
+          "drawn": 7,
+          "lost": 4,
+          "gf": 18,
+          "ga": 19,
           "points": 19,
-          "goalDifference": -2,
+          "goalDifference": -1,
           "form": [
             {
-              "date": "2026-10-31T19:30:00Z",
-              "opponent": "Karlsruher SC",
+              "date": "2026-11-08T12:30:00Z",
+              "opponent": "1. FC Magdeburg",
+              "goalsFor": 1,
+              "goalsAgainst": 4,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-11-21T19:30:00Z",
+              "opponent": "VfL Bochum",
+              "goalsFor": 2,
+              "goalsAgainst": 0,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-11-28T12:00:00Z",
+              "opponent": "Dynamo Dresden",
               "goalsFor": 1,
               "goalsAgainst": 2,
               "outcome": "D"
             },
+            {
+              "date": "2026-12-06T12:30:00Z",
+              "opponent": "1. FC Heidenheim 1846",
+              "goalsFor": 2,
+              "goalsAgainst": 1,
+              "outcome": "V"
+            },
+            {
+              "date": "2026-12-13T12:30:00Z",
+              "opponent": "VfL Osnabrück",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "outcome": "N"
+            }
+          ],
+          "avgGoalsFor": 1.2
+        },
+        {
+          "team": "1. FC Heidenheim 1846",
+          "played": 15,
+          "won": 5,
+          "drawn": 4,
+          "lost": 6,
+          "gf": 26,
+          "ga": 30,
+          "points": 19,
+          "goalDifference": -4,
+          "form": [
             {
               "date": "2026-11-08T12:30:00Z",
               "opponent": "Hannover 96",
@@ -1330,9 +1372,16 @@
               "goalsFor": 1,
               "goalsAgainst": 2,
               "outcome": "D"
+            },
+            {
+              "date": "2026-12-13T12:30:00Z",
+              "opponent": "VfL Bochum",
+              "goalsFor": 2,
+              "goalsAgainst": 4,
+              "outcome": "D"
             }
           ],
-          "avgGoalsFor": 1.71
+          "avgGoalsFor": 1.73
         },
         {
           "team": "Hannover 96",
@@ -1431,55 +1480,6 @@
             }
           ],
           "avgGoalsFor": 1.53
-        },
-        {
-          "team": "FC St. Pauli",
-          "played": 14,
-          "won": 4,
-          "drawn": 6,
-          "lost": 4,
-          "gf": 18,
-          "ga": 19,
-          "points": 18,
-          "goalDifference": -1,
-          "form": [
-            {
-              "date": "2026-11-01T12:30:00Z",
-              "opponent": "1. FC Nürnberg",
-              "goalsFor": 1,
-              "goalsAgainst": 3,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-08T12:30:00Z",
-              "opponent": "1. FC Magdeburg",
-              "goalsFor": 1,
-              "goalsAgainst": 4,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-21T19:30:00Z",
-              "opponent": "VfL Bochum",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "outcome": "V"
-            },
-            {
-              "date": "2026-11-28T12:00:00Z",
-              "opponent": "Dynamo Dresden",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-12-06T12:30:00Z",
-              "opponent": "1. FC Heidenheim 1846",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "outcome": "V"
-            }
-          ],
-          "avgGoalsFor": 1.29
         },
         {
           "team": "Holstein Kiel",
@@ -1629,23 +1629,65 @@
           "avgGoalsFor": 1.4
         },
         {
-          "team": "SpVgg Greuther Fürth",
-          "played": 14,
+          "team": "VfL Osnabrück",
+          "played": 15,
           "won": 3,
           "drawn": 4,
-          "lost": 7,
-          "gf": 16,
-          "ga": 24,
+          "lost": 8,
+          "gf": 15,
+          "ga": 21,
           "points": 13,
-          "goalDifference": -8,
+          "goalDifference": -6,
           "form": [
             {
-              "date": "2026-11-01T12:30:00Z",
-              "opponent": "Holstein Kiel",
-              "goalsFor": 1,
-              "goalsAgainst": 0,
-              "outcome": "V"
+              "date": "2026-11-07T12:00:00Z",
+              "opponent": "1. FC Kaiserslautern",
+              "goalsFor": 0,
+              "goalsAgainst": 1,
+              "outcome": "D"
             },
+            {
+              "date": "2026-11-22T12:30:00Z",
+              "opponent": "Karlsruher SC",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "outcome": "N"
+            },
+            {
+              "date": "2026-11-28T19:30:00Z",
+              "opponent": "Hannover 96",
+              "goalsFor": 0,
+              "goalsAgainst": 1,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-12-04T17:30:00Z",
+              "opponent": "Energie Cottbus",
+              "goalsFor": 1,
+              "goalsAgainst": 2,
+              "outcome": "D"
+            },
+            {
+              "date": "2026-12-13T12:30:00Z",
+              "opponent": "FC St. Pauli",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "outcome": "N"
+            }
+          ],
+          "avgGoalsFor": 1.0
+        },
+        {
+          "team": "SpVgg Greuther Fürth",
+          "played": 15,
+          "won": 3,
+          "drawn": 4,
+          "lost": 8,
+          "gf": 16,
+          "ga": 26,
+          "points": 13,
+          "goalDifference": -10,
+          "form": [
             {
               "date": "2026-11-06T17:30:00Z",
               "opponent": "Dynamo Dresden",
@@ -1673,53 +1715,11 @@
               "goalsFor": 2,
               "goalsAgainst": 3,
               "outcome": "D"
-            }
-          ],
-          "avgGoalsFor": 1.14
-        },
-        {
-          "team": "VfL Osnabrück",
-          "played": 14,
-          "won": 3,
-          "drawn": 3,
-          "lost": 8,
-          "gf": 15,
-          "ga": 21,
-          "points": 12,
-          "goalDifference": -6,
-          "form": [
+            },
             {
-              "date": "2026-10-31T12:00:00Z",
+              "date": "2026-12-13T12:30:00Z",
               "opponent": "VfL Wolfsburg",
               "goalsFor": 0,
-              "goalsAgainst": 2,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-07T12:00:00Z",
-              "opponent": "1. FC Kaiserslautern",
-              "goalsFor": 0,
-              "goalsAgainst": 1,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-11-22T12:30:00Z",
-              "opponent": "Karlsruher SC",
-              "goalsFor": 0,
-              "goalsAgainst": 0,
-              "outcome": "N"
-            },
-            {
-              "date": "2026-11-28T19:30:00Z",
-              "opponent": "Hannover 96",
-              "goalsFor": 0,
-              "goalsAgainst": 1,
-              "outcome": "D"
-            },
-            {
-              "date": "2026-12-04T17:30:00Z",
-              "opponent": "Energie Cottbus",
-              "goalsFor": 1,
               "goalsAgainst": 2,
               "outcome": "D"
             }

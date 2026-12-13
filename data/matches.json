@@ -1,24 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-13T16:43:35.519732Z",
+  "updatedAt": "2026-12-13T21:54:57.865744Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83246",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "Bayer 04 Leverkusen",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-      "utcDate": "2026-11-29T18:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 2"
-    },
     {
       "id": "openligadb:83741",
       "sport": "Football",
@@ -436,8 +424,8 @@
       "homeLogo": "https://i.imgur.com/gF0PfEl.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
       "utcDate": "2026-12-13T16:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "3 – 1"
     },
     {
       "id": "openligadb:83271",
@@ -448,8 +436,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
       "utcDate": "2026-12-13T18:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "0 – 3"
     },
     {
       "id": "openligadb:83760",

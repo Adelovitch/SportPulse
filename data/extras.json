@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-13T02:45:02.419555Z",
+  "updatedAt": "2026-12-13T04:39:17.748737Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:16",
@@ -964,8 +964,8 @@
       "home": "Philadelphia 76ers",
       "away": "Orlando Magic",
       "utcDate": "2026-12-13T00:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "100 – 118",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
@@ -978,26 +978,12 @@
       "home": "Cleveland Cavaliers",
       "away": "Golden State Warriors",
       "utcDate": "2026-12-13T01:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "106 – 116",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/t4wzqo1759233535.jpg"
-    },
-    {
-      "id": "thesportsdb:2601996",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Utah Jazz",
-      "away": "Denver Nuggets",
-      "utcDate": "2026-12-13T02:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/z8u7s91759234736.jpg"
     },
     {
       "id": "thesportsdb:2601997",
@@ -1012,6 +998,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/no3yud1759233929.jpg"
+    },
+    {
+      "id": "thesportsdb:2601998",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Brooklyn Nets",
+      "away": "Boston Celtics",
+      "utcDate": "2026-12-13T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/6zy56l1759234018.jpg"
     },
     {
       "id": "thesportsdb:2602002",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-13T21:57:30.890005Z",
+  "updatedAt": "2026-12-14T14:31:14.160931Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -12805,6 +12805,19 @@
       "awayLogo": "https://crests.football-data.org/5531.png"
     },
     {
+      "id": "football-data:558807",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "AZ",
+      "away": "NEC",
+      "utcDate": "2026-12-13T15:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/682.png",
+      "awayLogo": "https://crests.football-data.org/1915.png"
+    },
+    {
       "id": "football-data:559600",
       "sport": "Football",
       "competition": "Ligue 1",
@@ -12894,6 +12907,19 @@
       "score": "0 – 3"
     },
     {
+      "id": "football-data:558801",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "AFC Ajax",
+      "away": "SC Cambuur-Leeuwarden",
+      "utcDate": "2026-12-13T19:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/678.png",
+      "awayLogo": "https://crests.football-data.org/1909.png"
+    },
+    {
       "id": "football-data:560683",
       "sport": "Football",
       "competition": "Premier League",
@@ -12931,6 +12957,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/523.png",
       "awayLogo": "https://crests.football-data.org/516.png"
+    },
+    {
+      "id": "football-data:564780",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Real Madrid CF",
+      "away": "CA Osasuna",
+      "utcDate": "2026-12-13T20:00:00Z",
+      "status": "FINISHED",
+      "score": "5 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/86.png",
+      "awayLogo": "https://crests.football-data.org/79.png"
+    },
+    {
+      "id": "football-data:567382",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "CF Estrela da Amadora",
+      "utcDate": "2026-12-13T20:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/503.png",
+      "awayLogo": "https://crests.football-data.org/9136.png"
     }
   ]
 }

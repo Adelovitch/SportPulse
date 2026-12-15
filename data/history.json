@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-14T14:31:14.160931Z",
+  "updatedAt": "2026-12-15T14:10:52.148042Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -12983,6 +12983,45 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/503.png",
       "awayLogo": "https://crests.football-data.org/9136.png"
+    },
+    {
+      "id": "football-data:558497",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Atalanta BC",
+      "away": "Genoa CFC",
+      "utcDate": "2026-12-14T17:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/102.png",
+      "awayLogo": "https://crests.football-data.org/107.png"
+    },
+    {
+      "id": "football-data:558496",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Juventus FC",
+      "away": "AC Monza",
+      "utcDate": "2026-12-14T19:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/109.png",
+      "awayLogo": "https://crests.football-data.org/5911.png"
+    },
+    {
+      "id": "football-data:564778",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "RC Celta de Vigo",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/80.png",
+      "awayLogo": "https://crests.football-data.org/558.png"
     }
   ]
 }

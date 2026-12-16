@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-15T14:08:20.033955Z",
+  "updatedAt": "2026-12-16T08:41:34.828078Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:17",
@@ -876,48 +876,6 @@
       "winner": "Max Verstappen"
     },
     {
-      "id": "thesportsdb:2601991",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Washington Wizards",
-      "away": "Charlotte Hornets",
-      "utcDate": "2026-12-13T00:00:00Z",
-      "status": "FINISHED",
-      "score": "90 – 96",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/d23n7m1759234323.jpg"
-    },
-    {
-      "id": "thesportsdb:2601992",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Philadelphia 76ers",
-      "away": "Orlando Magic",
-      "utcDate": "2026-12-13T00:30:00Z",
-      "status": "FINISHED",
-      "score": "100 – 118",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/sx2x4x1759233403.jpg"
-    },
-    {
-      "id": "thesportsdb:2601993",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Cleveland Cavaliers",
-      "away": "Golden State Warriors",
-      "utcDate": "2026-12-13T01:00:00Z",
-      "status": "FINISHED",
-      "score": "106 – 116",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/t4wzqo1759233535.jpg"
-    },
-    {
       "id": "thesportsdb:2602002",
       "sport": "Basketball",
       "competition": "NBA",
@@ -988,28 +946,14 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/dhpgse1759233817.jpg"
     },
     {
-      "id": "thesportsdb:2602014",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Los Angeles Lakers",
-      "away": "New Orleans Pelicans",
-      "utcDate": "2026-12-15T03:00:00Z",
-      "status": "FINISHED",
-      "score": "111 – 103",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/yurqv01759234436.jpg"
-    },
-    {
       "id": "thesportsdb:2602015",
       "sport": "Basketball",
       "competition": "NBA",
       "home": "Cleveland Cavaliers",
       "away": "San Antonio Spurs",
       "utcDate": "2026-12-16T01:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "113 – 117",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
@@ -1022,8 +966,8 @@
       "home": "Portland Trail Blazers",
       "away": "Denver Nuggets",
       "utcDate": "2026-12-16T04:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "111 – 120",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
@@ -1070,6 +1014,48 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/n7cpaq1759233918.jpg"
+    },
+    {
+      "id": "thesportsdb:2602030",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "utcDate": "2026-12-18T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/gbyxv61759234586.jpg"
+    },
+    {
+      "id": "thesportsdb:2602031",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "utcDate": "2026-12-18T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/5m1fh71759233593.jpg"
+    },
+    {
+      "id": "thesportsdb:2602032",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "utcDate": "2026-12-18T02:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/nvvckj1759233851.jpg"
     }
   ],
   "warnings": []

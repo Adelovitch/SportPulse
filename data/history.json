@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-15T14:10:52.148042Z",
+  "updatedAt": "2026-12-16T08:44:09.232328Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -13011,6 +13011,19 @@
       "awayLogo": "https://crests.football-data.org/5911.png"
     },
     {
+      "id": "football-data:560684",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/322.png",
+      "awayLogo": "https://crests.football-data.org/73.png"
+    },
+    {
       "id": "football-data:564778",
       "sport": "Football",
       "competition": "La Liga",
@@ -13022,6 +13035,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/80.png",
       "awayLogo": "https://crests.football-data.org/558.png"
+    },
+    {
+      "id": "football-data:567381",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Braga",
+      "utcDate": "2026-12-14T20:15:00Z",
+      "status": "FINISHED",
+      "score": "3 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1903.png",
+      "awayLogo": "https://crests.football-data.org/5613.png"
     }
   ]
 }

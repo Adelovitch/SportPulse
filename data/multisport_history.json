@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-17T06:08:11.527827Z",
+  "updatedAt": "2026-12-18T02:34:15.893808Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4451,6 +4451,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/gvh1cr1759233088.jpg"
+    },
+    {
+      "id": "thesportsdb:2602031",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "utcDate": "2026-12-18T00:00:00Z",
+      "status": "FINISHED",
+      "score": "111 – 108",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/5m1fh71759233593.jpg"
     }
   ]
 }

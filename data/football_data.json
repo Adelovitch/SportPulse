@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-17T22:14:16.331514Z",
+  "updatedAt": "2026-12-18T02:31:46.970086Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -4780,7 +4780,7 @@
         "team": "Le Mans FC",
         "rank": 13,
         "played": 14,
-        "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+        "logo": "https://crests.football-data.org/535.png",
         "won": 3,
         "drawn": 6,
         "lost": 5,

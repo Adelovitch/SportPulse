@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 1016,
+  "totalMatches": 1023,
   "seasons": {
     "2026-2027": {
-      "count": 1016,
+      "count": 1023,
       "competitions": {
         "2. Bundesliga": {
-          "count": 81,
+          "count": 83,
           "matchIds": [
             "openligadb:83608",
             "openligadb:83609",
@@ -90,11 +90,13 @@
             "openligadb:83748",
             "openligadb:83749",
             "openligadb:83750",
-            "openligadb:83751"
+            "openligadb:83751",
+            "openligadb:83760",
+            "openligadb:83766"
           ]
         },
         "Bundesliga": {
-          "count": 81,
+          "count": 82,
           "matchIds": [
             "openligadb:83192",
             "openligadb:83193",
@@ -176,11 +178,12 @@
             "openligadb:83269",
             "openligadb:83270",
             "openligadb:83271",
-            "openligadb:83272"
+            "openligadb:83272",
+            "openligadb:83273"
           ]
         },
         "Championship": {
-          "count": 157,
+          "count": 158,
           "matchIds": [
             "football-data:561826",
             "football-data:561857",
@@ -338,12 +341,14 @@
             "football-data:562009",
             "football-data:562010",
             "football-data:562011",
-            "football-data:562012"
+            "football-data:562012",
+            "football-data:562021"
           ]
         },
         "Eredivisie": {
-          "count": 79,
+          "count": 80,
           "matchIds": [
+            "football-data:558794",
             "football-data:558801",
             "football-data:558802",
             "football-data:558803",
@@ -878,8 +883,10 @@
           ]
         },
         "Serie A": {
-          "count": 100,
+          "count": 102,
           "matchIds": [
+            "football-data:558482",
+            "football-data:558486",
             "football-data:558489",
             "football-data:558490",
             "football-data:558491",

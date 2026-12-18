@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-18T02:34:15.893808Z",
+  "updatedAt": "2026-12-18T05:38:30.424438Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4453,6 +4453,20 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/gvh1cr1759233088.jpg"
     },
     {
+      "id": "thesportsdb:2602030",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "utcDate": "2026-12-18T00:00:00Z",
+      "status": "FINISHED",
+      "score": "100 – 108",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/gbyxv61759234586.jpg"
+    },
+    {
       "id": "thesportsdb:2602031",
       "sport": "Basketball",
       "competition": "NBA",
@@ -4465,6 +4479,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/5m1fh71759233593.jpg"
+    },
+    {
+      "id": "thesportsdb:2602032",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "utcDate": "2026-12-18T02:00:00Z",
+      "status": "FINISHED",
+      "score": "115 – 122",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/nvvckj1759233851.jpg"
     }
   ]
 }

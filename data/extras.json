@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-18T02:31:41.193694Z",
+  "updatedAt": "2026-12-18T05:35:59.183996Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:17",
@@ -952,8 +952,8 @@
       "home": "Indiana Pacers",
       "away": "Portland Trail Blazers",
       "utcDate": "2026-12-18T00:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "100 – 108",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
@@ -980,8 +980,8 @@
       "home": "Denver Nuggets",
       "away": "Atlanta Hawks",
       "utcDate": "2026-12-18T02:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "115 – 122",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",

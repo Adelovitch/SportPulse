@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-18T22:09:49.695963Z",
+  "updatedAt": "2026-12-18T23:46:50.736878Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -2115,8 +2115,8 @@
       "home": "Frosinone Calcio",
       "away": "SS Lazio",
       "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 6",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/470.png",
       "awayLogo": "https://crests.football-data.org/110.png"
@@ -2141,8 +2141,8 @@
       "home": "US Lecce",
       "away": "FC Internazionale Milano",
       "utcDate": "2026-12-18T19:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 5",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5890.png",
       "awayLogo": "https://crests.football-data.org/108.png"
@@ -2154,8 +2154,8 @@
       "home": "West Bromwich Albion FC",
       "away": "Sheffield United FC",
       "utcDate": "2026-12-18T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2 – 0",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/74.png",
       "awayLogo": "https://crests.football-data.org/356.png"
@@ -4715,7 +4715,7 @@
         "team": "Le Mans FC",
         "rank": 13,
         "played": 14,
-        "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+        "logo": "https://crests.football-data.org/535.png",
         "won": 3,
         "drawn": 6,
         "lost": 5,

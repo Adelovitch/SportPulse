@@ -1,84 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-19T12:29:05.249515Z",
+  "updatedAt": "2026-12-19T19:19:48.737670Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83256",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "1. FSV Mainz 05",
-      "homeLogo": "https://i.imgur.com/Rpwsjz1.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 3"
-    },
-    {
-      "id": "openligadb:83257",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-      "awayLogo": "https://i.imgur.com/KSIk0Eu.png",
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 1"
-    },
-    {
-      "id": "openligadb:83258",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim",
-      "homeLogo": "https://i.imgur.com/r3mvi0h.png",
-      "awayLogo": "https://i.imgur.com/gF0PfEl.png",
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1"
-    },
-    {
-      "id": "openligadb:83260",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "1. FC Köln",
-      "homeLogo": "https://i.imgur.com/sdE62e2.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 0"
-    },
-    {
-      "id": "openligadb:83261",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "Hamburger SV",
-      "homeLogo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 2"
-    },
-    {
-      "id": "openligadb:83259",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "SV Werder Bremen",
-      "homeLogo": "https://i.imgur.com/X8NFkOb.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-      "utcDate": "2026-12-05T17:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1"
-    },
     {
       "id": "openligadb:83731",
       "sport": "Football",
@@ -412,8 +340,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
       "utcDate": "2026-12-19T12:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "1 – 1"
     },
     {
       "id": "openligadb:83753",
@@ -424,8 +352,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fc_st_pauli_logo.svg",
       "awayLogo": "https://i.imgur.com/apFwbYZ.png",
       "utcDate": "2026-12-19T12:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "1 – 4"
     },
     {
       "id": "openligadb:83765",
@@ -436,8 +364,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karlsruher_SC_Logo_2.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logo_SG_Dynamo_Dresden_neu.svg/960px-Logo_SG_Dynamo_Dresden_neu.svg.png",
       "utcDate": "2026-12-19T12:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "3 – 4"
     },
     {
       "id": "openligadb:83275",
@@ -448,8 +376,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
       "awayLogo": "https://i.imgur.com/X8NFkOb.png",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "4 – 1"
     },
     {
       "id": "openligadb:83277",
@@ -460,8 +388,8 @@
       "homeLogo": "https://i.imgur.com/sdE62e2.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "3 – 2"
     },
     {
       "id": "openligadb:83278",
@@ -472,8 +400,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "2 – 2"
     },
     {
       "id": "openligadb:83281",
@@ -484,8 +412,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "1 – 1"
     },
     {
       "id": "openligadb:83274",

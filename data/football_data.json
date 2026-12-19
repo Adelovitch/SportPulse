@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-18T23:46:50.736878Z",
+  "updatedAt": "2026-12-19T05:26:33.469043Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -2115,8 +2115,8 @@
       "home": "Frosinone Calcio",
       "away": "SS Lazio",
       "utcDate": "2026-12-18T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 6",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/470.png",
       "awayLogo": "https://crests.football-data.org/110.png"
@@ -2141,8 +2141,8 @@
       "home": "US Lecce",
       "away": "FC Internazionale Milano",
       "utcDate": "2026-12-18T19:45:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 5",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5890.png",
       "awayLogo": "https://crests.football-data.org/108.png"

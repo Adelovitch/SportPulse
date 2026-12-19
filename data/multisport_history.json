@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-18T05:38:30.424438Z",
+  "updatedAt": "2026-12-19T05:29:05.563823Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4493,6 +4493,62 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/nvvckj1759233851.jpg"
+    },
+    {
+      "id": "thesportsdb:2602033",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Washington Wizards",
+      "away": "New York Knicks",
+      "utcDate": "2026-12-19T00:00:00Z",
+      "status": "FINISHED",
+      "score": "108 – 105",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/k5qlx01759234151.jpg"
+    },
+    {
+      "id": "thesportsdb:2602034",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "Oklahoma City Thunder",
+      "utcDate": "2026-12-19T00:00:00Z",
+      "status": "FINISHED",
+      "score": "121 – 109",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/cd4cl71759233285.jpg"
+    },
+    {
+      "id": "thesportsdb:2602035",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Miami Heat",
+      "away": "Los Angeles Clippers",
+      "utcDate": "2026-12-19T01:00:00Z",
+      "status": "FINISHED",
+      "score": "117 – 106",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/zq8uml1759233471.jpg"
+    },
+    {
+      "id": "thesportsdb:2602044",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "San Antonio Spurs",
+      "away": "Chicago Bulls",
+      "utcDate": "2026-12-19T01:00:00Z",
+      "status": "FINISHED",
+      "score": "107 – 111",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/4yy9z41759234711.jpg"
     }
   ]
 }

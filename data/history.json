@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-19T19:22:27.113054Z",
+  "updatedAt": "2026-12-19T21:30:45.888300Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -13428,6 +13428,69 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/98.png",
       "awayLogo": "https://crests.football-data.org/7397.png"
+    },
+    {
+      "id": "football-data:564792",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "CA Osasuna",
+      "away": "Villarreal CF",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/79.png",
+      "awayLogo": "https://crests.football-data.org/94.png"
+    },
+    {
+      "id": "openligadb:83274",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "homeLogo": "https://i.imgur.com/Rpwsjz1.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0"
+    },
+    {
+      "id": "football-data:558793",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "utcDate": "2026-12-19T17:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1920.png",
+      "awayLogo": "https://crests.football-data.org/6806.png"
+    },
+    {
+      "id": "football-data:567388",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Alverca",
+      "away": "Gil Vicente FC",
+      "utcDate": "2026-12-19T18:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/7822.png",
+      "awayLogo": "https://crests.football-data.org/5533.png"
+    },
+    {
+      "id": "openligadb:83762",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "VfL Bochum",
+      "away": "1. FC Magdeburg",
+      "homeLogo": "https://i.imgur.com/5jy3Gfr.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg",
+      "utcDate": "2026-12-19T19:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 3"
     }
   ]
 }

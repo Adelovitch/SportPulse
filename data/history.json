@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-19T21:30:45.888300Z",
+  "updatedAt": "2026-12-19T22:26:24.030157Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -13491,6 +13491,45 @@
       "utcDate": "2026-12-19T19:30:00Z",
       "status": "FINISHED",
       "score": "2 – 3"
+    },
+    {
+      "id": "football-data:558481",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "AS Roma",
+      "away": "Juventus FC",
+      "utcDate": "2026-12-19T19:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 3",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/100.png",
+      "awayLogo": "https://crests.football-data.org/109.png"
+    },
+    {
+      "id": "football-data:558799",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "FC Utrecht",
+      "away": "SC Heerenveen",
+      "utcDate": "2026-12-19T20:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/676.png",
+      "awayLogo": "https://crests.football-data.org/673.png"
+    },
+    {
+      "id": "football-data:564793",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "FC Barcelona",
+      "away": "Real Sociedad de Fútbol",
+      "utcDate": "2026-12-19T20:00:00Z",
+      "status": "FINISHED",
+      "score": "3 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/81.png",
+      "awayLogo": "https://crests.football-data.org/92.png"
     }
   ]
 }

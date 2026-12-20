@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-20T05:16:15.474876Z",
+  "updatedAt": "2026-12-20T12:36:01.648721Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,45 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:558815",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "home": "SC Heerenveen",
-      "away": "SC Cambuur-Leeuwarden",
-      "utcDate": "2026-12-06T11:15:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/673.png",
-      "awayLogo": "https://crests.football-data.org/1909.png"
-    },
-    {
-      "id": "football-data:558499",
-      "sport": "Football",
-      "competition": "Serie A",
-      "home": "Genoa CFC",
-      "away": "Torino FC",
-      "utcDate": "2026-12-06T11:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 2",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/107.png",
-      "awayLogo": "https://crests.football-data.org/586.png"
-    },
-    {
-      "id": "football-data:561987",
-      "sport": "Football",
-      "competition": "Championship",
-      "home": "Burnley FC",
-      "away": "Preston North End FC",
-      "utcDate": "2026-12-06T12:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/328.png",
-      "awayLogo": "https://crests.football-data.org/1081.png"
-    },
     {
       "id": "football-data:564768",
       "sport": "Football",
@@ -1790,8 +1751,8 @@
       "home": "US Sassuolo Calcio",
       "away": "Parma Calcio 1913",
       "utcDate": "2026-12-19T14:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "4 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/471.png",
       "awayLogo": "https://crests.football-data.org/112.png"
@@ -1946,8 +1907,8 @@
       "home": "AC Milan",
       "away": "Como 1907",
       "utcDate": "2026-12-19T17:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/98.png",
       "awayLogo": "https://crests.football-data.org/7397.png"
@@ -2011,8 +1972,8 @@
       "home": "AS Roma",
       "away": "Juventus FC",
       "utcDate": "2026-12-19T19:45:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0 – 3",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/100.png",
       "awayLogo": "https://crests.football-data.org/109.png"
@@ -4278,6 +4239,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5527.png",
       "awayLogo": "https://crests.football-data.org/6618.png"
+    },
+    {
+      "id": "football-data:558785",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "NEC",
+      "away": "SC Cambuur-Leeuwarden",
+      "utcDate": "2027-01-10T11:15:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/1915.png",
+      "awayLogo": "https://crests.football-data.org/1909.png"
+    },
+    {
+      "id": "football-data:558457",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Como 1907",
+      "away": "SS Lazio",
+      "utcDate": "2027-01-10T11:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/7397.png",
+      "awayLogo": "https://crests.football-data.org/110.png"
     }
   ],
   "tables": {
@@ -4442,7 +4429,7 @@
         "team": "Le Mans FC",
         "rank": 13,
         "played": 14,
-        "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+        "logo": "https://crests.football-data.org/535.png",
         "won": 3,
         "drawn": 6,
         "lost": 5,
@@ -5134,21 +5121,8 @@
         "goalDifference": 5
       },
       {
-        "team": "Bologna FC 1909",
-        "rank": 8,
-        "played": 15,
-        "logo": "https://crests.football-data.org/103.png",
-        "won": 6,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 19,
-        "ga": 17,
-        "points": 22,
-        "goalDifference": 2
-      },
-      {
         "team": "Atalanta BC",
-        "rank": 9,
+        "rank": 8,
         "played": 15,
         "logo": "https://crests.football-data.org/102.png",
         "won": 6,
@@ -5156,6 +5130,19 @@
         "lost": 5,
         "gf": 28,
         "ga": 27,
+        "points": 22,
+        "goalDifference": 1
+      },
+      {
+        "team": "Bologna FC 1909",
+        "rank": 9,
+        "played": 16,
+        "logo": "https://crests.football-data.org/103.png",
+        "won": 6,
+        "drawn": 4,
+        "lost": 6,
+        "gf": 19,
+        "ga": 18,
         "points": 22,
         "goalDifference": 1
       },
@@ -5225,8 +5212,21 @@
         "goalDifference": -6
       },
       {
-        "team": "US Sassuolo Calcio",
+        "team": "ACF Fiorentina",
         "rank": 15,
+        "played": 16,
+        "logo": "https://crests.football-data.org/99.png",
+        "won": 4,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 21,
+        "ga": 31,
+        "points": 15,
+        "goalDifference": -10
+      },
+      {
+        "team": "US Sassuolo Calcio",
+        "rank": 16,
         "played": 16,
         "logo": "https://crests.football-data.org/471.png",
         "won": 4,
@@ -5239,7 +5239,7 @@
       },
       {
         "team": "US Lecce",
-        "rank": 16,
+        "rank": 17,
         "played": 16,
         "logo": "https://crests.football-data.org/5890.png",
         "won": 4,
@@ -5249,19 +5249,6 @@
         "ga": 33,
         "points": 13,
         "goalDifference": -18
-      },
-      {
-        "team": "ACF Fiorentina",
-        "rank": 17,
-        "played": 15,
-        "logo": "https://crests.football-data.org/99.png",
-        "won": 3,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 20,
-        "ga": 31,
-        "points": 12,
-        "goalDifference": -11
       },
       {
         "team": "Venezia FC",
@@ -5866,8 +5853,21 @@
         "goalDifference": -2
       },
       {
-        "team": "FC Groningen",
+        "team": "NEC",
         "rank": 8,
+        "played": 17,
+        "logo": "https://crests.football-data.org/1915.png",
+        "won": 6,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 26,
+        "ga": 26,
+        "points": 23,
+        "goalDifference": 0
+      },
+      {
+        "team": "FC Groningen",
+        "rank": 9,
         "played": 16,
         "logo": "https://crests.football-data.org/677.png",
         "won": 5,
@@ -5877,19 +5877,6 @@
         "ga": 38,
         "points": 20,
         "goalDifference": 0
-      },
-      {
-        "team": "NEC",
-        "rank": 9,
-        "played": 16,
-        "logo": "https://crests.football-data.org/1915.png",
-        "won": 5,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 25,
-        "ga": 26,
-        "points": 20,
-        "goalDifference": -1
       },
       {
         "team": "Go Ahead Eagles",
@@ -5985,15 +5972,15 @@
       {
         "team": "ADO Den Haag",
         "rank": 17,
-        "played": 15,
+        "played": 16,
         "logo": "https://crests.football-data.org/680.png",
         "won": 2,
         "drawn": 4,
-        "lost": 9,
+        "lost": 10,
         "gf": 19,
-        "ga": 32,
+        "ga": 33,
         "points": 10,
-        "goalDifference": -13
+        "goalDifference": -14
       },
       {
         "team": "Willem II Tilburg",

@@ -1,36 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-20T12:54:25.708931Z",
+  "updatedAt": "2026-12-20T17:41:51.384828Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83262",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "FC Schalke 04",
-      "away": "Borussia Dortmund",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
-      "utcDate": "2026-12-06T14:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 1"
-    },
-    {
-      "id": "openligadb:83263",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "SV 07 Elversberg",
-      "away": "VfB Stuttgart",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
-      "awayLogo": "https://i.imgur.com/v0tkpNx.png",
-      "utcDate": "2026-12-06T16:30:00Z",
-      "status": "FINISHED",
-      "score": "5 – 2"
-    },
     {
       "id": "openligadb:83747",
       "sport": "Football",
@@ -400,8 +376,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1._FC_Heidenheim_1846.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/de/4/45/Logo_Eintracht_Braunschweig.svg",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "3 – 2"
     },
     {
       "id": "openligadb:83756",
@@ -412,8 +388,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannover_96_Logo.svg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "3 – 1"
     },
     {
       "id": "openligadb:83757",
@@ -424,8 +400,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
       "awayLogo": "https://i.imgur.com/pwuVbKr.png",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "2 – 0"
     },
     {
       "id": "openligadb:83276",
@@ -436,8 +412,8 @@
       "homeLogo": "https://i.imgur.com/r3mvi0h.png",
       "awayLogo": "https://i.imgur.com/v0tkpNx.png",
       "utcDate": "2026-12-20T14:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "2 – 1"
     },
     {
       "id": "openligadb:83279",

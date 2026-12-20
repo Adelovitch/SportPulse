@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-19T22:26:24.030157Z",
+  "updatedAt": "2026-12-20T01:19:50.929675Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -13174,6 +13174,19 @@
       "score": "3 – 4"
     },
     {
+      "id": "football-data:560695",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Brentford FC",
+      "away": "Newcastle United FC",
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 4",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/402.png",
+      "awayLogo": "https://crests.football-data.org/67.png"
+    },
+    {
       "id": "football-data:562014",
       "sport": "Football",
       "competition": "Championship",
@@ -13313,6 +13326,45 @@
       "score": "1 – 1"
     },
     {
+      "id": "football-data:560692",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Fulham FC",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "FINISHED",
+      "score": "3 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/341.png",
+      "awayLogo": "https://crests.football-data.org/63.png"
+    },
+    {
+      "id": "football-data:560696",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/65.png",
+      "awayLogo": "https://crests.football-data.org/322.png"
+    },
+    {
+      "id": "football-data:560698",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/bournemouth.png",
+      "awayLogo": "https://crests.football-data.org/1076.png"
+    },
+    {
       "id": "football-data:562013",
       "sport": "Football",
       "competition": "Championship",
@@ -13430,6 +13482,19 @@
       "awayLogo": "https://crests.football-data.org/7397.png"
     },
     {
+      "id": "football-data:560700",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/64.png",
+      "awayLogo": "https://crests.football-data.org/73.png"
+    },
+    {
       "id": "football-data:564792",
       "sport": "Football",
       "competition": "La Liga",
@@ -13530,6 +13595,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/81.png",
       "awayLogo": "https://crests.football-data.org/92.png"
+    },
+    {
+      "id": "football-data:567391",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Arouca",
+      "away": "Casa Pia AC",
+      "utcDate": "2026-12-19T20:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/712.png",
+      "awayLogo": "https://crests.football-data.org/6618.png"
     }
   ]
 }

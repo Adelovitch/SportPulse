@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-20T17:44:20.238662Z",
+  "updatedAt": "2026-12-20T20:49:20.442854Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -13773,6 +13773,95 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5529.png",
       "awayLogo": "https://crests.football-data.org/583.png"
+    },
+    {
+      "id": "football-data:558796",
+      "sport": "Football",
+      "competition": "Eredivisie",
+      "home": "Go Ahead Eagles",
+      "away": "AFC Ajax",
+      "utcDate": "2026-12-20T15:45:00Z",
+      "status": "FINISHED",
+      "score": "0 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/718.png",
+      "awayLogo": "https://crests.football-data.org/678.png"
+    },
+    {
+      "id": "football-data:560699",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "utcDate": "2026-12-20T16:30:00Z",
+      "status": "FINISHED",
+      "score": "3 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/57.png",
+      "awayLogo": "https://crests.football-data.org/66.png"
+    },
+    {
+      "id": "openligadb:83279",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "homeLogo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
+      "awayLogo": "https://i.imgur.com/gF0PfEl.png",
+      "utcDate": "2026-12-20T16:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 5"
+    },
+    {
+      "id": "football-data:564789",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/82.png",
+      "awayLogo": "https://crests.football-data.org/88.png"
+    },
+    {
+      "id": "football-data:564790",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/263.png",
+      "awayLogo": "https://crests.football-data.org/285.png"
+    },
+    {
+      "id": "football-data:567386",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "CF Estrela da Amadora",
+      "away": "CS Marítimo",
+      "utcDate": "2026-12-20T18:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/9136.png",
+      "awayLogo": "https://crests.football-data.org/5575.png"
+    },
+    {
+      "id": "openligadb:83280",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "awayLogo": "https://i.imgur.com/KSIk0Eu.png",
+      "utcDate": "2026-12-20T18:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1"
     }
   ]
 }

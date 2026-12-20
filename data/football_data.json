@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-20T17:41:56.364054Z",
+  "updatedAt": "2026-12-20T20:46:54.062545Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,71 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:567370",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "home": "GD Estoril Praia",
-      "away": "Vitória SC",
-      "utcDate": "2026-12-06T18:00:00Z",
-      "status": "FINISHED",
-      "score": "0 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/582.png",
-      "awayLogo": "https://crests.football-data.org/5543.png"
-    },
-    {
-      "id": "football-data:559607",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "home": "Olympique de Marseille",
-      "away": "OGC Nice",
-      "utcDate": "2026-12-06T19:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/516.png",
-      "awayLogo": "https://crests.football-data.org/522.png"
-    },
-    {
-      "id": "football-data:558505",
-      "sport": "Football",
-      "competition": "Serie A",
-      "home": "AC Milan",
-      "away": "Parma Calcio 1913",
-      "utcDate": "2026-12-06T19:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/98.png",
-      "awayLogo": "https://crests.football-data.org/112.png"
-    },
-    {
-      "id": "football-data:564771",
-      "sport": "Football",
-      "competition": "La Liga",
-      "home": "Club Atlético de Madrid",
-      "away": "Real Betis Balompié",
-      "utcDate": "2026-12-06T20:00:00Z",
-      "status": "FINISHED",
-      "score": "5 – 6",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/78.png",
-      "awayLogo": "https://crests.football-data.org/90.png"
-    },
-    {
-      "id": "football-data:567373",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "home": "FC Famalicão",
-      "away": "Académico de Viseu FC",
-      "utcDate": "2026-12-06T20:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/5531.png",
-      "awayLogo": "https://crests.football-data.org/5527.png"
-    },
     {
       "id": "football-data:558506",
       "sport": "Football",
@@ -1491,8 +1426,8 @@
       "home": "Bristol City FC",
       "away": "Cardiff City FC",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 4",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/387.png",
       "awayLogo": "https://crests.football-data.org/715.png"
@@ -1504,8 +1439,8 @@
       "home": "Millwall FC",
       "away": "Charlton Athletic FC",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/384.png",
       "awayLogo": "https://crests.football-data.org/348.png"
@@ -1517,8 +1452,8 @@
       "home": "Birmingham City FC",
       "away": "West Ham United FC",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "score": "0 – 2",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/332.png",
       "awayLogo": "https://crests.football-data.org/563.png"
@@ -1530,8 +1465,8 @@
       "home": "Swansea City AFC",
       "away": "Preston North End FC",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/72.png",
       "awayLogo": "https://crests.football-data.org/1081.png"
@@ -1543,8 +1478,8 @@
       "home": "Watford FC",
       "away": "Bolton Wanderers FC",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 2",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/346.png",
       "awayLogo": "https://crests.football-data.org/60.png"
@@ -1621,8 +1556,8 @@
       "home": "Middlesbrough FC",
       "away": "Portsmouth FC",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/343.png",
       "awayLogo": "https://crests.football-data.org/325.png"
@@ -1634,8 +1569,8 @@
       "home": "Norwich City FC",
       "away": "Wolverhampton Wanderers FC",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "score": "3 – 1",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/68.png",
       "awayLogo": "https://crests.football-data.org/76.png"
@@ -1647,8 +1582,8 @@
       "home": "Burnley FC",
       "away": "Stoke City FC",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "score": "3 – 3",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/328.png",
       "awayLogo": "https://crests.football-data.org/70.png"
@@ -1660,8 +1595,8 @@
       "home": "Derby County FC",
       "away": "Lincoln City FC",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/342.png",
       "awayLogo": "https://crests.football-data.org/1126.png"
@@ -1673,8 +1608,8 @@
       "home": "Wrexham AFC",
       "away": "Queens Park Rangers FC",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/404.png",
       "awayLogo": "https://crests.football-data.org/69.png"
@@ -1686,8 +1621,8 @@
       "home": "Southampton FC",
       "away": "Blackburn Rovers FC",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "score": "3 – 2",
+      "status": "SCHEDULED",
+      "score": null,
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/340.png",
       "awayLogo": "https://crests.football-data.org/59.png"
@@ -1998,8 +1933,8 @@
       "home": "Go Ahead Eagles",
       "away": "AFC Ajax",
       "utcDate": "2026-12-20T15:45:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0 – 0",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/718.png",
       "awayLogo": "https://crests.football-data.org/678.png"
@@ -2011,8 +1946,8 @@
       "home": "Arsenal FC",
       "away": "Manchester United FC",
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3 – 2",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/57.png",
       "awayLogo": "https://crests.football-data.org/66.png"
@@ -2037,8 +1972,8 @@
       "home": "Getafe CF",
       "away": "Levante UD",
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 0",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/82.png",
       "awayLogo": "https://crests.football-data.org/88.png"
@@ -2050,8 +1985,8 @@
       "home": "Deportivo Alavés",
       "away": "Elche CF",
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 0",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/263.png",
       "awayLogo": "https://crests.football-data.org/285.png"
@@ -2063,8 +1998,8 @@
       "home": "CF Estrela da Amadora",
       "away": "CS Marítimo",
       "utcDate": "2026-12-20T18:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/9136.png",
       "awayLogo": "https://crests.football-data.org/5575.png"
@@ -4226,6 +4161,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/77.png",
       "awayLogo": "https://crests.football-data.org/94.png"
+    },
+    {
+      "id": "football-data:558453",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "FC Internazionale Milano",
+      "away": "Juventus FC",
+      "utcDate": "2027-01-10T19:45:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/108.png",
+      "awayLogo": "https://crests.football-data.org/109.png"
+    },
+    {
+      "id": "football-data:564811",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "CA Osasuna",
+      "away": "FC Barcelona",
+      "utcDate": "2027-01-10T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/79.png",
+      "awayLogo": "https://crests.football-data.org/81.png"
     }
   ],
   "tables": {
@@ -4475,9 +4436,9 @@
         "drawn": 4,
         "lost": 1,
         "gf": 28,
-        "ga": 13,
+        "ga": 14,
         "points": 37,
-        "goalDifference": 15
+        "goalDifference": 14
       },
       {
         "team": "Manchester City FC",
@@ -4721,10 +4682,10 @@
         "won": 2,
         "drawn": 5,
         "lost": 9,
-        "gf": 20,
+        "gf": 21,
         "ga": 35,
         "points": 11,
-        "goalDifference": -15
+        "goalDifference": -14
       }
     ],
     "La Liga": [
@@ -4744,15 +4705,15 @@
       {
         "team": "Real Madrid CF",
         "rank": 2,
-        "played": 17,
+        "played": 18,
         "logo": "https://crests.football-data.org/86.png",
-        "won": 13,
+        "won": 14,
         "drawn": 1,
         "lost": 3,
-        "gf": 44,
+        "gf": 45,
         "ga": 14,
-        "points": 40,
-        "goalDifference": 30
+        "points": 43,
+        "goalDifference": 31
       },
       {
         "team": "Club Atlético de Madrid",
@@ -4837,13 +4798,13 @@
         "rank": 9,
         "played": 17,
         "logo": "https://crests.football-data.org/263.png",
-        "won": 5,
-        "drawn": 7,
+        "won": 6,
+        "drawn": 6,
         "lost": 5,
-        "gf": 25,
+        "gf": 27,
         "ga": 24,
-        "points": 22,
-        "goalDifference": 1
+        "points": 24,
+        "goalDifference": 3
       },
       {
         "team": "RCD Espanyol de Barcelona",
@@ -4887,15 +4848,15 @@
       {
         "team": "RC Deportivo La Coruña",
         "rank": 13,
-        "played": 16,
+        "played": 17,
         "logo": "https://crests.football-data.org/560.png",
         "won": 4,
         "drawn": 7,
-        "lost": 5,
+        "lost": 6,
         "gf": 20,
-        "ga": 24,
+        "ga": 25,
         "points": 19,
-        "goalDifference": -4
+        "goalDifference": -5
       },
       {
         "team": "CA Osasuna",
@@ -4924,8 +4885,21 @@
         "goalDifference": -10
       },
       {
-        "team": "RC Celta de Vigo",
+        "team": "Getafe CF",
         "rank": 16,
+        "played": 17,
+        "logo": "https://crests.football-data.org/82.png",
+        "won": 4,
+        "drawn": 4,
+        "lost": 9,
+        "gf": 9,
+        "ga": 26,
+        "points": 16,
+        "goalDifference": -17
+      },
+      {
+        "team": "RC Celta de Vigo",
+        "rank": 17,
         "played": 17,
         "logo": "https://crests.football-data.org/558.png",
         "won": 2,
@@ -4938,29 +4912,16 @@
       },
       {
         "team": "Levante UD",
-        "rank": 17,
+        "rank": 18,
         "played": 17,
         "logo": "https://crests.football-data.org/88.png",
         "won": 2,
-        "drawn": 8,
-        "lost": 7,
+        "drawn": 7,
+        "lost": 8,
         "gf": 22,
-        "ga": 30,
-        "points": 14,
-        "goalDifference": -8
-      },
-      {
-        "team": "Getafe CF",
-        "rank": 18,
-        "played": 17,
-        "logo": "https://crests.football-data.org/82.png",
-        "won": 3,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 8,
-        "ga": 26,
-        "points": 14,
-        "goalDifference": -18
+        "ga": 31,
+        "points": 13,
+        "goalDifference": -9
       },
       {
         "team": "Elche CF",
@@ -4968,12 +4929,12 @@
         "played": 17,
         "logo": "https://crests.football-data.org/285.png",
         "won": 2,
-        "drawn": 7,
-        "lost": 8,
+        "drawn": 6,
+        "lost": 9,
         "gf": 17,
-        "ga": 26,
-        "points": 13,
-        "goalDifference": -9
+        "ga": 28,
+        "points": 12,
+        "goalDifference": -11
       },
       {
         "team": "Málaga CF",
@@ -5095,30 +5056,30 @@
         "goalDifference": 4
       },
       {
-        "team": "Atalanta BC",
+        "team": "SSC Napoli",
         "rank": 9,
-        "played": 15,
+        "played": 16,
+        "logo": "https://crests.football-data.org/113.png",
+        "won": 6,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 22,
+        "ga": 17,
+        "points": 23,
+        "goalDifference": 5
+      },
+      {
+        "team": "Atalanta BC",
+        "rank": 10,
+        "played": 16,
         "logo": "https://crests.football-data.org/102.png",
         "won": 6,
         "drawn": 4,
-        "lost": 5,
-        "gf": 28,
-        "ga": 27,
+        "lost": 6,
+        "gf": 29,
+        "ga": 29,
         "points": 22,
-        "goalDifference": 1
-      },
-      {
-        "team": "SSC Napoli",
-        "rank": 10,
-        "played": 15,
-        "logo": "https://crests.football-data.org/113.png",
-        "won": 5,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 20,
-        "ga": 16,
-        "points": 20,
-        "goalDifference": 4
+        "goalDifference": 0
       },
       {
         "team": "Torino FC",
@@ -5147,21 +5108,8 @@
         "goalDifference": -5
       },
       {
-        "team": "Genoa CFC",
-        "rank": 13,
-        "played": 16,
-        "logo": "https://crests.football-data.org/107.png",
-        "won": 5,
-        "drawn": 3,
-        "lost": 8,
-        "gf": 15,
-        "ga": 25,
-        "points": 18,
-        "goalDifference": -10
-      },
-      {
         "team": "Cagliari Calcio",
-        "rank": 14,
+        "rank": 13,
         "played": 16,
         "logo": "https://crests.football-data.org/104.png",
         "won": 5,
@@ -5171,6 +5119,19 @@
         "ga": 22,
         "points": 17,
         "goalDifference": -11
+      },
+      {
+        "team": "Genoa CFC",
+        "rank": 14,
+        "played": 16,
+        "logo": "https://crests.football-data.org/107.png",
+        "won": 5,
+        "drawn": 2,
+        "lost": 9,
+        "gf": 15,
+        "ga": 27,
+        "points": 17,
+        "goalDifference": -12
       },
       {
         "team": "US Sassuolo Calcio",
@@ -5212,8 +5173,21 @@
         "goalDifference": -13
       },
       {
-        "team": "Venezia FC",
+        "team": "Udinese Calcio",
         "rank": 18,
+        "played": 16,
+        "logo": "https://crests.football-data.org/115.png",
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 18,
+        "ga": 33,
+        "points": 12,
+        "goalDifference": -15
+      },
+      {
+        "team": "Venezia FC",
+        "rank": 19,
         "played": 16,
         "logo": "https://crests.football-data.org/454.png",
         "won": 3,
@@ -5226,7 +5200,7 @@
       },
       {
         "team": "Parma Calcio 1913",
-        "rank": 19,
+        "rank": 20,
         "played": 16,
         "logo": "https://crests.football-data.org/112.png",
         "won": 3,
@@ -5236,19 +5210,6 @@
         "ga": 30,
         "points": 11,
         "goalDifference": -18
-      },
-      {
-        "team": "Udinese Calcio",
-        "rank": 20,
-        "played": 16,
-        "logo": "https://crests.football-data.org/115.png",
-        "won": 2,
-        "drawn": 4,
-        "lost": 10,
-        "gf": 16,
-        "ga": 33,
-        "points": 10,
-        "goalDifference": -17
       }
     ],
     "Ligue des champions": [
@@ -5725,15 +5686,15 @@
       {
         "team": "PSV",
         "rank": 1,
-        "played": 16,
+        "played": 17,
         "logo": "https://crests.football-data.org/674.png",
-        "won": 12,
+        "won": 13,
         "drawn": 2,
         "lost": 2,
-        "gf": 54,
+        "gf": 55,
         "ga": 18,
-        "points": 38,
-        "goalDifference": 36
+        "points": 41,
+        "goalDifference": 37
       },
       {
         "team": "AFC Ajax",
@@ -5894,15 +5855,15 @@
       {
         "team": "PEC Zwolle",
         "rank": 14,
-        "played": 16,
+        "played": 17,
         "logo": "https://crests.football-data.org/684.png",
         "won": 4,
         "drawn": 5,
-        "lost": 7,
+        "lost": 8,
         "gf": 17,
-        "ga": 28,
+        "ga": 29,
         "points": 17,
-        "goalDifference": -11
+        "goalDifference": -12
       },
       {
         "team": "Sparta Rotterdam",
@@ -6000,14 +5961,14 @@
       {
         "team": "CD Santa Clara",
         "rank": 4,
-        "played": 14,
+        "played": 15,
         "logo": "https://crests.football-data.org/5530.png",
         "won": 7,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 3,
         "gf": 20,
         "ga": 12,
-        "points": 25,
+        "points": 26,
         "goalDifference": 8
       },
       {
@@ -6117,27 +6078,27 @@
       {
         "team": "Vitória SC",
         "rank": 13,
-        "played": 14,
+        "played": 15,
         "logo": "https://crests.football-data.org/5543.png",
         "won": 3,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 6,
         "gf": 14,
         "ga": 14,
-        "points": 14,
+        "points": 15,
         "goalDifference": 0
       },
       {
         "team": "CF Estrela da Amadora",
         "rank": 14,
-        "played": 14,
+        "played": 15,
         "logo": "https://crests.football-data.org/9136.png",
         "won": 3,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 6,
-        "gf": 21,
-        "ga": 26,
-        "points": 14,
+        "gf": 22,
+        "ga": 27,
+        "points": 15,
         "goalDifference": -5
       },
       {
@@ -6169,14 +6130,14 @@
       {
         "team": "CS Marítimo",
         "rank": 17,
-        "played": 13,
+        "played": 14,
         "logo": "https://crests.football-data.org/5575.png",
         "won": 2,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 9,
-        "gf": 13,
-        "ga": 28,
-        "points": 8,
+        "gf": 14,
+        "ga": 29,
+        "points": 9,
         "goalDifference": -15
       },
       {

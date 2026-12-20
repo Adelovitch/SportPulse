@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-20T17:41:53.119972Z",
+  "updatedAt": "2026-12-20T20:46:49.686515Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -990,18 +990,32 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/j0nfgu1759234457.jpg"
     },
     {
-      "id": "thesportsdb:2602049",
+      "id": "thesportsdb:2602050",
       "sport": "Basketball",
       "competition": "NBA",
-      "home": "Brooklyn Nets",
-      "away": "Washington Wizards",
-      "utcDate": "2026-12-20T20:00:00Z",
+      "home": "Toronto Raptors",
+      "away": "Houston Rockets",
+      "utcDate": "2026-12-20T20:30:00Z",
       "status": "SCHEDULED",
       "score": null,
       "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/kqbjmh1759234767.jpg"
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0ddc2e1759233080.jpg"
+    },
+    {
+      "id": "thesportsdb:2602051",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "Phoenix Suns",
+      "utcDate": "2026-12-20T21:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0qm4rt1759234710.jpg"
     },
     {
       "id": "thesportsdb:2602054",

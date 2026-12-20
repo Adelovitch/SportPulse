@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-20T17:41:51.384828Z",
+  "updatedAt": "2026-12-20T20:46:47.626593Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
@@ -424,8 +424,8 @@
       "homeLogo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
       "awayLogo": "https://i.imgur.com/gF0PfEl.png",
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "1 – 5"
     },
     {
       "id": "openligadb:83280",
@@ -436,8 +436,8 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
       "awayLogo": "https://i.imgur.com/KSIk0Eu.png",
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FINISHED",
+      "score": "2 – 1"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-20T05:18:42.324937Z",
+  "updatedAt": "2026-12-21T05:55:23.651800Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4591,6 +4591,62 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/j0nfgu1759234457.jpg"
+    },
+    {
+      "id": "thesportsdb:2602054",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder",
+      "utcDate": "2026-12-21T00:00:00Z",
+      "status": "FINISHED",
+      "score": "110 – 120",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/mvwo2w1759233030.jpg"
+    },
+    {
+      "id": "thesportsdb:2602055",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "New Orleans Pelicans",
+      "away": "San Antonio Spurs",
+      "utcDate": "2026-12-21T00:00:00Z",
+      "status": "FINISHED",
+      "score": "96 – 109",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/pi6bvz1759233558.jpg"
+    },
+    {
+      "id": "thesportsdb:2602056",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Boston Celtics",
+      "away": "Detroit Pistons",
+      "utcDate": "2026-12-21T01:00:00Z",
+      "status": "FINISHED",
+      "score": "118 – 115",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/69mynl1759233406.jpg"
+    },
+    {
+      "id": "thesportsdb:2602058",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Los Angeles Clippers",
+      "away": "Indiana Pacers",
+      "utcDate": "2026-12-21T03:00:00Z",
+      "status": "FINISHED",
+      "score": "124 – 132",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/mhvnvz1759234445.jpg"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-21T00:23:31.449650Z",
+  "updatedAt": "2026-12-21T22:32:29.393194Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -13966,6 +13966,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/5530.png",
       "awayLogo": "https://crests.football-data.org/5543.png"
+    },
+    {
+      "id": "football-data:564788",
+      "sport": "Football",
+      "competition": "La Liga",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/77.png",
+      "awayLogo": "https://crests.football-data.org/90.png"
     }
   ]
 }

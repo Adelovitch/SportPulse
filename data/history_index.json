@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 1089,
+  "totalMatches": 1090,
   "seasons": {
     "2026-2027": {
-      "count": 1089,
+      "count": 1090,
       "competitions": {
         "2. Bundesliga": {
           "count": 90,
@@ -754,7 +754,7 @@
           ]
         },
         "Premier League": {
-          "count": 109,
+          "count": 110,
           "matchIds": [
             "football-data:560592",
             "football-data:560593",
@@ -864,7 +864,8 @@
             "football-data:560697",
             "football-data:560698",
             "football-data:560699",
-            "football-data:560700"
+            "football-data:560700",
+            "football-data:560701"
           ]
         },
         "Primeira Liga": {

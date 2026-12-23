@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-22T14:22:04.386284Z",
+  "updatedAt": "2026-12-23T06:16:56.039468Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4703,6 +4703,48 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/9uahkb1759234290.jpg"
+    },
+    {
+      "id": "thesportsdb:2602069",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Washington Wizards",
+      "away": "Toronto Raptors",
+      "utcDate": "2026-12-23T00:00:00Z",
+      "status": "FINISHED",
+      "score": "109 – 102",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/xbcumi1759234394.jpg"
+    },
+    {
+      "id": "thesportsdb:2602070",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Oklahoma City Thunder",
+      "away": "Detroit Pistons",
+      "utcDate": "2026-12-23T01:00:00Z",
+      "status": "FINISHED",
+      "score": "117 – 127",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ktecdd1759234715.jpg"
+    },
+    {
+      "id": "thesportsdb:2602071",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks",
+      "utcDate": "2026-12-23T03:30:00Z",
+      "status": "FINISHED",
+      "score": "118 – 128",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/yhy37o1759233657.jpg"
     }
   ]
 }

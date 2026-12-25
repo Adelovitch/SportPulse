@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-25T16:52:27.244702Z",
+  "updatedAt": "2026-12-25T18:49:03.947663Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -946,20 +946,6 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/437oiu1759233320.jpg"
-    },
-    {
-      "id": "thesportsdb:2602086",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Los Angeles Clippers",
-      "away": "Golden State Warriors",
-      "utcDate": "2026-12-24T03:30:00Z",
-      "status": "FINISHED",
-      "score": "114 – 109",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/xxpwe91759233803.jpg"
     },
     {
       "id": "thesportsdb:2602087",

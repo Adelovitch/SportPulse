@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-24T18:55:09.231811Z",
+  "updatedAt": "2026-12-25T06:24:01.506349Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -864,48 +864,6 @@
       "winner": "Max Verstappen"
     },
     {
-      "id": "thesportsdb:2602059",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Orlando Magic",
-      "away": "Sacramento Kings",
-      "utcDate": "2026-12-22T00:00:00Z",
-      "status": "FINISHED",
-      "score": "136 – 103",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/h1yzky1759234672.jpg"
-    },
-    {
-      "id": "thesportsdb:2602060",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Cleveland Cavaliers",
-      "away": "New York Knicks",
-      "utcDate": "2026-12-22T00:00:00Z",
-      "status": "FINISHED",
-      "score": "107 – 100",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/jgfhlg1759234346.jpg"
-    },
-    {
-      "id": "thesportsdb:2602061",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Charlotte Hornets",
-      "away": "Philadelphia 76ers",
-      "utcDate": "2026-12-22T00:00:00Z",
-      "status": "FINISHED",
-      "score": "107 – 96",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/y5vlm81759234689.jpg"
-    },
-    {
       "id": "thesportsdb:2602069",
       "sport": "Basketball",
       "competition": "NBA",
@@ -1086,6 +1044,48 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/pyynb81759234062.jpg"
+    },
+    {
+      "id": "thesportsdb:2602096",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Orlando Magic",
+      "away": "Toronto Raptors",
+      "utcDate": "2026-12-27T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ziahy81759234100.jpg"
+    },
+    {
+      "id": "thesportsdb:2602097",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Chicago Bulls",
+      "away": "Detroit Pistons",
+      "utcDate": "2026-12-27T01:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/hecaxu1759234311.jpg"
+    },
+    {
+      "id": "thesportsdb:2602098",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Dallas Mavericks",
+      "away": "Phoenix Suns",
+      "utcDate": "2026-12-27T01:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/nu1z9w1759233258.jpg"
     }
   ],
   "warnings": []

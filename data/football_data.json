@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-25T21:55:05.388262Z",
+  "updatedAt": "2026-12-26T02:13:02.057612Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -3797,6 +3797,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/7822.png",
       "awayLogo": "https://crests.football-data.org/503.png"
+    },
+    {
+      "id": "football-data:567412",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Sporting Clube de Braga",
+      "away": "Moreirense FC",
+      "utcDate": "2027-01-16T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5613.png",
+      "awayLogo": "https://crests.football-data.org/583.png"
     }
   ],
   "tables": {

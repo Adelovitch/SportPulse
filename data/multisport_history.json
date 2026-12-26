@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-25T21:57:31.963718Z",
+  "updatedAt": "2026-12-26T02:15:26.122551Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4815,6 +4815,34 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/dej78h1759234400.jpg"
+    },
+    {
+      "id": "thesportsdb:2602088",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "utcDate": "2026-12-25T19:30:00Z",
+      "status": "FINISHED",
+      "score": "131 – 85",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/f9jwbu1759234190.jpg"
+    },
+    {
+      "id": "thesportsdb:2602089",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "utcDate": "2026-12-25T22:00:00Z",
+      "status": "FINISHED",
+      "score": "104 – 126",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/onblyc1759234187.jpg"
     }
   ]
 }

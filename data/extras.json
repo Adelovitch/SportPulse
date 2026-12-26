@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-26T02:12:58.736280Z",
+  "updatedAt": "2026-12-26T06:11:06.800121Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -954,8 +954,8 @@
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
       "utcDate": "2026-12-26T01:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "107 – 114",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
@@ -968,8 +968,8 @@
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
       "utcDate": "2026-12-26T03:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "108 – 116",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",

@@ -1,48 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-26T06:11:02.159763Z",
+  "updatedAt": "2026-12-26T13:25:19.359674Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83743",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "Hertha BSC",
-      "away": "SV Darmstadt 98",
-      "homeLogo": "https://i.imgur.com/apFwbYZ.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
-      "utcDate": "2026-12-12T12:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1"
-    },
-    {
-      "id": "openligadb:83746",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "Holstein Kiel",
-      "away": "Hannover 96",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannover_96_Logo.svg",
-      "utcDate": "2026-12-12T12:00:00Z",
-      "status": "FINISHED",
-      "score": "4 – 0"
-    },
-    {
-      "id": "openligadb:83749",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "Eintracht Braunschweig",
-      "away": "Karlsruher SC",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/de/4/45/Logo_Eintracht_Braunschweig.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karlsruher_SC_Logo_2.svg",
-      "utcDate": "2026-12-12T12:00:00Z",
-      "status": "FINISHED",
-      "score": "4 – 2"
-    },
     {
       "id": "openligadb:83264",
       "sport": "Football",

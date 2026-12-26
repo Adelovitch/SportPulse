@@ -1,36 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-26T15:38:24.110658Z",
+  "updatedAt": "2026-12-26T19:43:35.011196Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83268",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "Borussia Mönchengladbach",
-      "away": "Eintracht Frankfurt",
-      "homeLogo": "https://i.imgur.com/KSIk0Eu.png",
-      "awayLogo": "https://i.imgur.com/X8NFkOb.png",
-      "utcDate": "2026-12-12T17:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 2"
-    },
-    {
-      "id": "openligadb:83745",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "Dynamo Dresden",
-      "away": "Energie Cottbus",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logo_SG_Dynamo_Dresden_neu.svg/960px-Logo_SG_Dynamo_Dresden_neu.svg.png",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg",
-      "utcDate": "2026-12-12T19:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 0"
-    },
     {
       "id": "openligadb:83744",
       "sport": "Football",
@@ -388,6 +364,18 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
       "awayLogo": "https://i.imgur.com/Rpwsjz1.png",
       "utcDate": "2027-01-09T14:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83286",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "FC Bayern München",
+      "homeLogo": "https://i.imgur.com/KSIk0Eu.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "utcDate": "2027-01-09T17:30:00Z",
       "status": "SCHEDULED",
       "score": null
     }

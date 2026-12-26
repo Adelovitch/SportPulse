@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-26T06:13:35.575503Z",
+  "updatedAt": "2026-12-26T22:03:58.899319Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -4871,6 +4871,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/lasb4k1759234318.jpg"
+    },
+    {
+      "id": "thesportsdb:2602092",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Washington Wizards",
+      "away": "Portland Trail Blazers",
+      "utcDate": "2026-12-26T18:00:00Z",
+      "status": "FINISHED",
+      "score": "123 – 113",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/pyynb81759234062.jpg"
     }
   ]
 }

@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-26T19:43:38.020025Z",
+  "updatedAt": "2026-12-26T22:01:32.881676Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -982,8 +982,8 @@
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
       "utcDate": "2026-12-26T18:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "123 – 113",
       "provider": "TheSportsDB",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
@@ -1002,6 +1002,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/a61fun1759234206.jpg"
+    },
+    {
+      "id": "thesportsdb:2602095",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "utcDate": "2026-12-26T23:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ct280r1759233532.jpg"
     },
     {
       "id": "thesportsdb:2602096",

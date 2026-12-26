@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-26T22:03:58.966931Z",
+  "updatedAt": "2026-12-26T23:08:46.938909Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -14278,6 +14278,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/322.png",
       "awayLogo": "https://crests.football-data.org/64.png"
+    },
+    {
+      "id": "football-data:560707",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "utcDate": "2026-12-26T20:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/67.png",
+      "awayLogo": "https://crests.football-data.org/65.png"
     }
   ]
 }

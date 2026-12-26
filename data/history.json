@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-23T03:18:05.862781Z",
+  "updatedAt": "2026-12-26T15:41:01.792501Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -14044,6 +14044,45 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/498.png",
       "awayLogo": "https://crests.football-data.org/582.png"
+    },
+    {
+      "id": "football-data:560702",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/58.png",
+      "awayLogo": "https://crests.football-data.org/341.png"
+    },
+    {
+      "id": "football-data:562025",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Bolton Wanderers FC",
+      "away": "Burnley FC",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/60.png",
+      "awayLogo": "https://crests.football-data.org/328.png"
+    },
+    {
+      "id": "football-data:562026",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "FINISHED",
+      "score": "1 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/356.png",
+      "awayLogo": "https://crests.football-data.org/343.png"
     }
   ]
 }

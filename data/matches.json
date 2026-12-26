@@ -1,60 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-26T13:25:19.359674Z",
+  "updatedAt": "2026-12-26T15:38:24.110658Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83264",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
-      "awayLogo": "https://i.imgur.com/sdE62e2.png",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "status": "FINISHED",
-      "score": "4 – 2"
-    },
-    {
-      "id": "openligadb:83265",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "VfB Stuttgart",
-      "away": "1. FC Union Berlin",
-      "homeLogo": "https://i.imgur.com/v0tkpNx.png",
-      "awayLogo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1"
-    },
-    {
-      "id": "openligadb:83270",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "1. FC Köln",
-      "away": "RB Leipzig",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-      "awayLogo": "https://i.imgur.com/Rpwsjz1.png",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "status": "FINISHED",
-      "score": "4 – 1"
-    },
-    {
-      "id": "openligadb:83272",
-      "sport": "Football",
-      "competition": "Bundesliga",
-      "home": "SC Paderborn 07",
-      "away": "SV 07 Elversberg",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
-      "utcDate": "2026-12-12T14:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 4"
-    },
     {
       "id": "openligadb:83268",
       "sport": "Football",
@@ -376,6 +328,66 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
       "utcDate": "2027-01-08T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83283",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "FC Augsburg",
+      "homeLogo": "https://i.imgur.com/v0tkpNx.png",
+      "awayLogo": "https://i.imgur.com/sdE62e2.png",
+      "utcDate": "2027-01-09T14:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83284",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "TSG Hoffenheim",
+      "away": "SV 07 Elversberg",
+      "homeLogo": "https://i.imgur.com/gF0PfEl.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "utcDate": "2027-01-09T14:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83285",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "FC Schalke 04",
+      "homeLogo": "https://i.imgur.com/X8NFkOb.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "utcDate": "2027-01-09T14:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83288",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "1. FC Köln",
+      "away": "SC Freiburg",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
+      "awayLogo": "https://i.imgur.com/r3mvi0h.png",
+      "utcDate": "2027-01-09T14:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83290",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "SC Paderborn 07",
+      "away": "RB Leipzig",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
+      "awayLogo": "https://i.imgur.com/Rpwsjz1.png",
+      "utcDate": "2027-01-09T14:30:00Z",
       "status": "SCHEDULED",
       "score": null
     }

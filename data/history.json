@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-27T21:05:19.445829Z",
+  "updatedAt": "2026-12-27T22:29:24.815929Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -14304,6 +14304,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1076.png",
       "awayLogo": "https://crests.football-data.org/61.png"
+    },
+    {
+      "id": "football-data:567395",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "utcDate": "2026-12-27T15:30:00Z",
+      "status": "FINISHED",
+      "score": "4 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5530.png",
+      "awayLogo": "https://crests.football-data.org/9136.png"
     },
     {
       "id": "football-data:560703",

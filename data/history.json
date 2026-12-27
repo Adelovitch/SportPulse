@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-27T16:41:53.993778Z",
+  "updatedAt": "2026-12-27T21:05:19.445829Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -14304,6 +14304,32 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/1076.png",
       "awayLogo": "https://crests.football-data.org/61.png"
+    },
+    {
+      "id": "football-data:560703",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "utcDate": "2026-12-27T16:30:00Z",
+      "status": "FINISHED",
+      "score": "2 – 0",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/66.png",
+      "awayLogo": "https://crests.football-data.org/351.png"
+    },
+    {
+      "id": "football-data:560704",
+      "sport": "Football",
+      "competition": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "utcDate": "2026-12-27T19:00:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/354.png",
+      "awayLogo": "https://crests.football-data.org/57.png"
     }
   ]
 }

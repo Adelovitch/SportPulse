@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-27T16:39:24.695854Z",
+  "updatedAt": "2026-12-27T21:02:52.988949Z",
   "competitions": [
     "Ligue 1",
     "Premier League",
@@ -15,123 +15,6 @@
     "Championship"
   ],
   "matches": [
-    {
-      "id": "football-data:558493",
-      "sport": "Football",
-      "competition": "Serie A",
-      "home": "Parma Calcio 1913",
-      "away": "ACF Fiorentina",
-      "utcDate": "2026-12-13T17:00:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/112.png",
-      "awayLogo": "https://crests.football-data.org/99.png"
-    },
-    {
-      "id": "football-data:564786",
-      "sport": "Football",
-      "competition": "La Liga",
-      "home": "Real Sociedad de Fútbol",
-      "away": "Getafe CF",
-      "utcDate": "2026-12-13T17:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/92.png",
-      "awayLogo": "https://crests.football-data.org/82.png"
-    },
-    {
-      "id": "football-data:567378",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "home": "Vitória SC",
-      "away": "FC Alverca",
-      "utcDate": "2026-12-13T18:00:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/5543.png",
-      "awayLogo": "https://crests.football-data.org/7822.png"
-    },
-    {
-      "id": "football-data:560683",
-      "sport": "Football",
-      "competition": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "Manchester United FC",
-      "utcDate": "2026-12-13T19:00:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/354.png",
-      "awayLogo": "https://crests.football-data.org/66.png"
-    },
-    {
-      "id": "football-data:558801",
-      "sport": "Football",
-      "competition": "Eredivisie",
-      "home": "AFC Ajax",
-      "away": "SC Cambuur-Leeuwarden",
-      "utcDate": "2026-12-13T19:00:00Z",
-      "status": "FINISHED",
-      "score": "2 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/678.png",
-      "awayLogo": "https://crests.football-data.org/1909.png"
-    },
-    {
-      "id": "football-data:559594",
-      "sport": "Football",
-      "competition": "Ligue 1",
-      "home": "Olympique Lyonnais",
-      "away": "Olympique de Marseille",
-      "utcDate": "2026-12-13T19:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 2",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/523.png",
-      "awayLogo": "https://crests.football-data.org/516.png"
-    },
-    {
-      "id": "football-data:558489",
-      "sport": "Football",
-      "competition": "Serie A",
-      "home": "SSC Napoli",
-      "away": "AC Milan",
-      "utcDate": "2026-12-13T19:45:00Z",
-      "status": "FINISHED",
-      "score": "1 – 1",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/113.png",
-      "awayLogo": "https://crests.football-data.org/98.png"
-    },
-    {
-      "id": "football-data:564780",
-      "sport": "Football",
-      "competition": "La Liga",
-      "home": "Real Madrid CF",
-      "away": "CA Osasuna",
-      "utcDate": "2026-12-13T20:00:00Z",
-      "status": "FINISHED",
-      "score": "5 – 0",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/86.png",
-      "awayLogo": "https://crests.football-data.org/79.png"
-    },
-    {
-      "id": "football-data:567382",
-      "sport": "Football",
-      "competition": "Primeira Liga",
-      "home": "FC Porto",
-      "away": "CF Estrela da Amadora",
-      "utcDate": "2026-12-13T20:30:00Z",
-      "status": "FINISHED",
-      "score": "3 – 2",
-      "provider": "football-data.org",
-      "homeLogo": "https://crests.football-data.org/503.png",
-      "awayLogo": "https://crests.football-data.org/9136.png"
-    },
     {
       "id": "football-data:558497",
       "sport": "Football",
@@ -1257,8 +1140,8 @@
       "home": "Manchester United FC",
       "away": "Nottingham Forest FC",
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2 – 0",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/66.png",
       "awayLogo": "https://crests.football-data.org/351.png"
@@ -1270,8 +1153,8 @@
       "home": "Crystal Palace FC",
       "away": "Arsenal FC",
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1 – 1",
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/354.png",
       "awayLogo": "https://crests.football-data.org/57.png"
@@ -3875,6 +3758,71 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/73.png",
       "awayLogo": "https://crests.football-data.org/341.png"
+    },
+    {
+      "id": "football-data:558439",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "AC Milan",
+      "away": "Torino FC",
+      "utcDate": "2027-01-17T17:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/98.png",
+      "awayLogo": "https://crests.football-data.org/586.png"
+    },
+    {
+      "id": "football-data:567417",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Académico de Viseu FC",
+      "away": "Sport Lisboa e Benfica",
+      "utcDate": "2027-01-17T18:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5527.png",
+      "awayLogo": "https://crests.football-data.org/1903.png"
+    },
+    {
+      "id": "football-data:559577",
+      "sport": "Football",
+      "competition": "Ligue 1",
+      "home": "Olympique Lyonnais",
+      "away": "FC Lorient",
+      "utcDate": "2027-01-17T19:45:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/523.png",
+      "awayLogo": "https://crests.football-data.org/525.png"
+    },
+    {
+      "id": "football-data:558441",
+      "sport": "Football",
+      "competition": "Serie A",
+      "home": "Juventus FC",
+      "away": "Genoa CFC",
+      "utcDate": "2027-01-17T19:45:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/109.png",
+      "awayLogo": "https://crests.football-data.org/107.png"
+    },
+    {
+      "id": "football-data:567413",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Rio Ave FC",
+      "away": "Gil Vicente FC",
+      "utcDate": "2027-01-17T20:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/496.png",
+      "awayLogo": "https://crests.football-data.org/5533.png"
     }
   ],
   "tables": {
@@ -4118,14 +4066,14 @@
       {
         "team": "Arsenal FC",
         "rank": 1,
-        "played": 16,
+        "played": 17,
         "logo": "https://crests.football-data.org/57.png",
         "won": 11,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 1,
-        "gf": 28,
-        "ga": 14,
-        "points": 37,
+        "gf": 29,
+        "ga": 15,
+        "points": 38,
         "goalDifference": 14
       },
       {
@@ -4277,12 +4225,12 @@
         "played": 17,
         "logo": "https://crests.football-data.org/351.png",
         "won": 4,
-        "drawn": 7,
-        "lost": 6,
+        "drawn": 6,
+        "lost": 7,
         "gf": 17,
-        "ga": 21,
-        "points": 19,
-        "goalDifference": -4
+        "ga": 23,
+        "points": 18,
+        "goalDifference": -6
       },
       {
         "team": "Everton FC",
@@ -4324,8 +4272,21 @@
         "goalDifference": -19
       },
       {
-        "team": "Fulham FC",
+        "team": "Manchester United FC",
         "rank": 17,
+        "played": 17,
+        "logo": "https://crests.football-data.org/66.png",
+        "won": 3,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 23,
+        "ga": 35,
+        "points": 14,
+        "goalDifference": -12
+      },
+      {
+        "team": "Fulham FC",
+        "rank": 18,
         "played": 17,
         "logo": "https://crests.football-data.org/63.png",
         "won": 2,
@@ -4337,8 +4298,21 @@
         "goalDifference": -12
       },
       {
+        "team": "Crystal Palace FC",
+        "rank": 19,
+        "played": 17,
+        "logo": "https://crests.football-data.org/354.png",
+        "won": 3,
+        "drawn": 4,
+        "lost": 10,
+        "gf": 23,
+        "ga": 39,
+        "points": 13,
+        "goalDifference": -16
+      },
+      {
         "team": "Ipswich Town FC",
-        "rank": 18,
+        "rank": 20,
         "played": 17,
         "logo": "https://crests.football-data.org/349.png",
         "won": 3,
@@ -4348,32 +4322,6 @@
         "ga": 35,
         "points": 13,
         "goalDifference": -17
-      },
-      {
-        "team": "Manchester United FC",
-        "rank": 19,
-        "played": 17,
-        "logo": "https://crests.football-data.org/66.png",
-        "won": 2,
-        "drawn": 6,
-        "lost": 9,
-        "gf": 21,
-        "ga": 35,
-        "points": 12,
-        "goalDifference": -14
-      },
-      {
-        "team": "Crystal Palace FC",
-        "rank": 20,
-        "played": 16,
-        "logo": "https://crests.football-data.org/354.png",
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "points": 12,
-        "goalDifference": -16
       }
     ],
     "La Liga": [
@@ -5654,10 +5602,10 @@
         "won": 8,
         "drawn": 5,
         "lost": 3,
-        "gf": 22,
+        "gf": 25,
         "ga": 13,
         "points": 29,
-        "goalDifference": 9
+        "goalDifference": 12
       },
       {
         "team": "Sporting Clube de Braga",
@@ -5785,9 +5733,9 @@
         "drawn": 6,
         "lost": 7,
         "gf": 22,
-        "ga": 28,
+        "ga": 31,
         "points": 15,
-        "goalDifference": -6
+        "goalDifference": -9
       },
       {
         "team": "Rio Ave FC",

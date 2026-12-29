@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "SportPulse",
   "seasonRule": "July–June (inferred from match date; not official for all competitions)",
-  "totalMatches": 1121,
+  "totalMatches": 1137,
   "seasons": {
     "2026-2027": {
-      "count": 1121,
+      "count": 1137,
       "competitions": {
         "2. Bundesliga": {
           "count": 90,
@@ -198,7 +198,7 @@
           ]
         },
         "Championship": {
-          "count": 182,
+          "count": 193,
           "matchIds": [
             "football-data:561826",
             "football-data:561857",
@@ -381,7 +381,18 @@
             "football-data:562034",
             "football-data:562035",
             "football-data:562036",
-            "football-data:562044"
+            "football-data:562037",
+            "football-data:562038",
+            "football-data:562039",
+            "football-data:562040",
+            "football-data:562041",
+            "football-data:562042",
+            "football-data:562043",
+            "football-data:562044",
+            "football-data:562045",
+            "football-data:562046",
+            "football-data:562047",
+            "football-data:562048"
           ]
         },
         "Eredivisie": {
@@ -767,7 +778,7 @@
           ]
         },
         "Premier League": {
-          "count": 120,
+          "count": 123,
           "matchIds": [
             "football-data:560592",
             "football-data:560593",
@@ -888,11 +899,14 @@
             "football-data:560708",
             "football-data:560709",
             "football-data:560710",
-            "football-data:560711"
+            "football-data:560711",
+            "football-data:560716",
+            "football-data:560719",
+            "football-data:560720"
           ]
         },
         "Primeira Liga": {
-          "count": 76,
+          "count": 78,
           "matchIds": [
             "football-data:567271",
             "football-data:567320",
@@ -966,8 +980,10 @@
             "football-data:567389",
             "football-data:567390",
             "football-data:567391",
+            "football-data:567393",
             "football-data:567394",
             "football-data:567395",
+            "football-data:567397",
             "football-data:567398",
             "football-data:567399"
           ]

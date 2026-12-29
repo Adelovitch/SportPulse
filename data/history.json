@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-27T22:29:24.815929Z",
+  "updatedAt": "2026-12-29T02:21:34.984678Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -14343,6 +14343,45 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/354.png",
       "awayLogo": "https://crests.football-data.org/57.png"
+    },
+    {
+      "id": "football-data:567399",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "utcDate": "2026-12-28T18:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 2",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5575.png",
+      "awayLogo": "https://crests.football-data.org/5613.png"
+    },
+    {
+      "id": "football-data:567398",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "utcDate": "2026-12-28T18:45:00Z",
+      "status": "FINISHED",
+      "score": "1 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/5533.png",
+      "awayLogo": "https://crests.football-data.org/712.png"
+    },
+    {
+      "id": "football-data:567394",
+      "sport": "Football",
+      "competition": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "utcDate": "2026-12-28T20:45:00Z",
+      "status": "FINISHED",
+      "score": "3 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/503.png",
+      "awayLogo": "https://crests.football-data.org/5529.png"
     }
   ]
 }

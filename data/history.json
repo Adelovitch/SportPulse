@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulse",
-  "updatedAt": "2026-12-29T02:21:34.984678Z",
+  "updatedAt": "2026-12-29T20:10:53.510320Z",
   "matches": [
     {
       "id": "openligadb:83609",
@@ -14382,6 +14382,19 @@
       "provider": "football-data.org",
       "homeLogo": "https://crests.football-data.org/503.png",
       "awayLogo": "https://crests.football-data.org/5529.png"
+    },
+    {
+      "id": "football-data:562044",
+      "sport": "Football",
+      "competition": "Championship",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "utcDate": "2026-12-29T18:00:00Z",
+      "status": "FINISHED",
+      "score": "0 – 1",
+      "provider": "football-data.org",
+      "homeLogo": "https://crests.football-data.org/404.png",
+      "awayLogo": "https://crests.football-data.org/59.png"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2026-12-30T06:50:17.393821Z",
+  "updatedAt": "2026-12-31T06:50:02.923747Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -5109,6 +5109,62 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/wembvv1759233659.jpg"
+    },
+    {
+      "id": "thesportsdb:2602125",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Detroit Pistons",
+      "away": "New Orleans Pelicans",
+      "utcDate": "2026-12-31T00:00:00Z",
+      "status": "FINISHED",
+      "score": "115 – 97",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/y4p2031759234671.jpg"
+    },
+    {
+      "id": "thesportsdb:2602126",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Toronto Raptors",
+      "away": "Washington Wizards",
+      "utcDate": "2026-12-31T00:30:00Z",
+      "status": "FINISHED",
+      "score": "113 – 100",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/739m9g1759233350.jpg"
+    },
+    {
+      "id": "thesportsdb:2602127",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Chicago Bulls",
+      "away": "Boston Celtics",
+      "utcDate": "2026-12-31T01:00:00Z",
+      "status": "FINISHED",
+      "score": "100 – 115",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/dmknnr1759234034.jpg"
+    },
+    {
+      "id": "thesportsdb:2602130",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Golden State Warriors",
+      "away": "Houston Rockets",
+      "utcDate": "2026-12-31T03:00:00Z",
+      "status": "FINISHED",
+      "score": "106 – 105",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/cnng3c1759233415.jpg"
     }
   ]
 }

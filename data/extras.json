@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-31T06:47:26.313085Z",
+  "updatedAt": "2026-12-31T19:58:20.632914Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -990,20 +990,6 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/dmknnr1759234034.jpg"
     },
     {
-      "id": "thesportsdb:2602130",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Golden State Warriors",
-      "away": "Houston Rockets",
-      "utcDate": "2026-12-31T03:00:00Z",
-      "status": "FINISHED",
-      "score": "106 – 105",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/cnng3c1759233415.jpg"
-    },
-    {
       "id": "thesportsdb:2602131",
       "sport": "Basketball",
       "competition": "NBA",
@@ -1016,6 +1002,20 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/3lmjye1759234117.jpg"
+    },
+    {
+      "id": "thesportsdb:2602132",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Milwaukee Bucks",
+      "utcDate": "2026-12-31T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/hgyq6y1759234544.jpg"
     },
     {
       "id": "thesportsdb:2602137",

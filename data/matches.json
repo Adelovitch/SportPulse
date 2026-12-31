@@ -1,6 +1,6 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2026-12-31T06:47:19.143529Z",
+  "updatedAt": "2026-12-31T19:58:15.065024Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
@@ -424,6 +424,18 @@
       "homeLogo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
       "utcDate": "2027-01-13T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83298",
+      "sport": "Football",
+      "competition": "Bundesliga",
+      "home": "FC Schalke 04",
+      "away": "SV Werder Bremen",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
+      "utcDate": "2027-01-14T19:30:00Z",
       "status": "SCHEDULED",
       "score": null
     }

@@ -4,7 +4,7 @@
     "Jolpica-F1",
     "TheSportsDB"
   ],
-  "updatedAt": "2026-12-31T19:58:20.632914Z",
+  "updatedAt": "2026-12-31T21:19:16.041683Z",
   "matches": [
     {
       "id": "jolpica:f1:2026:18",
@@ -990,32 +990,32 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/dmknnr1759234034.jpg"
     },
     {
-      "id": "thesportsdb:2602131",
+      "id": "thesportsdb:2602135",
       "sport": "Basketball",
       "competition": "NBA",
-      "home": "Charlotte Hornets",
-      "away": "San Antonio Spurs",
-      "utcDate": "2026-12-31T18:00:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Denver Nuggets",
+      "utcDate": "2026-12-31T21:00:00Z",
       "status": "SCHEDULED",
       "score": null,
       "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/3lmjye1759234117.jpg"
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/0vj7e71759233290.jpg"
     },
     {
-      "id": "thesportsdb:2602132",
+      "id": "thesportsdb:2602136",
       "sport": "Basketball",
       "competition": "NBA",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks",
-      "utcDate": "2026-12-31T20:00:00Z",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "utcDate": "2026-12-31T23:00:00Z",
       "status": "SCHEDULED",
       "score": null,
       "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/hgyq6y1759234544.jpg"
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/po08fz1759234629.jpg"
     },
     {
       "id": "thesportsdb:2602137",

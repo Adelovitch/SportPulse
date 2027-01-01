@@ -1,36 +1,12 @@
 {
   "source": "OpenLigaDB",
-  "updatedAt": "2027-01-01T07:12:45.366047Z",
+  "updatedAt": "2027-01-01T17:44:59.313615Z",
   "stale": false,
   "leagues": [
     "Bundesliga",
     "2. Bundesliga"
   ],
   "matches": [
-    {
-      "id": "openligadb:83760",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "1. FC Nürnberg",
-      "away": "VfL Osnabrück",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/1._FC_Nürnberg_logo.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/VfL_Osnabrueck_Logo_2021%E2%80%93.svg/960px-VfL_Osnabrueck_Logo_2021%E2%80%93.svg.png",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "score": "2 – 2"
-    },
-    {
-      "id": "openligadb:83766",
-      "sport": "Football",
-      "competition": "2. Bundesliga",
-      "home": "Energie Cottbus",
-      "away": "Holstein Kiel",
-      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg",
-      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "score": "1 – 0"
-    },
     {
       "id": "openligadb:83273",
       "sport": "Football",
@@ -436,6 +412,30 @@
       "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
       "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
       "utcDate": "2027-01-14T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83774",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "DSC Arminia Bielefeld",
+      "away": "Hannover 96",
+      "homeLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannover_96_Logo.svg",
+      "utcDate": "2027-01-15T17:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+    },
+    {
+      "id": "openligadb:83777",
+      "sport": "Football",
+      "competition": "2. Bundesliga",
+      "home": "SpVgg Greuther Fürth",
+      "away": "Karlsruher SC",
+      "homeLogo": "https://i.imgur.com/pwuVbKr.png",
+      "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karlsruher_SC_Logo_2.svg",
+      "utcDate": "2027-01-15T17:30:00Z",
       "status": "SCHEDULED",
       "score": null
     }

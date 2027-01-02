@@ -3,50 +3,8 @@
   "providers": [
     "TheSportsDB"
   ],
-  "updatedAt": "2027-01-01T22:55:45.161102Z",
+  "updatedAt": "2027-01-02T03:19:09.702854Z",
   "matches": [
-    {
-      "id": "thesportsdb:2602116",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Indiana Pacers",
-      "away": "Los Angeles Clippers",
-      "utcDate": "2026-12-30T00:00:00Z",
-      "status": "FINISHED",
-      "score": "120 – 118",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/n2mn121759234673.jpg"
-    },
-    {
-      "id": "thesportsdb:2602117",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Charlotte Hornets",
-      "away": "Orlando Magic",
-      "utcDate": "2026-12-30T00:00:00Z",
-      "status": "FINISHED",
-      "score": "102 – 79",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/35fxkd1759234596.jpg"
-    },
-    {
-      "id": "thesportsdb:2602118",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Atlanta Hawks",
-      "away": "Chicago Bulls",
-      "utcDate": "2026-12-30T00:00:00Z",
-      "status": "FINISHED",
-      "score": "112 – 111",
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/vkvbg11759233633.jpg"
-    },
     {
       "id": "thesportsdb:2602125",
       "sport": "Basketball",
@@ -132,20 +90,6 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ltplk31759233852.jpg"
     },
     {
-      "id": "thesportsdb:2602140",
-      "sport": "Basketball",
-      "competition": "NBA",
-      "home": "Washington Wizards",
-      "away": "San Antonio Spurs",
-      "utcDate": "2027-01-01T22:00:00Z",
-      "status": "SCHEDULED",
-      "score": null,
-      "provider": "TheSportsDB",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
-      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/05i1gz1759233614.jpg"
-    },
-    {
       "id": "thesportsdb:2602141",
       "sport": "Basketball",
       "competition": "NBA",
@@ -188,6 +132,34 @@
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/c31hg61759233528.jpg"
     },
     {
+      "id": "thesportsdb:2602145",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "utcDate": "2027-01-02T02:30:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/019fgk1759233722.jpg"
+    },
+    {
+      "id": "thesportsdb:2602146",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers",
+      "utcDate": "2027-01-02T18:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/h1xcm41759234294.jpg"
+    },
+    {
       "id": "thesportsdb:2602148",
       "sport": "Basketball",
       "competition": "NBA",
@@ -228,6 +200,48 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/rbvmoj1759234501.jpg"
+    },
+    {
+      "id": "thesportsdb:2602159",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Houston Rockets",
+      "away": "Cleveland Cavaliers",
+      "utcDate": "2027-01-04T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/47ii6l1759233686.jpg"
+    },
+    {
+      "id": "thesportsdb:2602160",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Minnesota Timberwolves",
+      "away": "San Antonio Spurs",
+      "utcDate": "2027-01-04T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/aeczmb1759233878.jpg"
+    },
+    {
+      "id": "thesportsdb:2602161",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Toronto Raptors",
+      "away": "Los Angeles Lakers",
+      "utcDate": "2027-01-04T00:00:00Z",
+      "status": "SCHEDULED",
+      "score": null,
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/eemxfe1759233509.jpg"
     }
   ],
   "warnings": [

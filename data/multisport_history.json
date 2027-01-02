@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "SportPulseMultiSport",
-  "updatedAt": "2027-01-01T07:15:25.783836Z",
+  "updatedAt": "2027-01-02T06:46:32.235684Z",
   "events": [
     {
       "id": "jolpica:f1:2026:13",
@@ -5207,6 +5207,62 @@
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
       "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/ltplk31759233852.jpg"
+    },
+    {
+      "id": "thesportsdb:2602141",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "utcDate": "2027-01-02T00:30:00Z",
+      "status": "FINISHED",
+      "score": "119 – 104",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/69daqt1759233425.jpg"
+    },
+    {
+      "id": "thesportsdb:2602142",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Toronto Raptors",
+      "away": "Los Angeles Clippers",
+      "utcDate": "2027-01-02T00:30:00Z",
+      "status": "FINISHED",
+      "score": "130 – 95",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/spl35d1759233937.jpg"
+    },
+    {
+      "id": "thesportsdb:2602143",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "utcDate": "2027-01-02T01:00:00Z",
+      "status": "FINISHED",
+      "score": "101 – 113",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/c31hg61759233528.jpg"
+    },
+    {
+      "id": "thesportsdb:2602145",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "utcDate": "2027-01-02T02:30:00Z",
+      "status": "FINISHED",
+      "score": "107 – 121",
+      "provider": "TheSportsDB",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
+      "eventImage": "https://r2.thesportsdb.com/images/media/event/thumb/019fgk1759233722.jpg"
     }
   ]
 }
